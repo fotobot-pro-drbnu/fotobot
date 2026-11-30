@@ -1,29 +1,17 @@
 {
-  "generatedAt": "2026-11-27T04:44:09.987Z",
-  "pacienti": 2,
+  "generatedAt": "2026-11-30T04:47:28.937Z",
+  "pacienti": 1,
   "zachraneno": [
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-11-27/targito.jpg",
+      "shot": "rescue/2026-11-30/targito.jpg",
       "health": {
         "imgTotal": 71,
         "imgBroken": 40,
         "h1": "",
         "ruleCount": 80
-      }
-    },
-    {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/",
-      "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-11-27/cleverreach.jpg",
-      "health": {
-        "imgTotal": 0,
-        "imgBroken": 0,
-        "h1": "",
-        "ruleCount": 1
       }
     }
   ],

@@ -2,27 +2,27 @@
   "mediar": {
     "feed": "https://www.mediar.cz/feed/",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:08.781Z"
+    "ok": "2026-11-30T04:40:44.368Z"
   },
   "mediaguru": {
     "feed": "https://www.mediaguru.cz/rss",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:10.314Z"
+    "ok": "2026-11-30T04:40:56.941Z"
   },
   "brandnew": {
     "feed": "https://www.underconsideration.com/brandnew/atom.xml",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:13.979Z"
+    "ok": "2026-11-30T04:41:06.116Z"
   },
   "logodesigner": {
     "feed": "https://www.logo-designer.co/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:16.334Z"
+    "ok": "2026-11-30T04:41:08.709Z"
   },
   "marketingdive": {
     "feed": "https://www.marketingdive.com/feeds/news/",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:16.454Z"
+    "ok": "2026-11-30T04:41:08.827Z"
   },
   "emailgeeks": {
     "feed": "https://www.litmus.com/feed",
@@ -31,52 +31,51 @@
   "omnisend": {
     "feed": "https://www.omnisend.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:16.900Z"
+    "ok": "2026-11-30T04:43:37.139Z"
   },
   "getresponse": {
     "feed": "https://www.getresponse.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:17.329Z"
+    "ok": "2026-11-30T04:43:37.487Z"
   },
   "aweber": {
     "feed": "https://blog.aweber.com/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:17.412Z"
+    "ok": "2026-11-30T04:44:17.762Z"
   },
   "dotdigital": {
     "feed": "https://dotdigital.com/feed",
     "via": "fetch",
     "ok": "2026-11-03T04:46:26.583Z",
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "netcore": {
     "feed": "https://netcore.ai/feed",
     "via": "fetch",
     "ok": "2026-11-11T04:41:15.460Z",
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "cleverreach": {
     "feed": "https://www.cleverreach.com/feed",
     "via": "fetch",
-    "ok": "2026-11-26T05:20:30.291Z",
-    "noFeedUntil": "2026-12-11T04:41:08.047Z"
+    "ok": "2026-11-30T04:44:23.756Z"
   },
   "boldem": {
     "feed": "https://www.boldem.cz/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:05.596Z"
+    "ok": "2026-11-30T04:44:26.386Z"
   },
   "targito": {
     "feed": "https://www.targito.com/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:08.240Z"
+    "ok": "2026-11-30T04:44:28.754Z"
   },
   "samba-ai": {
     "feed": "https://samba.ai/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:10.294Z"
+    "ok": "2026-11-30T04:44:30.645Z"
   },
   "ecommerce-bridge": {
     "feed": "https://ecommercebridge.cz/feed",
@@ -86,62 +85,62 @@
   "shoptet-blog": {
     "feed": "https://blog.shoptet.cz/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:13.751Z"
+    "ok": "2026-11-30T04:41:00.689Z"
   },
   "litmus": {
     "feed": "https://www.litmus.com/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:41:16.619Z"
+    "ok": "2026-11-30T04:41:12.033Z"
   },
   "smartemailing": {
     "feed": "https://www.smartemailing.cz/feed/",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:03.921Z"
+    "ok": "2026-11-30T04:44:24.563Z"
   },
   "emailmachine": {
     "feed": "https://www.emailmachine.cz/feed",
     "via": "browser",
-    "ok": "2026-11-27T04:42:15.454Z"
+    "ok": "2026-11-30T04:44:35.673Z"
   },
   "czechcrunch": {
     "feed": "https://cc.cz/feed",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:17.569Z"
+    "ok": "2026-11-30T04:46:00.410Z"
   },
   "font-cz": {
     "feed": "https://www.font.cz/rss-clanky.html",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:18.874Z"
+    "ok": "2026-11-30T04:46:01.660Z"
   },
   "fontsinuse": {
     "feed": "https://fontsinuse.com/staff-picks.rss",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:19.275Z"
+    "ok": "2026-11-30T04:46:01.967Z"
   },
   "printmag": {
     "feed": "https://www.printmag.com/feed/",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:19.444Z"
+    "ok": "2026-11-30T04:46:02.427Z"
   },
   "chl-ecomail": {
     "feed": "https://ecomail.cz/changelog/rss.xml",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:19.754Z"
+    "ok": "2026-11-30T04:46:03.160Z"
   },
   "chl-kit": {
     "feed": "https://updates.kit.com/rss",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:20.449Z"
+    "ok": "2026-11-30T04:46:03.832Z"
   },
   "chl-netcore": {
     "feed": "https://updates.netcorecloud.com/api/v1/changelog/feed.rss",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:21.176Z"
+    "ok": "2026-11-30T04:46:04.525Z"
   },
   "chl-brevo": {
     "feed": "https://developers.brevo.com/changelog.rss",
     "via": "fetch",
-    "ok": "2026-11-27T04:42:21.407Z"
+    "ok": "2026-11-30T04:46:04.883Z"
   },
   "tyinternety": {
     "noFeedUntil": "2026-12-08T04:47:00.829Z"
@@ -195,43 +194,43 @@
     "noFeedUntil": "2026-10-26T03:57:49.538Z",
     "feed": null,
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "czechdesign-sklizen": {
     "noFeedUntil": "2026-10-26T03:57:49.538Z",
     "feed": null,
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "mam": {
     "feed": "https://mam.cz/rss/",
     "blockedStatus": 429,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "designweek": {
     "feed": "https://www.designweek.co.uk/feed/",
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "creativereview": {
     "feed": "https://www.creativereview.co.uk/feed/",
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "martech": {
     "feed": "https://martech.org/feed/",
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "mailerlite": {
     "feed": null,
     "blockedStatus": 429,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "constantcontact": {
     "feed": null,
     "blockedStatus": 403,
-    "blockedUntil": "2026-11-29T05:16:43.373Z"
+    "blockedUntil": "2026-12-03T04:40:43.579Z"
   },
   "kit": {
     "feed": null,
