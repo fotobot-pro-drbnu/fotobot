@@ -325,9 +325,8 @@
   ],
   "catalogs": {
     "rge-cart": {
-      "fails": 0,
-      "date": "2026-11-26",
-      "odkazu": 50
+      "fails": 1,
+      "date": "2026-12-01"
     },
     "emaillove-newsletter": {
       "fails": 1,
@@ -338,9 +337,8 @@
       "date": "2026-09-13"
     },
     "rge-transactional": {
-      "fails": 0,
-      "date": "2026-11-27",
-      "odkazu": 50
+      "fails": 1,
+      "date": "2026-12-01"
     },
     "rge-announcement": {
       "fails": 0,
@@ -360,9 +358,8 @@
       "date": "2026-11-30"
     },
     "rge-promo": {
-      "fails": 0,
-      "date": "2026-11-26",
-      "odkazu": 50
+      "fails": 1,
+      "date": "2026-12-01"
     }
   },
   "archives": {
