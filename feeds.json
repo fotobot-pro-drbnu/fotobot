@@ -1,12 +1,164 @@
 {
-  "generatedAt": "2026-12-01T04:41:31.692Z",
+  "generatedAt": "2026-12-02T04:41:07.550Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 22,
+      "count": 23,
       "items": [
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Daniel Weiss z&#160;Triadu: Pro klienty je nejdůležitější důvěra, za měsíc se ale nevybuduje",
+          "url": "https://www.mediar.cz/daniel-weiss-z-triadu-pro-klienty-je-nejdulezitejsi-duvera-za-mesic-se-ale-nevybuduje/",
+          "date": "Tue, 01 Dec 2026 23:00:43 +0000",
+          "ts": 1796166043000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Úterky a&#160;čtvrtky na Nově obsadí nový seriál Někdo z&#160;nás. Oneplay uvede Celebrity v&#160;džungli",
+          "url": "https://www.mediar.cz/uterky-a-ctvrtky-na-nove-obsadi-novy-serial-nekdo-z-nas-oneplay-uvede-celebrity-v-dzungli/",
+          "date": "Tue, 01 Dec 2026 17:00:51 +0000",
+          "ts": 1796144451000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "ČT přestala po radních vymáhat škodu za odvolání dozorčí komise, zaplatila to pojišťovna",
+          "url": "https://www.mediar.cz/ct-prestala-po-radnich-vymahat-skodu-za-odvolani-dozorci-komise-zaplatila-to-pojistovna/",
+          "date": "Tue, 01 Dec 2026 14:55:05 +0000",
+          "ts": 1796136905000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Nova prodloužila práva na Formuli 1, MotoGP, LaLigu a NBA. Zůstanou na Oneplay a Nova Sport",
+          "url": "https://www.mediaguru.cz/nova-prodlouzila-prava-na-formuli-1-motogp-laligu-a-nba-zustanou-na-oneplay-a-nova-sport",
+          "date": "Tue, 01 Dec 2026 15:25:00 +0100",
+          "ts": 1796135100000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Novým prezidentem AKA je Varga z&#160;Publicisu, Jankovičová už nekandidovala",
+          "url": "https://www.mediar.cz/tomas-varga-prezident-aka/",
+          "date": "Tue, 01 Dec 2026 14:20:45 +0000",
+          "ts": 1796134845000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Zásadní změna: Oneplay zastřeší všechny aktivity skupiny Nova",
+          "url": "https://www.mediaguru.cz/zasadni-zmena-oneplay-zastresi-vsechny-aktivity-skupiny-nova",
+          "date": "Tue, 01 Dec 2026 14:37:00 +0100",
+          "ts": 1796132220000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Nova a Oneplay na jaře: Hvězdy na ledě, Někdo z nás, Kutnohorská kauza Vraždy v kraji 2 či Celebrity v džungli",
+          "url": "https://www.mediaguru.cz/nova-a-oneplay-na-jare-hvezdy-na-lede-nekdo-z-nas-kutnohorska-kauza-vrazdy-v-kraji-2-ci-celebrity-v-dzungli",
+          "date": "Tue, 01 Dec 2026 14:30:00 +0100",
+          "ts": 1796131800000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Generálním ředitelem Coca-Coly pro Česko a&#160;Slovensko se stal Pawel Ozierski",
+          "url": "https://www.mediar.cz/pawel-ozierski-generalni-reditel-coca-cola/",
+          "date": "Tue, 01 Dec 2026 13:20:50 +0000",
+          "ts": 1796131250000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "AKA má nového prezidenta. Petru Jankovičovou střídá Tomáš Varga",
+          "url": "https://www.mediaguru.cz/aka-ma-noveho-prezidenta-petru-jankovicovou-strida-tomas-varga",
+          "date": "Tue, 01 Dec 2026 13:30:00 +0100",
+          "ts": 1796128200000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Penny znovu uvádí netradiční akci. Ve hře jsou příspěvky na rovnátka nebo autoškolu",
+          "url": "https://www.mediaguru.cz/penny-znovu-uvadi-netradicni-akci-ve-hre-jsou-prispevky-na-rovnatka-nebo-autoskolu",
+          "date": "Tue, 01 Dec 2026 12:25:00 +0100",
+          "ts": 1796124300000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "O2 přidává k novým tarifům Oneplay na měsíc HBO Max zdarma",
+          "url": "https://www.mediaguru.cz/o2-pridava-k-novym-tarifum-oneplay-na-mesic-hbo-max-zdarma",
+          "date": "Tue, 01 Dec 2026 10:25:00 +0100",
+          "ts": 1796117100000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Prima rozšiřuje sportovní nabídku o MMA, získala Oktagon",
+          "url": "https://www.mediaguru.cz/prima-rozsiruje-sportovni-nabidku-o-mma-ziskala-oktagon",
+          "date": "Tue, 01 Dec 2026 10:10:00 +0100",
+          "ts": 1796116200000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Kriminálka Anděl byla v pondělí večer znovu nad milionem",
+          "url": "https://www.mediaguru.cz/kriminalka-andel-byla-v-pondeli-vecer-znovu-nad-milionem",
+          "date": "Tue, 01 Dec 2026 09:45:00 +0100",
+          "ts": 1796114700000
+        },
+        {
+          "source": "shoptet-blog",
+          "name": "Shoptet blog",
+          "title": "Automatizace e-shopu: 11 možností, jak si usnadnit provoz pomocí AI a dalších nástrojů",
+          "url": "https://blog.shoptet.cz/automatizace-eshop/",
+          "date": "Tue, 01 Dec 2026 08:17:08 +0000",
+          "ts": 1796113028000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "ČRA přetáhly kanály skupiny Joj, šíří Joj Family a CS Mystery",
+          "url": "https://www.mediaguru.cz/cra-pretahly-digital-broadcasting-kanaly-slovenske-skupiny-joj",
+          "date": "Tue, 01 Dec 2026 09:15:00 +0100",
+          "ts": 1796112900000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Podcasty čísla mají, chybí ale dohoda, jak je číst. Vydělávat v audiu přitom není snadné",
+          "url": "https://www.mediaguru.cz/podcasty-cisla-maji-chybi-ale-dohoda-jak-je-cist-vydelavat-v-audiu-pritom-neni-snadne",
+          "date": "Tue, 01 Dec 2026 07:25:00 +0100",
+          "ts": 1796106300000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Šetření ÚOHS v Seznamu bylo v pořádku, říká soud. Seznam podá ústavní stížnost",
+          "url": "https://www.mediaguru.cz/setreni-uohs-v-seznamu-bylo-v-poradku-rika-soud-seznam-poda-ustavni-stiznost",
+          "date": "Tue, 01 Dec 2026 07:20:00 +0100",
+          "ts": 1796106000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Taboola a Project Agora uvádějí AI nástroj pro tvorbu advertorialů",
+          "url": "https://www.mediaguru.cz/taboola-spousti-ai-nastroj-pro-tvorbu-advertorialu",
+          "date": "Tue, 01 Dec 2026 07:10:00 +0100",
+          "ts": 1796105400000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Stavte pořádně, vyzývá Wienerberger v&#160;koncepční komunikaci od Loosers",
+          "url": "https://www.mediar.cz/galerie-reklamy/stavte-poradne-vyzyva-wienerberger-v-koncepcni-komunikaci-od-loosers/",
+          "date": "Tue, 01 Dec 2026 04:55:33 +0000",
+          "ts": 1796100933000
+        },
         {
           "source": "mediar",
           "name": "Médiář",
@@ -32,170 +184,59 @@
           "ts": 1796055906000
         },
         {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "AZ-kvíz má 30 let. Na účast v soutěži se čeká až sedm let. Může zamířit do prime-time",
-          "url": "https://www.mediaguru.cz/az-kviz-ma-30-let-na-ucast-v-soutezi-se-ceka-az-sedm-let-muze-zamirit-do-prime-time",
-          "date": "Mon, 30 Nov 2026 16:10:00 +0100",
-          "ts": 1796051400000
-        },
-        {
           "source": "mediar",
           "name": "Médiář",
           "title": "AZ kvíz oslaví 30 let. Za nahrávku prvního dílu slibuje ČT věcnou odměnu",
           "url": "https://www.mediar.cz/az-kviz-oslavi-30-let-za-nahravku-prvniho-dilu-slibuje-ct-vecnou-odmenu/",
           "date": "Mon, 30 Nov 2026 15:05:19 +0000",
           "ts": 1796051119000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Ovečkárna v nové vánoční kampani sází na rodinné chvíle",
-          "url": "https://www.mediaguru.cz/oveckarna-v-nove-vanocni-kampani-sazi-na-rodinne-chvile",
-          "date": "Mon, 30 Nov 2026 15:25:00 +0100",
-          "ts": 1796048700000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "dm zdůrazňuje ve vánoční kampani vztahy a možnost být sám sebou",
-          "url": "https://www.mediaguru.cz/dm-zduraznuje-ve-vanocni-kampani-vztahy-a-moznost-byt-sam-sebou",
-          "date": "Mon, 30 Nov 2026 12:20:00 +0100",
-          "ts": 1796037600000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "CRIF zpřístupňuje prověřování firem zdarma, nabízí freemium model",
-          "url": "https://www.mediaguru.cz/crif-zpristupnuje-proverovani-firem-zdarma-cribis-nabizi-freemium-model",
-          "date": "Mon, 30 Nov 2026 11:30:00 +0100",
-          "ts": 1796034600000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Vinice Šobes reprezentuje Česko v globální kampani",
-          "url": "https://www.mediaguru.cz/vinice-sobes-reprezentuje-cesko-v-globalni-kampani",
-          "date": "Mon, 30 Nov 2026 11:20:00 +0100",
-          "ts": 1796034000000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Finalisté soutěže Mluvčí roku jsou známi",
-          "url": "https://www.mediaguru.cz/finaliste-souteze-mluvci-roku-jsou-znami",
-          "date": "Mon, 30 Nov 2026 10:35:00 +0100",
-          "ts": 1796031300000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Závěrečný díl seriálu Hec zvítězil v neděli večer",
-          "url": "https://www.mediaguru.cz/zaverecny-dil-serialu-hec-zvitezil-v-nedeli-vecer",
-          "date": "Mon, 30 Nov 2026 10:00:00 +0100",
-          "ts": 1796029200000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Prime Video, Netflix i Disney+ natáčely v Česku, Blade Runner utratil 1,8 miliardy Kč",
-          "url": "https://www.mediaguru.cz/blade-runner-utratil-v-cesku-1-8-miliardy-kc-pobidky-pokryly-300-milionu",
-          "date": "Mon, 30 Nov 2026 07:45:00 +0100",
-          "ts": 1796021100000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Hana Kloučková: Neuropricing odhalí skutečnou cenovou sílu značek",
-          "url": "https://www.mediaguru.cz/neuropricing-odhali-skutecnou-cenovou-silu-znacek",
-          "date": "Mon, 30 Nov 2026 07:20:00 +0100",
-          "ts": 1796019600000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Wienerberger sjednocuje komunikaci pod sloganem „Stavte pořádně\"",
-          "url": "https://www.mediaguru.cz/wienerberger-sjednocuje-komunikaci-pod-sloganem-stavte-poradne",
-          "date": "Mon, 30 Nov 2026 07:15:00 +0100",
-          "ts": 1796019300000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Jysk zvýšil obrat na 5,7 miliardy Kč, otevřel osm nových prodejen",
-          "url": "https://www.mediaguru.cz/jysk-zvysil-obrat-na-5-7-mld-kc-otevrel-osm-novych-prodejen",
-          "date": "Mon, 30 Nov 2026 07:10:00 +0100",
-          "ts": 1796019000000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Blade Runner 2099 utratil v&#160;Česku 1,8 miliardy Kč, na pobídkách získal 300 milionů",
-          "url": "https://www.mediar.cz/blade-runner-2099-cesko-pobidky-1-8-miliardy-kc/",
-          "date": "Mon, 30 Nov 2026 04:55:36 +0000",
-          "ts": 1796014536000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "ČT a&#160;rozhlas nebudou financované z&#160;rozpočtu ani novou daní, naznačila Schillerová",
-          "url": "https://www.mediar.cz/ct-a-rozhlas-nebudou-financovane-z-rozpoctu-ani-novou-dani-naznacila-schillerova/",
-          "date": "Mon, 30 Nov 2026 04:45:16 +0000",
-          "ts": 1796013916000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Europoslanci schválili rezoluci k&#160;ČT a&#160;rozhlasu. Řídit se tím nemusíme, reagoval Klempíř",
-          "url": "https://www.mediar.cz/europoslanci-schvalili-rezoluci-k-ct-a-rozhlasu-ridit-se-tim-nemusime-reagoval-klempir/",
-          "date": "Sun, 29 Nov 2026 21:30:43 +0000",
-          "ts": 1795987843000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Heels Make Deals a&#160;Atelier Monday spojují nabídku pod hlavičkou Brand &#038; Space",
-          "url": "https://www.mediar.cz/heels-make-deals-a-atelier-monday-spojuji-nabidku-pod-hlavickou-brand-space/",
-          "date": "Sun, 29 Nov 2026 16:30:36 +0000",
-          "ts": 1795969836000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Schillerová: ČT a ČRo nebudou financované ze státního rozpočtu ani novou daní",
-          "url": "https://www.mediaguru.cz/schillerova-ct-a-cro-nebudou-financovane-ze-statniho-rozpoctu-ani-novou-dani",
-          "date": "Sun, 29 Nov 2026 16:05:00 +0100",
-          "ts": 1795964700000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Ukrajina zakázala Mášu a&#160;medvěda kvůli propagandě. ČT animák stáhla už dřív",
-          "url": "https://www.mediar.cz/ukrajina-zakazala-masu-a-medveda-kvuli-propagande-ct-animak-stahla-uz-driv/",
-          "date": "Sun, 29 Nov 2026 04:55:30 +0000",
-          "ts": 1795928130000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Allwyn rozjel globální kampaň. Cílí na Česko, Řecko a&#160;Kypr, byla vidět i&#160;v&#160;Las Vegas",
-          "url": "https://www.mediar.cz/galerie-reklamy/allwyn-rozjel-globalni-kampan-cili-na-cesko-recko-a-kypr-byla-videt-i-v-las-vegas/",
-          "date": "Sun, 29 Nov 2026 04:55:06 +0000",
-          "ts": 1795928106000
         }
       ]
     },
     "design": {
       "label": "Design a identity",
       "oknoHodin": 48,
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "source": "logodesigner",
+          "name": "Logo Designer",
+          "title": "American Customer Satisfaction Index (ACSI) Reveals New Logo",
+          "url": "https://www.logo-designer.co/american-customer-satisfaction-index-acsi-reveals-new-logo-design-and-branding/",
+          "date": "Tue, 01 Dec 2026 16:43:05 +0000",
+          "ts": 1796143385000
+        }
+      ]
     },
     "obor": {
       "label": "Oborový tisk",
       "oknoHodin": 48,
-      "count": 7,
+      "count": 10,
       "items": [
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Are employees retailers’ best brand ambassadors?",
+          "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
+          "date": "Tue, 01 Dec 2026 12:35:00 -0500",
+          "ts": 1796146500000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Skims hires familiar face for first CMO as brand scales globally",
+          "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
+          "date": "Tue, 01 Dec 2026 09:52:00 -0500",
+          "ts": 1796136720000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+          "url": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/",
+          "date": "Tue, 01 Dec 2026 09:27:00 -0500",
+          "ts": 1796135220000
+        },
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
@@ -207,8 +248,8 @@
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "KFC sends the Colonel to Arrakis with multichannel ‘Dune’ collaboration",
-          "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
+          "title": "Less than half of programmatic ad spend reaches quality media: report",
+          "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
           "date": "Mon, 30 Nov 2026 09:00:00 -0500",
           "ts": 1796047200000
         },
@@ -223,8 +264,8 @@
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "Less than half of programmatic ad spend reaches quality media: report",
-          "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+          "title": "KFC sends the Colonel to Arrakis with multichannel ‘Dune’ collaboration",
+          "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
           "date": "Mon, 30 Nov 2026 09:00:00 -0500",
           "ts": 1796047200000
         },
@@ -239,16 +280,16 @@
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "How brands can turn consumer moments into stories that resonate",
-          "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
+          "title": "Marketers don’t need more AI tools. They need AI that actually helps.",
+          "url": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
           "date": "Mon, 30 Nov 2026 05:00:00 -0500",
           "ts": 1796032800000
         },
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "Marketers don’t need more AI tools. They need AI that actually helps.",
-          "url": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
+          "title": "How brands can turn consumer moments into stories that resonate",
+          "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
           "date": "Mon, 30 Nov 2026 05:00:00 -0500",
           "ts": 1796032800000
         }
@@ -257,8 +298,24 @@
     "konkurence": {
       "label": "Blogy a newsroomy konkurence",
       "oknoHodin": 48,
-      "count": 4,
+      "count": 6,
       "items": [
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "10 VIP email examples to reward your best customers",
+          "url": "https://www.omnisend.com/blog/vip-email-examples/",
+          "date": "Tue, 01 Dec 2026 08:17:53 +0000",
+          "ts": 1796113073000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "Best AI tools for small business in 2027",
+          "url": "https://www.omnisend.com/blog/ai-tools-for-small-business/",
+          "date": "Mon, 30 Nov 2026 14:11:47 +0000",
+          "ts": 1796047907000
+        },
         {
           "source": "omnisend",
           "name": "Omnisend",
@@ -296,127 +353,127 @@
     "cz-design": {
       "label": "Český design a byznys",
       "oknoHodin": 48,
-      "count": 24,
+      "count": 30,
       "items": [
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Faktury bez přepisování byly jen začátek. České Digitoo míří k autonomnímu účetnictví a roste o 400 procent",
-          "url": "https://cc.cz/faktury-bez-prepisovani-byly-jen-zacatek-ceske-digitoo-miri-k-autonomnimu-ucetnictvi-a-roste-o-400-procent/",
-          "date": "Mon, 30 Nov 2026 18:00:10 +0000",
-          "ts": 1796061610000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Katalogový kýč, nebo dokonalý byznysový stroj? Jak v zákulisí funguje privátní ostrov na Maledivách",
-          "url": "https://cc.cz/katalogovy-kyc-nebo-dokonaly-byznysovy-stroj-jak-v-zakulisi-funguje-privatni-ostrov-na-maledivach/",
-          "date": "Mon, 30 Nov 2026 15:34:23 +0000",
-          "ts": 1796052863000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Nabrat úvěry? Je to lákavé, ale potřebujete disciplínu a plán, jinak přijde neveselá dohra, říká Raška",
-          "url": "https://cc.cz/nabrat-uvery-je-to-lakave-ale-potrebujete-disciplinu-a-plan-jinak-prijde-nevesela-dohra-rika-raska/",
-          "date": "Mon, 30 Nov 2026 14:28:43 +0000",
-          "ts": 1796048923000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Ve třinácti se sbalila a odešla z Liberce, časem do Dublinu a Vídně. Mladá Češka chce řešit bezpečnost Evropy",
-          "url": "https://cc.cz/ve-trinacti-se-sbalila-a-odesla-z-liberce-casem-do-dublinu-a-vidne-mlada-ceska-chce-resit-bezpecnost-evropy/",
-          "date": "Mon, 30 Nov 2026 13:16:39 +0000",
-          "ts": 1796044599000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Po nemoci musel hodně chodit, vybral si kavárny. A vytvořil aplikaci na kafe za 40 korun napříč Českem",
-          "url": "https://cc.cz/po-nemoci-musel-hodne-chodit-vybral-si-kavarny-a-vytvoril-aplikaci-na-kafe-za-40-korun-napric-ceskem/",
-          "date": "Mon, 30 Nov 2026 12:17:50 +0000",
-          "ts": 1796041070000
+          "title": "Zemřel legendární investor Warren Buffett. Zakladateli Berkshire Hathaway a věštci z Omahy bylo 96 let",
+          "url": "https://cc.cz/zemrel-legendarni-investor-warren-buffett-zakladateli-berkshire-hathaway-a-vestci-z-omahy-bylo-96-let/",
+          "date": "Tue, 01 Dec 2026 23:41:31 +0000",
+          "ts": 1796168491000
         },
         {
           "source": "printmag",
           "name": "PRINT Magazine",
-          "title": "The Daily Heller: The Energy of an Electric Book",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-energy-electric-book/",
-          "date": "Mon, 30 Nov 2026 12:00:00 +0000",
-          "ts": 1796040000000
+          "title": "Splish Splash, Pantone&#8217;s 2027 Color of the Year Is Aqua Splash",
+          "url": "https://www.printmag.com/design-trends/splish-splash-pantones-2027-color-of-the-year-is-aqua-splash/",
+          "date": "Tue, 01 Dec 2026 19:33:34 +0000",
+          "ts": 1796153614000
+        },
+        {
+          "source": "printmag",
+          "name": "PRINT Magazine",
+          "title": "Design Matters with Jaap Biemens",
+          "url": "https://www.printmag.com/what-matters/design-matters-with-jaap-biemens/",
+          "date": "Tue, 01 Dec 2026 18:59:41 +0000",
+          "ts": 1796151581000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Platí cizí spory s kartely i Googlem a vydělá, až klienti vyhrají. Od české banky na to má další miliardu",
-          "url": "https://cc.cz/plati-cizi-spory-s-kartely-i-googlem-a-vydela-az-klienti-vyhraji-od-ceske-banky-na-to-ma-dalsi-miliardu/",
-          "date": "Mon, 30 Nov 2026 11:01:17 +0000",
-          "ts": 1796036477000
+          "title": "Na Zanzibaru vybudovali luxusní resort s českým rukopisem. Teď ho prodali za více než 1,75 miliardy",
+          "url": "https://cc.cz/na-zanzibaru-vybudovali-luxusni-resort-s-ceskym-rukopisem-ted-ho-prodali-za-vice-nez-175-miliardy/",
+          "date": "Tue, 01 Dec 2026 17:59:19 +0000",
+          "ts": 1796147959000
+        },
+        {
+          "source": "printmag",
+          "name": "PRINT Magazine",
+          "title": "Thirteen Years of Curiosity: TCW Takes Its Website to the Streets",
+          "url": "https://www.printmag.com/design/thirteen-years-of-curiosity-tcw-takes-its-website-to-the-streets/",
+          "date": "Tue, 01 Dec 2026 17:40:39 +0000",
+          "ts": 1796146839000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Ztracená Evropa? Naopak, prožívá technologický boom. Investice rapidně rostou a překonávají rekordy",
+          "url": "https://cc.cz/ztracena-evropa-naopak-proziva-technologicky-boom-investice-rapidne-rostou-a-prekonavaji-rekordy/",
+          "date": "Tue, 01 Dec 2026 15:11:33 +0000",
+          "ts": 1796137893000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Zbrusu nový Spider-Man míří do českých kin ve vylepšené verzi. Odhalí vám, co jste v létě neviděli",
+          "url": "https://cc.cz/zbrusu-novy-spider-man-miri-do-ceskych-kin-ve-vylepsene-verzi-odhali-vam-co-jste-v-lete-nevideli/",
+          "date": "Tue, 01 Dec 2026 14:12:17 +0000",
+          "ts": 1796134337000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Smíchov dostal novou gastronomickou křižovatku. Vypadá jako z Kodaně a ochutnáte tu jídla z celého světa",
+          "url": "https://cc.cz/smichov-dostal-novou-gastronomickou-krizovatku-vypada-jako-z-kodane-a-ochutnate-tu-jidla-z-celeho-sveta/",
+          "date": "Tue, 01 Dec 2026 13:03:57 +0000",
+          "ts": 1796130237000
+        },
+        {
+          "source": "printmag",
+          "name": "PRINT Magazine",
+          "title": "The Daily Heller: Lou Danziger at 103 (and Beyond)",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-lou-danziger-at-100-and-beyond/",
+          "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+          "ts": 1796126400000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Řeším tři nejtěžší dealy života, říkal Novotný. Teď Oktagon v Česku končí s vlastními přenosy, jde na Primu",
+          "url": "https://cc.cz/resim-tri-nejtezsi-dealy-zivota-rikal-novotny-ted-oktagon-v-cesku-konci-s-vlastnimi-prenosy-jde-na-primu/",
+          "date": "Tue, 01 Dec 2026 11:57:49 +0000",
+          "ts": 1796126269000
         },
         {
           "source": "fontsinuse",
           "name": "Fonts In Use — staff picks",
-          "title": "Grande Traversée du Massif Central routing",
-          "url": "https://fontsinuse.com/uses/81038/grande-traversee-du-massif-central-routing",
-          "date": "Mon, 30 Nov 2026 09:25:12 +0000",
-          "ts": 1796030712000
+          "title": "Bloomberg Businessweek, November 1, 2026,“The Future of Sports”",
+          "url": "https://fontsinuse.com/uses/81419/bloomberg-businessweek-november-1-2026-the-fu",
+          "date": "Tue, 01 Dec 2026 11:27:19 +0000",
+          "ts": 1796124439000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Vedla hotel, pak zatoužila po glampingu. Sousedé v něm ale viděli uprchlický tábor, tak si sen splnila jinde",
-          "url": "https://cc.cz/vedla-hotel-pak-zatouzila-po-glampingu-sousede-v-nem-ale-videli-uprchlicky-tabor-tak-si-sen-splnila-jinde/",
-          "date": "Mon, 30 Nov 2026 09:08:27 +0000",
-          "ts": 1796029707000
+          "title": "Chcete jít na zahraniční univerzitu? Výběr se řeší roky před přihláškou, říkají na mezinárodní škole",
+          "url": "https://cc.cz/chcete-jit-na-zahranicni-univerzitu-vyber-se-resi-roky-pred-prihlaskou-rikaji-na-mezinarodni-skole/",
+          "date": "Tue, 01 Dec 2026 10:42:45 +0000",
+          "ts": 1796121765000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "ChatGPT po severokorejsku. Tamní režim ukázal vlastní umělou inteligenci, sama ale rozhodne, na co odpoví",
-          "url": "https://cc.cz/chatgpt-po-severokorejsku-tamni-rezim-ukazal-vlastni-umelou-inteligenci-sama-ale-rozhodne-na-co-odpovi/",
-          "date": "Mon, 30 Nov 2026 05:34:18 +0000",
-          "ts": 1796016858000
+          "title": "Chtěli pomoct tátovi, pak svůj nápad prodávali na Wall Street. Jejich aplikaci už použilo přes milion lidí",
+          "url": "https://cc.cz/chteli-pomoct-tatovi-pak-svuj-napad-prodavali-na-wall-street-jejich-aplikaci-uz-pouzilo-pres-milion-lidi/",
+          "date": "Tue, 01 Dec 2026 08:59:00 +0000",
+          "ts": 1796115540000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Sáblíková, Ondra i Tour de France pro amatéry. Sportovní hvězdy a závody spojuje čtvrtmiliardová skupina",
-          "url": "https://cc.cz/sablikova-ondra-i-tour-de-france-pro-amatery-sportovni-hvezdy-a-zavody-spojuje-ctvrtmiliardova-skupina/",
-          "date": "Mon, 30 Nov 2026 05:33:22 +0000",
-          "ts": 1796016802000
+          "title": "Český Comic-Con odhaluje svou vůbec největší hvězdu. Do Prahy dorazí hlavní hrdina Pána prstenů",
+          "url": "https://cc.cz/cesky-comic-con-odhaluje-svou-vubec-nejvetsi-hvezdu-do-prahy-dorazi-hlavni-hrdina-pana-prstenu/",
+          "date": "Tue, 01 Dec 2026 06:32:36 +0000",
+          "ts": 1796106756000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "AI vystřelila český startup k miliardám. Byl by to paradox, ale mohla by zničit internet, říká jeho šéf",
-          "url": "https://cc.cz/ai-vystrelila-cesky-startup-k-miliardam-byl-by-to-paradox-ale-mohla-by-znicit-internet-rika-jeho-sef/",
-          "date": "Mon, 30 Nov 2026 05:31:03 +0000",
-          "ts": 1796016663000
-        },
-        {
-          "source": "font-cz",
-          "name": "Font.cz",
-          "title": "Věnujte předplatné Fontu na rok 2027 jako dárek!",
-          "url": "http://www.font.cz/ostatni/venujte-predplatne-fontu-na-rok-2027-jako-darek.html",
-          "date": "",
-          "ts": null
-        },
-        {
-          "source": "font-cz",
-          "name": "Font.cz",
-          "title": "Ocenění Red Dot Award za návrh redesignu Slovenských železnic",
-          "url": "http://www.font.cz/design/oceneni-red-dot-award-za-navrh-redesignu-slovenskych-zeleznic.html",
-          "date": "",
-          "ts": null
-        },
-        {
-          "source": "font-cz",
-          "name": "Font.cz",
-          "title": "Typofix 1.0 – konference",
-          "url": "http://www.font.cz/pismo/typofix-1-0-konference.html",
-          "date": "",
-          "ts": null
+          "title": "Sázka českých investorů na majitele Mashable vynáší desítky milionů dolarů. Teď z ní postupně vystupují",
+          "url": "https://cc.cz/sazka-ceskych-investoru-na-majitele-mashable-vynasi-desitky-milionu-dolaru-ted-z-ni-postupne-vystupuji/",
+          "date": "Tue, 01 Dec 2026 05:38:16 +0000",
+          "ts": 1796103496000
         }
       ]
     },

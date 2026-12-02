@@ -341,17 +341,16 @@
       "date": "2026-12-01"
     },
     "rge-announcement": {
-      "fails": 0,
-      "date": "2026-11-27",
-      "odkazu": 50
+      "fails": 1,
+      "date": "2026-12-02"
     },
     "rge-onboarding": {
-      "fails": 1,
-      "date": "2026-11-30"
+      "fails": 2,
+      "date": "2026-12-02"
     },
     "rge-newsletter": {
-      "fails": 1,
-      "date": "2026-11-30"
+      "fails": 2,
+      "date": "2026-12-02"
     },
     "rge-welcome": {
       "fails": 1,
@@ -366,7 +365,14 @@
     "omnisend": {
       "working": "https://www.omnisend.com/newsletter",
       "fails": {
-        "https://www.omnisend.com/newsletter": 0
+        "https://www.omnisend.com/newsletter": 1,
+        "https://www.omnisend.com/newsletter-archive": 1,
+        "https://www.omnisend.com/emails": 1,
+        "https://www.omnisend.com/email-archive": 1,
+        "https://www.omnisend.com/resources/newsletter": 1,
+        "https://www.omnisend.com/blog/newsletter": 1,
+        "https://omnisend.beehiiv.com/archive": 1,
+        "https://omnisend.substack.com/archive": 1
       }
     },
     "mailerlite": {

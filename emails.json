@@ -1,54 +1,47 @@
 {
-  "generatedAt": "2026-12-01T04:44:04.961Z",
+  "generatedAt": "2026-12-02T04:42:51.667Z",
   "konkurence": [],
   "inspirace": [],
   "katalogy": [
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 0,
-      "shot": "emails/2026-12-01/_katalog--rge-promo.jpg",
+      "shot": "emails/2026-12-02/_katalog--rge-announcement.jpg",
       "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 0,
-      "shot": "emails/2026-12-01/_katalog--rge-cart.jpg",
+      "shot": "emails/2026-12-02/_katalog--rge-onboarding.jpg",
       "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
     },
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
       "odkazu": 0,
-      "shot": "emails/2026-12-01/_katalog--rge-transactional.jpg",
+      "shot": "emails/2026-12-02/_katalog--rge-newsletter.jpg",
       "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
     }
   ],
   "archivy": [
     {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-01/smartemailing--archiv.jpg"
+      "znacka": "Mailchimp",
+      "key": "mailchimp",
+      "url": "https://mailchimp.com/blog/newsletter",
+      "title": "Marketing Resources | Mailchimp",
+      "shot": "emails/2026-12-02/mailchimp--archiv.jpg"
     },
     {
-      "znacka": "Targito",
-      "key": "targito",
-      "url": "https://www.targito.com/newsletter",
-      "title": "Newsletter - Targito",
-      "shot": "emails/2026-12-01/targito--archiv.jpg"
-    },
-    {
-      "znacka": "Boldem",
-      "key": "boldem",
-      "url": "https://www.boldem.cz/resources/newsletter",
-      "title": "Tak ten píše! 14 tipů pro efektivní e-mail copywriting | Blog | Boldem",
-      "shot": "emails/2026-12-01/boldem--archiv.jpg"
+      "znacka": "ActiveCampaign",
+      "key": "activecampaign",
+      "url": "https://www.activecampaign.com/newsletter",
+      "title": "Blog | ActiveCampaign",
+      "shot": "emails/2026-12-02/activecampaign--archiv.jpg"
     }
   ],
   "poznamky": []
