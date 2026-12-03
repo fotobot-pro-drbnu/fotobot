@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T04:44:23.451Z",
+  "generatedAt": "2026-12-03T03:03:41.779Z",
   "verze": 1,
-  "datum": "2026-12-02",
-  "oknoOd": "2026-11-22",
+  "datum": "2026-12-03",
+  "oknoOd": "2026-11-23",
   "zdroje": [
     {
       "key": "ecommercebridge",
@@ -14,13 +14,93 @@
       "chyba": null,
       "titulStranky": "Ecommerce Bridge Česko",
       "metoda": "odkazy",
-      "pocetPolozek": 35,
+      "pocetPolozek": 36,
       "feedUrl": null,
       "navrhovanyVzor": null,
       "textVypisu": null
     }
   ],
   "clanky": [
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/co-brzdi-ceske-e-shopy-vyzkum-10-000-obchodu-ukazal-opakujici-se-chyby/",
+      "datum": "2026-12-02",
+      "perex": "Jaké technické chyby brzdí e-shopy? Průzkum 10 000 obchodů odhalil nedostatky v cookies, rychlosti, přístupnosti i údržbě webů.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Co brzdí české e-shopy? Výzkum 10 000 obchodů ukázal opakující se chyby",
+        "meta": {
+          "ogTitle": "Co brzdí české e-shopy? Výzkum ukázal chyby",
+          "ogDesc": "Jaké technické chyby brzdí e-shopy? Průzkum 10 000 obchodů odhalil nedostatky v cookies, rychlosti, přístupnosti i údržbě webů.",
+          "published": "2026-12-02T10:57:40+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Co brzdí české e-shopy? Výzkum 10 000 obchodů ukázal opakující se chyby"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\ndnes\n9 min. doba čtení\nCo brzdí české e-shopy? Výzkum 10 000 obchodů ukázal opakující se chyby\n\nCookie lišta nemusí znamenat, že se měření spustí až po souhlasu. Dobré skóre v Lighthouse zase neznamená bezproblémovou přístupnost a pomalý laboratorní test nemusí odpovídat tomu, co zažívají reální zákazníci. Výzkum českých e-shopů ukázal, které technické problémy se opakují nejčastěji.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nCo brzdí české e-shopy? Výzkum 10 000 obchodů ukázal opakující se chyby\nZdroj: ChatGPT\n\nGrew Studio v listopadu analyzovalo české e-shopy v sedmi samostatných studiích. U šesti z nich vycházelo ze vzorku 10 000 obchodů vybraných z 23 290 aktivních e-shopů, které prošly technickou kontrolou. Výsledky následně statisticky převážilo podle reálného zastoupení jednotlivých platforem.\n\nSamostatná studie o cookies pracovala s náhodným výběrem 10 000 obchodů z původního seznamu 28 207 domén. Vyhodnotit se u ní podařilo 8 695 e-shopů. Kompletní přehled výsledků je veřejně dostupný spolu s daty ve formátu CSV.\n\nVýsledky ukazují problémy s cookies, přístupností, rychlostí i zastaralými informacemi. Velká část z nich přitom nevzniká pouze tím, jakou platformu e-shop používá.\n\n„V praxi ide o kombináciu oboch faktorov, no prekvapivo veľká časť problémov je na strane individuálnych nastavení a údržby,“ říká Adam Oliver Kollár z Grew Studio.\n\nCookie lištu má mnoho e-shopů. Měření se ale může spustit dříve\n\nVe studii o cookies mělo cookie lištu 69,1 % vyhodnocených e-shopů. Její přítomnost ale ještě neznamená, že analytické a reklamní nástroje čekají na rozhodnutí návštěvníka.\n\nU 66,4 % e-shopů prohlížeč ještě před prvním kliknutím odeslal požadavek analytické nebo reklamní službě. U 35,2 % se už před interakcí uložila také sledovací cookie.\n\nNejčastěji se před prvním kliknutím objevovala komunikace s:\n\nGoogle Analytics – 53,9 %,\nGoogle Ads – 40,5 %,\nMeta Pixel – 36,8 %,\nSeznam Sklik – 11,2 %,\nMicrosoft Clarity – 6,3 %.\n\nSamotný požadavek na server ještě nemusí znamenat uložení cookie. Například u Google Consent Mode může odejít takzvaný cookieless ping i bez jejího uložení. Právě proto výzkum měřil oba jevy samostatně.\n\n„Až 69,1 % e-shopov má cookies lištu, no medzi e-shopmi s lištou poslalo požiadavku analytickým či reklamným službám ešte pred prvým kliknutím 74,0 % (celkovo 66,4 %, pričom sledovaciu cookie priamo uložilo 35,2 %). Lišta je teda často len vizuálna vrstva, ktorá reálne skripty nebrzdí,“ vysvětluje Kollár.\n\nTÝDENNÍ PODCAST\nUPdate\nProč se měření spouští ještě před souhlasem?\n\nZ auditů e-shopů podle Kollára nejčastěji vycházejí čtyři příčiny.\n\nCookie lišta může být pouze vizuální vrstvou bez technického propojení na měřicí skripty. Problémem bývá také nesprávně nastavený Google Tag Manager, externí pluginy a widgety nebo staré měřicí kódy, které zůstaly v šabloně po přechodu na nové řešení.\n\nProvozovatel si základní kontrolu může udělat i sám. Stačí otevřít e-shop v anonymním okně prohlížeče Chrome a na cookie liště zatím nic nepotvrdit. V nástrojích pro vývojáře přes F12 lze v části Application → Cookies zkontrolovat, zda už prohlížeč neuložil například _ga, _fbp, _gcl_au nebo jinou analytickou či reklamní cookie.\n\nV části Network lze zase zkontrolovat komunikaci s Google Analytics, Metou nebo dalšími službami.\n\nProblém s přístupností našel test u 93,8 % e-shopů\n\nDalší studie př"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/black-friday-pod-drobnohledem-jen-9-sledovanych-produktu-bylo-skutecne-levnejsich/",
+      "datum": "2026-12-02",
+      "perex": "Během Black Friday bylo v Česku alespoň o 5 % levnějších jen 9 % sledovaných produktů. Na Slovensku to bylo 5 %.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Black Friday pod drobnohledem: Jen 9 % sledovaných produktů bylo skutečně levnějších",
+        "meta": {
+          "ogTitle": "Black Friday: Jen 9 % produktů bylo skutečně levnějších",
+          "ogDesc": "Během Black Friday bylo v Česku alespoň o 5 % levnějších jen 9 % sledovaných produktů. Na Slovensku to bylo 5 %.",
+          "published": "2026-12-02T10:22:49+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Black Friday pod drobnohledem: Jen 9 % sledovaných produktů bylo skutečně levnějších"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\ndnes\n4 min. doba čtení\nBlack Friday pod drobnohledem: Jen 9 % sledovaných produktů bylo skutečně levnějších\n\nBěhem Black Friday bylo v Česku alespoň o 5 % levnějších jen 9 % sledovaných produktů. Cenový index porovnával více než tisíc výrobků v 26 kategoriích s jejich běžnou cenou za předchozí období.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nBlack Friday pod drobnohledem: Jen 9 % sledovaných produktů bylo skutečně levnějších\nZdroj: ChatGPT\n\nBlack Friday letos připadl na 27. listopadu, ale slevové akce v mnoha e-shopech běžely několik dní nebo i celý měsíc. Samotné označení produktu jako zlevněného přitom ještě neznamená, že jeho cena byla výrazně nižší než obvykle.\n\nČeský Vyberomat proto od začátku listopadu sledoval vývoj cen vybraných výrobků. K 1. prosinci měl v indexu 1 026 produktů z 26 kategorií.\n\nJen 9 % produktů bylo alespoň o 5 % levnějších\n\nZa skutečně levnější považuje index produkt, jehož aktuální cena klesla alespoň o 5 % pod běžnou úroveň.\n\nBěhem Black Friday tuto hranici splnilo 9 % výrobků.\n\nMedián změny ceny byl přitom 0 %. U typického produktu v porovnávaném vzorku se tedy cena oproti předchozímu období prakticky nezměnila.\n\nNa nejnižší ceně za posledních 30 dní bylo 12 % výrobků.\n\nKde ceny klesaly nejčastěji?\n\nRozdíly mezi jednotlivými kategoriemi byly výrazné.\n\nNejvyšší podíl produktů, které zlevnily alespoň o 5 %, byl u:\n\nfotoaparátů – 33 %,\nkuchyňských robotů – 29 %,\nchytrých hodinek – 26 %,\nherních ovladačů – 25 %,\nherních konzolí – 21 %.\n\nU mobilních telefonů bylo alespoň o 5 % levnějších 19 % výrobků, u vysavačů 15 % a u sluchátek 14 %.\n\nNa opačném konci byly monitory, parfémy, drony, počítače, sušičky a tiskárny. V těchto kategoriích nebyl podle metodiky indexu alespoň o 5 % levnější ani jeden z porovnávaných výrobků.\n\nTÝDENNÍ PODCAST\nUPdate\nNa Slovensku zlevnilo méně produktů\n\nStejný cenový index funguje také pro slovenský trh.\n\nTam bylo během Black Friday alespoň o 5 % levnějších 5 % produktů, v Česku 9 %.\n\nMedián změny ceny byl ale v obou zemích stejný: 0 %.\n\nSlovenský index k 1. prosinci zahrnoval 1 014 produktů ve 26 kategoriích. V Česku tedy výrazněji zlevnila větší část nabídky, ale ani tady se cena u většiny porovnávaných výrobků výrazně nezměnila.\n\nJak se počítá běžná cena?\n\nZákladem porovnání je nejnižší dostupná cena konkrétního výrobku a jeho cenová historie.\n\nZa běžnou cenu se považuje medián cen za posledních 30 dní. Pokud ještě produkt nemá celých 30 dní historie, do výpočtu se zařadí po nejméně deseti dnech sledování.\n\nDo indexu se přitom dostávají pouze produkty, které jsou skladem.\n\nTakový způsob výpočtu ukazuje, zda je aktuální cena neobvykle nízká ve srovnání s tím, za kolik se výrobek běžně prodával.\n\nNení to stejné jako zákonná 30denní cena\n\nBěžná cena v tomto indexu není stejný údaj jako předchozí cena, kterou musí obchodník uvést při oznámení slevy.\n\nPři zlevnění zboží se v Česku zpravidla pracuje s nejnižší cenou, za kterou obchodník produkt nabízel během 30 dní před slevou.\n\nCenový index ale používá medián. Výsledky proto neříkají, zda e-shopy dodržely pravidla pro uvádění slev. Ukazují, zda byly vybrané produkty během Black Friday levnější než obvykle.\n\nNOVINKY Z YOUTUBE KANÁLU\nEcommerce Bridge\n\nPŘIHLÁSIT SE K ODBĚRU\nVýsledky nepokrývají celý český trh\n\nDo analýzy vstupuje vybraná skupina výrobků, ne celý sortiment českých e-shopů.\n\nVýsledek 9 "
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/jak-jazzovy-klub-hogo-fogo-propojil-prodej-vstupenek-meta-ads-a-ai/",
+      "datum": "2026-12-02",
+      "perex": "Hogo Fogo propojilo prodej vstupenek, Meta Ads a AI. ROAS vzrostl o 53 % a cena za prodanou vstupenku klesla o 22 %.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Jak jazzový klub Hogo Fogo propojil prodej vstupenek, Meta Ads a AI",
+        "meta": {
+          "ogTitle": "Jak Hogo Fogo propojilo prodej vstupenek, Meta Ads a AI",
+          "ogDesc": "Hogo Fogo propojilo prodej vstupenek, Meta Ads a AI. ROAS vzrostl o 53 % a cena za prodanou vstupenku klesla o 22 %.",
+          "published": "2026-12-02T08:25:08+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Jak jazzový klub Hogo Fogo propojil prodej vstupenek, Meta Ads a AI"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\ndnes\n9 min. doba čtení\nJak jazzový klub Hogo Fogo propojil prodej vstupenek, Meta Ads a AI\n\nStatické bannery se okoukaly, ROAS v březnu klesl na 1,08 a rozpočet jsme mezi desítky koncertů rozdělovali spíše odhadem. Pro Jazz & Art Club Hogo Fogo v Banské Bystrici jsme proto postavili vlastní aplikaci pro sledování obsazenosti a nasadili videopozvánky od interpretů. Za červen až srpen vzrostl ROAS o 53 % a cena za prodanou vstupenku klesla o 22 % ve srovnání s lednem až květnem. V listopadu jsme do aplikace napojili také Meta Ads, doporučení ke každému koncertu a AI souhrn do e-mailu. Jak to celé funguje a co si z toho může vzít i e-shop?\n\nMartin Bulák\nCEO & PPC špecialista / BOOSTERS\nChceš se přidat k e-commerce expertům jako Martin?\nPřidat se\nÚvod\n/\nČlánky\n/\nJak jazzový klub Hogo Fogo propojil prodej vstupenek, Meta Ads a AI\nZdroj: Boosters\nVstupenka má přesné datum expirace\n\nJazz & Art Club Hogo Fogo v centru Banské Bystrice provozuje od října 2021 Aty Béreš. Klub má vlastní dramaturgický program: každý týden živé koncerty od jazzu, soulu a blues až po experimentálnější projekty, k tomu výstavy, filmové večery ve spolupráci s Filmovým klubem a vlastní bar. Vstupenky prodává přes TicketLIVE a v BOOSTERS mu spravujeme Meta Ads, Google Ads a mailing.\n\nU klubu s desítkami akcí měsíčně nefunguje jedna kampaň na celý měsíční program. Když kapela vyjde na pódium, volné místo v sále už nikdo nekoupí. Stejný rozpočet nasazený na všechno najednou znamená, že peníze jdou i na koncerty, které by se vyprodaly samy, a chybějí tam, kde hrozí poloprázdný sál. Naším úkolem proto nebylo dělat „reklamu na klub“, ale postavit systém, který rozpozná, která akce právě potřebuje pomoc.\n\nKdyž ROAS klesne z 6,92 na 1,08\n\nLeden 2026 začal dobře: ROAS 6,92 a cena za konverzi, tedy za jednu prodanou vstupenku, 6,54 €. Od února se ale čísla zhoršovala.\n\nV březnu jsme do reklamy investovali přibližně o 61 % více než v lednu a výsledek byl výrazně horší. Příčiny byly dvě:\n\nUnavená kreativa. Na všechny akce šel stejný typ banneru: jméno interpreta, datum a místo. Při týdenním programu ho lidé viděli příliš často, CTR klesalo a proklik i konverze zdražily. Jiná statická grafika přinesla podobný výsledek.\nChybějící data o prodeji. Ads Manager ukáže nákupy připsané reklamě, ale ne to, kolik míst je ještě volných. TicketLIVE nešlo přímo propojit s Metou ani Googlem, takže jsme si o aktuální prodeje museli říkat klientovi.\n\nDo toho přišla krize. Od května do konce září byl klub bez vlastních prostor a koncerty pořádal v jiných klubech.\n\nKrok 1: nejdřív pravdivý obraz o prodeji\n\nMísto dalšího ladění kampaní jsme se vrátili k základu: nejdřív pochopit, potom rozhodovat. Pomocí vibe codingu jsme přímo v agentuře postavili webovou aplikaci Hogo Fogo Monitor. První funkční verze vznikla za dva dny. Předcházelo jí ale ladění s TicketLIVE, jehož API nebylo na takové použití připravené, a spolu s jejich programátorem jsme museli dořešit dokumentaci i chyby. Klienta aplikace nestála nic.\n\nAplikace se denně synchronizuje s TicketLIVE a u každé akce ukazuje kapacitu, obsazená a volná místa a procentuální obsazenost. Agentura i klient mají vlastní přihlášení, takže se dívají na stejná čísla.\n\nPřehled v aplikaci Hogo Fogo Monitor, stav k 27. listopadu 2026.\n\nSamotné procento přitom nestačí. Desetiprocentní obsazenost ve velkém sále pro 504 lidí znamená přes 450 volných míst, u malého klubového koncertu pár desítek vstupenek. V apli"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/po-letech-rustu-prisel-zlom-cesi-utraceji-na-cinskych-platformach-o-polovinu-mene/",
+      "datum": "2026-12-02",
+      "perex": "Black Friday 2026 byl nejsilnějším nákupním dnem roku. Útraty na Temu, Shein a AliExpress klesly meziročně o 50 %.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Po letech růstu přišel zlom. Češi utrácejí na čínských platformách o polovinu méně",
+        "meta": {
+          "ogTitle": "Black Friday 2026: Češi omezili nákupy z Číny",
+          "ogDesc": "Black Friday 2026 byl nejsilnějším nákupním dnem roku. Útraty na Temu, Shein a AliExpress klesly meziročně o 50 %.",
+          "published": "2026-12-02T07:33:07+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Po letech růstu přišel zlom. Češi utrácejí na čínských platformách o polovinu méně"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\ndnes\n4 min. doba čtení\nPo letech růstu přišel zlom. Češi utrácejí na čínských platformách o polovinu méně\n\nBlack Friday byl v Česku nejsilnějším nákupním dnem roku. Zatímco celkové útraty rostly, Temu, Shein a AliExpress výrazně oslabily. Češi na nich v listopadu utratili meziročně o 50 % méně a počet transakcí klesl o 67 %.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nPo letech růstu přišel zlom. Češi utrácejí na čínských platformách o polovinu méně\nZdroj: ChatGPT\n\nBlack Friday letos připadl na 27. listopadu a zájem o něj byl silný už před jeho začátkem. Podle průzkumu agentury NMS pro Allegro plánovalo během letošní akce nakupovat 55 % zástupců generace Z. Více než čtvrtina Čechů chtěla slevy využít také k nákupu vánočních dárků.\n\nPo skončení akce přinesla další data tisková zpráva Revolutu. V rámci sledovaného období od začátku roku do 29. listopadu byl 27. listopad nejsilnějším nákupním dnem a Češi během něj utratili více než 3 miliony eur, tedy přibližně 73 milionů korun.\n\nJeště výraznější změna se ale ukázala v tom, kde peníze skončily.\n\nTemu, Shein a AliExpress přišly o polovinu útrat\n\nÚtraty Čechů na třech velkých čínských nákupních platformách – AliExpress, Temu a Shein – klesly v listopadu meziročně o 50 %. Počet transakcí se snížil ještě výrazněji, o 67 %.\n\nZměnil se i jejich podíl na celkových útratách ve třech skupinách obchodníků, které Revolut v analýze sledoval. Z loňských 7,5 % se letos snížil na 3 %.\n\nPokles přichází po změně podmínek pro levné zásilky dovážené do Evropské unie. Od 1. července 2026 se u zásilek do hodnoty 150 eur ze zemí mimo EU uplatňuje dočasné clo ve výši 3 eur za položku celního prohlášení. Do té doby byly takové zásilky od cla osvobozené. Od 1. listopadu přibyl také manipulační poplatek ve výši 2 eur za položku celního prohlášení. Má pokrýt část nákladů na celní kontroly a zpracování velkého množství zásilek přicházejících ze zemí mimo EU.\n\nListopadové výsledky tak zachycují první Black Friday, během kterého už platila obě opatření.\n\nTÝDENNÍ PODCAST\nUPdate\nÚtraty se přesunuly k českým a evropským obchodníkům\n\nSlabší výsledek čínských platforem neznamenal slabší listopad pro maloobchod jako celek. Právě naopak.\n\nCelkové útraty Čechů ve třech sledovaných skupinách obchodníků vzrostly meziročně téměř o 24 %.\n\nNejvětší část připadla na české obchody, které získaly 50 % všech sledovaných útrat. Prodejci se sídlem v EU měli podíl 46 %.\n\nBlack Friday Češi využívají i na vánoční nákupy\n\nPrůzkum NMS ukázal, že 27 % Čechů plánovalo využít Black Friday k nákupu vánočních dárků. Šlo o nejvyšší podíl ze tří sledovaných zemí – Česka, Slovenska a Maďarska.\n\nTéměř polovina nakupujících, konkrétně 48 %, neměla předem pevně vybrané zboží a chtěla během akce procházet nabídky a rozhodnout se podle slev, na které narazí.\n\nKde Češi během Black Friday nakupovali nejčastěji?\n\nMezi nejoblíbenější značky patřily:\n\nAlza,\nAmazon,\nDATART,\nAllegro,\nIKEA.\n\nSeznam zahrnuje velké prodejce elektroniky, marketplace i vybavení pro domácnost. Black Friday se tak už dávno netýká pouze televizí, notebooků nebo mobilů. Do akcí vstupují také kategorie jako kosmetika, drogerie, domácnost, hračky nebo sportovní sortiment.\n\nTaké samotní obchodníci rozšiřují Black Friday na mnohem širší nabídku. Například Alza měla během letošní kampaně v akci kromě elektroniky také domácí spotřebiče, kosmetiku, drogerii"
+      }
+    },
     {
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
@@ -65,81 +145,41 @@
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
       "url": "https://www.ecommercebridge.cz/merchant-center-nemusi-ukazat-cely-problem-kontrola-ctyr-e-shopu-odhalila-chyby-ve-feedech/",
-      "datum": "2026-12-01",
-      "perex": "Kontrola čtyř e-shopů odhalila chybějící značky, neplatná GTIN i špatné údaje o stavu produktů. Merchant Center nemusí ukázat vše.",
-      "autor": "Terézia Papáneková",
+      "datum": null,
+      "perex": null,
+      "autor": null,
       "textKarty": null,
-      "detail": {
-        "h1": "Merchant Center nemusí ukázat celý problém. Kontrola čtyř e-shopů odhalila chyby ve feedech",
-        "meta": {
-          "ogTitle": "Merchant Center nemusí odhalit všechny chyby ve feedu",
-          "ogDesc": "Kontrola čtyř e-shopů odhalila chybějící značky, neplatná GTIN i špatné údaje o stavu produktů. Merchant Center nemusí ukázat vše.",
-          "published": "2026-12-01T08:43:59+00:00",
-          "autor": "Terézia Papáneková",
-          "h1": "Merchant Center nemusí ukázat celý problém. Kontrola čtyř e-shopů odhalila chyby ve feedech"
-        },
-        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n6 min. doba čtení\nMerchant Center nemusí ukázat celý problém. Kontrola čtyř e-shopů odhalila chyby ve feedech\n\nProduktový feed může obsahovat chybějící značky, nesprávná GTIN nebo chybně uvedený stav produktu, aniž by každý problém působil jako klasická chyba v Merchant Center. Kontrola čtyř českých e-shopů ukazuje, proč nestačí sledovat jen diagnostiku Googlu.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nMerchant Center nemusí ukázat celý problém. Kontrola čtyř e-shopů odhalila chyby ve feedech\nZdroj: ChatGPT\n\nU jednoho e-shopu chyběla značka u 1 349 z 1 353 produktů. Jiný měl více než polovinu sortimentu označenou jako použité zboží a u stovek produktů se objevila neplatná GTIN.\n\nData zveřejnil Vladislav Matrosov, spoluzakladatel a CPO společnosti GetProfit.cz, na LinkedInu. Kontrola proběhla 11. a 12. listopadu 2026 na feedech čtyř anonymizovaných e-shopů. Obsahovaly od 1 203 do 17 618 produktů a nástroj je prověřoval podle 43 pravidel Googlu.\n\nVzorek čtyř e-shopů je příliš malý na to, aby výsledky popisovaly stav české e-commerce. Jednotlivé případy ale ukazují problémy, které se vyplatí kontrolovat přímo v produktových datech.\n\nDvěma ze čtyř e-shopů chyběla značka u více než 90 % produktů\n\nNejvýraznější čísla se týkala atributu brand.\n\nU prvního e-shopu nemělo vyplněnou značku 1 349 z 1 353 produktů, tedy 99,7 % katalogu. U druhého šlo o 1 107 z 1 203 produktů, tedy 92 %.\n\nNe každý produkt ale musí mít značku. Google ji vyžaduje u produktů, které mají jasně přiřazenou značku nebo výrobce. U produktů bez jednoznačně přiřazené značky může být atribut nepovinný.\n\nSamotný počet prázdných polí proto ještě neznamená stejný počet chyb. Bez informací o sortimentu jednotlivých e-shopů nelze určit, u kolika produktů byla značka podle pravidel Googlu skutečně povinná.\n\nTÝDENNÍ PODCAST\nUPdate\nVíce než 10 tisíc produktů bylo označeno jako použité\n\nV jednom z větších feedů měla kontrola k dispozici 17 618 produktů. U 10 125 z nich byl atribut condition nastaven na hodnotu used.\n\nTo představuje přibližně 57 % celého sortimentu.\n\nPrávě tento příklad ukazuje rozdíl mezi platným formátem a správným údajem. Hodnota used sama o sobě není chybou. Google u stavu produktu podporuje hodnoty new, used a refurbished.\n\nPokud ale obchod prodává nový produkt a ve feedu ho označí jako použitý, údaj neodpovídá skutečnosti. Automatická kontrola formátu přitom nemusí mít důvod označit samotnou hodnotu used za neplatnou.\n\nMatrosov proto upozorňuje, že technicky přijatelná hodnota ještě nemusí znamenat správná produktová data.\n\n324 neplatných GTIN a dalších 1 484 produktů se shodným kódem\n\nU stejného e-shopu kontrola našla 324 neplatných GTIN. Z nich mělo 199 nesprávnou kontrolní číslici a dalších 125 nesprávný formát.\n\nKromě toho 1 484 produktů sdílelo GTIN s jiným produktem.\n\nGTIN slouží Googlu k jednoznačné identifikaci produktu. Pravidla Merchant Center požadují používat GTIN přidělený výrobcem a u jednotlivých produktů či variant uvádět správný identifikátor. Google zároveň upozorňuje, že se jeden GTIN nemá používat pro rozdílné produkty určené pro stejnou zemi a jazyk se stejnými variantními atributy.\n\nNe všechny produkty ale GTIN mají. U produktů, kterým výrobce identifikátor nepřidělil, ho obchodník nemá vytvářet ani odhadovat.\n\n517 kusů oblečení nemělo základní údaje o variantě\n\nU jednoho z kontrolovaných e-shopů n"
-      }
+      "detail": null
     },
     {
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
       "url": "https://www.ecommercebridge.cz/midasto-pridava-ai-funkce-primo-do-administrace-aby-pomahalo-setrit-stovky-az-tisice-eur-mesicne/",
-      "datum": "2026-12-01",
-      "perex": "Madviso propojuje platformu Midasto s AI. E-shopy mohou automatizovat každodenní procesy a ušetřit stovky až tisíce eur měsíčně.",
-      "autor": "Terézia Papáneková",
+      "datum": null,
+      "perex": null,
+      "autor": null,
       "textKarty": null,
-      "detail": {
-        "h1": "Midasto přidává AI funkce přímo do administrace, aby pomáhalo šetřit stovky až tisíce eur měsíčně",
-        "meta": {
-          "ogTitle": "Madviso: Jak Midasto šetří e-shopům peníze díky AI",
-          "ogDesc": "Madviso propojuje platformu Midasto s AI. E-shopy mohou automatizovat každodenní procesy a ušetřit stovky až tisíce eur měsíčně.",
-          "published": "2026-12-01T07:51:22+00:00",
-          "autor": "Terézia Papáneková",
-          "h1": "Midasto přidává AI funkce přímo do administrace, aby pomáhalo šetřit stovky až tisíce eur měsíčně"
-        },
-        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n9 min. doba čtení\nMidasto přidává AI funkce přímo do administrace, aby pomáhalo šetřit stovky až tisíce eur měsíčně\n\nE-shop k pronájmu, nebo e-shop na míru? Firmy při výběru e-commerce řešení často narážejí na kompromis mezi cenou krabicového systému a flexibilitou vlastního vývoje. Karol Woltemar, zakladatel e-commerce platformy Midasto a jednatel agentury Madviso, vysvětluje, proč se samotný vývoj dnes stává komoditou, jak tým platformu denně testuje na vlastních e-shopech a proč může být kombinace pronájmu, vývoje na míru a AI v jednom systému pro rostoucí firmy výhodnější než klasické krabicové řešení.\n\nKarol Woltemar\nKonzultant a zakladateľ agentúry Madviso\nChceš se přidat k e-commerce expertům jako Karol?\nPřidat se\nÚvod\n/\nČlánky\n/\nMidasto přidává AI funkce přímo do administrace, aby pomáhalo šetřit stovky až tisíce eur měsíčně\nZdroj: Madviso\nPlatforma, která vznikla z praxe, nikoliv z prezentace\n\nMidasto nevzniklo jako produkt, který se nejprve naprogramoval a následně se pro něj hledali zákazníci. Karol Woltemar a jeho tým, který dnes stojí za agenturou Madviso, realizovali stovky digitálních projektů pro e-commerce a B2B firmy a opakovaně při nich naráželi na stejný problém. Krabicová řešení byla levná a rychlá, ale u specifických obchodních procesů narážela na své limity. Vývoj na míru byl zase pro menší a střední firmy zbytečně drahý a pomalý.\n\n„Potřebovali jsme platformu, která umožní spustit e-shop rychle a za rozumné peníze, ale zároveň nás nebude omezovat, až klient vyroste a bude potřebovat individuální řešení. Na trhu jsme ji tehdy nenašli, tak jsme si ji postavili,“ říká Woltemar.\n\nDůležitým rozdílem je, že tým platformu denně využívá na vlastních e-commerce projektech. Na Midastu provozuje vlastní sportovní e-shopy Trenujeme.sk, které působí na Slovensku, v Česku, Maďarsku a Slovinsku. Každou novou funkci tak nejprve ověřuje v reálném provozu se skutečnými objednávkami, skladem a marketingem.\n\n„Nejsme jen dodavatelem technologie. Jsme zároveň vlastním klientem a můžeme řadu funkcí otestovat. Když nás něco v administraci zdržuje nebo v ní něco chybí, doplníme to,“ dodává Woltemar.\n\nPronájem i e-shop na míru v jednom systému\n\nVětšina firem si dnes vybírá mezi dvěma světy. Buď e-shop k pronájmu s rychlým startem a nízkými náklady, nebo vývoj na míru s plnou flexibilitou. Midasto tyto dva světy spojuje. Firma může začít s e-shopem k pronájmu, který zahrnuje hosting, bezplatné aktualizace a technickou podporu v ceně. Když byznys vyroste, nemusí platformu měnit.\n\n„Replatforming je jednou z nejdražších a nejrizikovějších věcí, které může e-shop podstoupit. S Midastem firma začíná pronájmem, a když přijde čas, doplňujeme individuální funkce přesně tam, kde je byznys potřebuje. Zákazník nezačíná od nuly, pouze rozšiřuje to, co mu už funguje,“ vysvětluje Woltemar.\n\nV praxi to znamená individuální řešení obchodních procesů. Propojení se skladovými systémy a ERP, napojení na dodavatele, specifická cenová logika pro velkoobchod, digitalizace B2B objednávek nebo funkce, které standardní krabicová řešení nenabízejí. Vylepšení se realizují tam, kde mají pro konkrétní byznys největší obchodní přínos, nikoliv tam, kde je to technologicky nejjednodušší.\n\nExpanze na nové trhy z jedné administrace\n\nSamostatnou kapitolou je zahraniční expanze. Midasto je od základu koncipováno jako multidoménová a vícejazyčná platforma. Více domén, jazyků i měn funguje v jedné administraci, produkt"
-      }
+      "detail": null
     },
     {
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
       "url": "https://www.ecommercebridge.cz/e-shop-v-odpovedich-ai-nestaci-seo-rozhoduje-i-to-co-o-vas-pisi-ostatni/",
-      "datum": "2026-12-01",
-      "perex": "AI si obraz o e-shopu skládá i z médií, recenzí a dalších webů. Jeden PR článek ale místo v ChatGPT negarantuje.",
-      "autor": "Terézia Papáneková",
+      "datum": null,
+      "perex": null,
+      "autor": null,
       "textKarty": null,
-      "detail": {
-        "h1": "E-shop v odpovědích AI: Nestačí SEO. Rozhoduje i to, co o vás píší ostatní",
-        "meta": {
-          "ogTitle": "Nestačí SEO. O viditelnosti e-shopu v AI rozhodují i zmínky",
-          "ogDesc": "AI si obraz o e-shopu skládá i z médií, recenzí a dalších webů. Jeden PR článek ale místo v ChatGPT negarantuje.",
-          "published": "2026-12-01T07:26:51+00:00",
-          "autor": "Terézia Papáneková",
-          "h1": "E-shop v odpovědích AI: Nestačí SEO. Rozhoduje i to, co o vás píší ostatní"
-        },
-        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n8 min. doba čtení\nE-shop v odpovědích AI: Nestačí SEO. Rozhoduje i to, co o vás píší ostatní\n\nAI si informace o značkách neskládá jen z jejich vlastních webů. Výzkumy ukazují význam médií, recenzí, diskusí i dalších externích zdrojů. Zatím však neexistuje recept, který by e-shopu garantoval místo v odpovědích ChatGPT nebo Gemini.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nE-shop v odpovědích AI: Nestačí SEO. Rozhoduje i to, co o vás píší ostatní\nZdroj: ChatGPT\n\nKdyž se zákazník zeptá AI asistenta, kde má nakoupit nebo který produkt si má vybrat, e-shop už nesoutěží jen o pozici ve výsledcích vyhledávání. Rozhoduje i to, zda ho AI vůbec zná, v jakém kontextu ho zmíní a z jakých zdrojů při odpovědi vychází.\n\nDosavadní výzkumy naznačují, že významnou roli přitom mají informace mimo vlastní web firmy. Neznamená to však, že více PR článků automaticky přinese více doporučení v ChatGPT. Data zatím ukazují souvislosti, ne jednoduchou příčinu a následek.\n\nVětšina citací nevychází z webu samotné značky\n\nMuck Rack v říjnové analýze uvádí, že více než 84 % citací v odpovědích AI pocházelo z earned a third-party zdrojů. Do této široké kategorie patří žurnalistika, vládní a neziskové weby, akademický výzkum, encyklopedické zdroje i obsah třetích stran.\n\nSamotná žurnalistika tvořila v zářijovém měření 22 % citací. Podíl obsahu na vlastních webech značek dosáhl 15,2 %.\n\nData tedy neříkají, že média jsou jedinou nebo automaticky nejsilnější cestou do odpovědí AI. Ukazují však, že AI při tvorbě odpovědí ve velké míře pracuje i s informacemi, které firma sama nekontroluje.\n\nPři budování této externí stopy podle Martina Šemíka, zakladatele a CEO agentury Surikata, pomáhá, pokud má e-shop co nabídnout i mimo vlastní web. Například data, průzkum nebo odborný pohled na téma. „Začal bych u témat, která mají hodnotu pro redakce. E-shop může nabídnout vlastní průzkum, data o tom, jak se mění nákupní chování, nebo odborný komentář k tomu, co lidé právě řeší,“ říká Šemík.\n\nS viditelností v AI souvisejí i diskuse a další weby\n\nAhrefs analyzoval 10 tisíc amerických značek a 260 milionů neznačkových otázek v Google AI Overviews, AI Mode a ChatGPT. Porovnával, jak často AI jednotlivé značky zmiňuje s tím, jak často se objevují na externích webech.\n\nNejsilnější korelaci měly zmínky na Redditu ve vláknech, která se zobrazovala ve výsledcích Googlu. Dosáhly skóre 0,75. Zmínky na webových stránkách dosáhly 0,70 a zmínky ve zpravodajských článcích 0,67.\n\nMediální pokrytí tedy s viditelností značky v AI výrazně souviselo, ale v této analýze nevykazovalo silnější korelaci než širší zmínky na webu.\n\nVýsledky však neprokazují, že více zmínek přímo způsobí vyšší viditelnost v AI. Ahrefs upozorňuje, že jde o korelaci a část vztahu vysvětluje i samotná velikost značky. Když výzkumníci porovnávali značky s podobným objemem vyhledávání, souvislost mezi webovými zmínkami a viditelností v AI zůstala, byla však slabší.\n\n„Odborná a zpravodajská média dávají značce kontext a důvěryhodnost. Recenze a zákaznická hodnocení zase přinášejí konkrétní zkušenosti s produktem nebo nákupem,“ vysvětluje Šemík. V českém prostředí by podle něj e-shopy neměly zapomínat ani na srovnávače a místní diskusní weby. Základem mají být aktuální a konzistentní informace napříč jednotlivými zdroji.\n\nTÝDENNÍ PODCAST\nUPdate\nDá se změřit, že PR dostalo e-shop do odpově"
-      }
+      "detail": null
     },
     {
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
       "url": "https://www.ecommercebridge.cz/temu-prijalo-zmeny-pro-eu-konci-nektere-natlakove-praktiky/",
-      "datum": "2026-11-30",
-      "perex": "Temu přijalo závazky pro EU. Mění slevy, recenze, vratky i nátlakové prvky při nakupování. Nejde o novou pokutu.",
-      "autor": "Terézia Papáneková",
+      "datum": null,
+      "perex": null,
+      "autor": null,
       "textKarty": null,
-      "detail": {
-        "h1": "Temu přijalo změny pro EU. Končí některé nátlakové praktiky",
-        "meta": {
-          "ogTitle": "Temu v EU mění slevy, recenze i nátlakové praktiky",
-          "ogDesc": "Temu přijalo závazky pro EU. Mění slevy, recenze, vratky i nátlakové prvky při nakupování. Nejde o novou pokutu.",
-          "published": "2026-11-30T08:00:20+00:00",
-          "autor": "Terézia Papáneková",
-          "h1": "Temu přijalo změny pro EU. Končí některé nátlakové praktiky"
-        },
-        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\n30. listopadu 2026\n5 min. doba čtení\nTemu přijalo změny pro EU. Končí některé nátlakové praktiky\n\nTemu se zavázalo upravit několik praktik, které evropské spotřebitelské orgány označily za zavádějící nebo nátlakové. Změny se týkají slev, recenzí, cenových informací, vratek i prvků, které tlačí zákazníka k rychlému nákupu.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nTemu přijalo změny pro EU. Končí některé nátlakové praktiky\nZdroj: ChatGPT\n\nTemu se zavázalo upravit několik praktik, které evropské spotřebitelské orgány označily za zavádějící nebo nátlakové. Změny se týkají slev, recenzí, cenových informací, vratek i prvků, které tlačí zákazníka k rychlému nákupu.\n\nOdebírejte pravidelný\necommerce newsletter\nPřihlaste se do denního, nebo týdenního newsletteru, se kterým vám nic neunikne 🚀\nDenní newsletter\nTýdenní newsletter\n\nSouhlasím se zpracováním mnou uvedených osobních údajů a s použitím emailové adresy za účelem zasílání zpráv v souladě s Podmínkami zasílání newletterů. Vyplněním formuláře a jeho odesláním potvrzujete, že jste se seznámili s informacemi o zpracování a ochraně osobních údajů\n\nEvropská síť orgánů na ochranu spotřebitelů CPC přijala 26. listopadu závazky Temu po koordinovaném vyšetřování, které vedly orgány v Irsku, Belgii a Německu pod koordinací Evropské komise. Podle irských spotřebitelských orgánů šlo dosud o nejširší řízení sítě CPC podle počtu zkoumaných problémů.\n\nTemu už část změn zavedlo. Závazky se mají uplatňovat v celé EU i Evropském hospodářském prostoru a vnitrostátní orgány budou jejich plnění dál kontrolovat.\n\nKončí hlášení typu „téměř vyprodáno“\n\nTemu se zavázalo přestat na hlavní stránce a produktových stránkách používat zprávy typu „almost sold out“, které vytvářejí tlak na rychlé dokončení nákupu.\n\nSíť CPC už v roce 2024 mezi problematickými praktikami uváděla nepravdivá tvrzení o omezené dostupnosti produktů nebo falešné časové limity na dokončení nákupu.\n\nUpozornění na skutečně nízký stav zásob samo o sobě problém není. Zavádějící je vytvářet dojem, že produktu zbývá málo nebo že zákazník musí nakoupit okamžitě, pokud to neodpovídá skutečnosti.\n\nSleva musí být slevou, ne jen porovnáním cen\n\nPodle Evropské komise musí Temu zřetelněji odlišovat skutečnou slevu od obyčejného porovnání ceny s referenční cenou. Zákazník má ještě před dokončením objednávky vidět také všechny uplatnitelné daně a poplatky.\n\nFalešné slevy patřily mezi praktiky, které síť CPC vytkla Temu už při zahájení řízení v listopadu 2024. Orgány tehdy platformě vytýkaly vytváření dojmu snížené ceny i v případech, kdy o skutečnou slevu nešlo.\n\nTÝDENNÍ PODCAST\nUPdate\n„Spin the wheel“ už nebude podmínkou vstupu\n\nTemu odstraní z evropských verzí webu, aplikace i reklam prvky, které zákazníka nutily hrát hru, aby se dostal k samotnému marketplace.\n\nOrgány jako příklad uvádějí známé „spin the wheel“. Při předchozím vyšetřování upozorňovaly také na případy, kdy u podobných her nebyly dostatečně viditelné podmínky získání odměny.\n\nZávazek se netýká zákazu všech herních prvků v e-commerce. Jde o případy, kdy se zákazník musí do hry zapojit, aby se vůbec dostal k nákupu.\n\nTemu má posílit kontrolu falešných recenzí\n\nSíť CPC už v roce 2024 kritizovala, že Temu neposkytovalo dostatečné informace o tom, jak ověřuje pravost recenzí. Vnitrostátní orgány zároveň podle Evropské komise našly hodnocení, u nichž měly po"
-      }
+      "detail": null
     },
     {
       "zdroj": "ecommercebridge",
@@ -155,36 +195,6 @@
       "zdroj": "ecommercebridge",
       "titul": "Prečítať článok",
       "url": "https://www.ecommercebridge.cz/novinky-z-e-commerce-48-2026-skodlivy-kod-na-e-shopech-nova-pravidla-pro-platformy-a-blokovani-ai/",
-      "datum": null,
-      "perex": null,
-      "autor": null,
-      "textKarty": null,
-      "detail": null
-    },
-    {
-      "zdroj": "ecommercebridge",
-      "titul": "Prečítať článok",
-      "url": "https://www.ecommercebridge.cz/319-milionu-na-trzbach-nestaci-ktera-cisla-ukazuji-skutecny-rust-e-shopu/",
-      "datum": null,
-      "perex": null,
-      "autor": null,
-      "textKarty": null,
-      "detail": null
-    },
-    {
-      "zdroj": "ecommercebridge",
-      "titul": "Prečítať článok",
-      "url": "https://www.ecommercebridge.cz/vernostni-programy-pod-lupou-co-zakazniky-privadi-zpet-a-kdy-se-e-shopum-vyplati/",
-      "datum": null,
-      "perex": null,
-      "autor": null,
-      "textKarty": null,
-      "detail": null
-    },
-    {
-      "zdroj": "ecommercebridge",
-      "titul": "Prečítať článok",
-      "url": "https://www.ecommercebridge.cz/roas-vypada-dobre-kolik-objednavek-ale-reklama-skutecne-prinesla/",
       "datum": null,
       "perex": null,
       "autor": null,
