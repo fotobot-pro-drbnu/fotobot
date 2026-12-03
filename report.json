@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-03T03:01:00.420Z",
+  "runAt": "2026-12-03T04:40:38.958Z",
   "date": "2026-12-03",
   "pixelThreshold": 0.07,
   "tema": "automatizace",
@@ -8,7 +8,7 @@
     "ok": 76,
     "failed": 0,
     "suspicious": 1,
-    "changed": 18,
+    "changed": 2,
     "queue": 0,
     "deep": 14,
     "naseNovinky": 0
@@ -130,130 +130,18 @@
   ],
   "changed": [
     {
-      "key": "nas-web",
-      "url": "https://ecomail.cz/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/nas-web.jpg",
-      "h1": "E-mailing, který zvládne každý"
-    },
-    {
-      "key": "nas-agent",
-      "url": "https://ecomail.cz/funkce/ai/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/nas-agent.jpg",
-      "h1": "Ahoj, já jsem EMA\n\nDo čeho se pustíme?"
-    },
-    {
-      "key": "emailmachine",
-      "url": "https://emailmachine.cz/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/emailmachine.jpg",
-      "h1": "E-mailové kampaně bez komplikací"
-    },
-    {
       "key": "klaviyo",
       "url": "https://www.klaviyo.com/",
-      "why": "obraz 19.1 % + struktura (H1/CTA/og:image/CSS)",
+      "why": "obraz 19.1 %",
       "shot": "changed/2026-12-03/klaviyo.jpg",
       "h1": "Your AI marketing agent, always a step ahead"
     },
     {
-      "key": "brevo",
-      "url": "https://www.brevo.com/",
+      "key": "expertsender",
+      "url": "https://expertsender.com/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/brevo.jpg",
-      "h1": "Turn Every\nEmail\nSMS\nOrder\nInteraction\ninto a Lifetime Customer"
-    },
-    {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/mailerlite.jpg",
-      "h1": "Create\nemail marketing\nautomations\nlanding pages\nsignup forms\nwebsites\nyour audience will love"
-    },
-    {
-      "key": "omnisend",
-      "url": "https://www.omnisend.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/omnisend.jpg",
-      "h1": "Email & SMS marketing platform"
-    },
-    {
-      "key": "moosend",
-      "url": "https://moosend.com/",
-      "why": "obraz 7.9 % + struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/moosend.jpg",
-      "h1": "Send, Convert, Repeat: Delight your audience in every email​"
-    },
-    {
-      "key": "sender",
-      "url": "https://www.sender.net/",
-      "why": "obraz 62.0 % + struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/sender.jpg",
-      "h1": "Email marketing that sells without the hassle"
-    },
-    {
-      "key": "sendpulse",
-      "url": "https://sendpulse.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/sendpulse.jpg",
-      "h1": "AI-driven email and chatbot marketing platform"
-    },
-    {
-      "key": "sendx",
-      "url": "https://www.sendx.io/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/sendx.jpg",
-      "h1": "No more sending in the dark."
-    },
-    {
-      "key": "dotdigital",
-      "url": "https://dotdigital.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/dotdigital.jpg",
-      "h1": "Automation that frees you to be human"
-    },
-    {
-      "key": "edrone",
-      "url": "https://edrone.me/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/edrone.jpg",
-      "h1": "Give customers a reason to buy more and come back"
-    },
-    {
-      "key": "resend",
-      "url": "https://resend.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/resend.jpg",
-      "h1": "Email for\ndevelopers"
-    },
-    {
-      "key": "e-goi",
-      "url": "https://www.e-goi.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/e-goi.jpg",
-      "h1": "Turn every customer signal into a sale. Online and in-store."
-    },
-    {
-      "key": "doppler",
-      "url": "https://www.fromdoppler.com/en/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/doppler.jpg",
-      "h1": "Multi-channel Marketing, simple and AI-powered"
-    },
-    {
-      "key": "nas-ebooky",
-      "url": "https://ecomail.cz/ebooky/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/nas-ebooky.jpg",
-      "h1": "Vzdělávejte se v e‑mailingu\ns našimi e‑booky"
-    },
-    {
-      "key": "nas-adresar-partneru",
-      "url": "https://ecomail.cz/certifikace-partneri/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-03/nas-adresar-partneru.jpg",
-      "h1": "Certifikovaní partneři"
+      "shot": "changed/2026-12-03/expertsender.jpg",
+      "h1": "Boost your e-commerce sales with \npersonalization"
     }
   ],
   "suspicious": [
@@ -285,11 +173,10 @@
       "path": "latest/nas-web.jpg",
       "fullPath": "full/nas-web.jpg",
       "attempts": 1,
-      "pixelDiff": 0.002990196078431372,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/nas-web.jpg"
+      "pixelDiff": 0.0026899509803921568,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "nas-agent",
@@ -311,11 +198,10 @@
       "path": "latest/nas-agent.jpg",
       "fullPath": "full/nas-agent.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0013602941176470587,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/nas-agent.jpg"
+      "pixelDiff": 0.0004963235294117647,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "smartemailing",
@@ -386,7 +272,7 @@
       "suspicious": false,
       "path": "latest/leadhub.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0010171568627450982,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -411,7 +297,7 @@
       "suspiciousWhy": "rozbite obrazky (40/71), nenacetl se stylesheet",
       "path": "latest/targito.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0026286764705882354,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -435,7 +321,7 @@
       "suspicious": false,
       "path": "latest/incomaker.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00014705882352941175,
+      "pixelDiff": 0.00007352941176470588,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -483,11 +369,10 @@
       "suspicious": false,
       "path": "latest/emailmachine.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0659375,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/emailmachine.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "smartmailer",
@@ -532,7 +417,7 @@
       "suspicious": false,
       "path": "latest/intelimail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00007352941176470588,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -556,7 +441,7 @@
       "suspicious": false,
       "path": "latest/quanda.jpg",
       "attempts": 1,
-      "pixelDiff": 0.010778186274509804,
+      "pixelDiff": 0.008419117647058823,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -642,7 +527,7 @@
       "health": {
         "ruleCount": 5622,
         "imgBroken": 2,
-        "imgTotal": 161,
+        "imgTotal": 157,
         "bodyHeight": 7268,
         "failedResources": 1
       },
@@ -677,9 +562,9 @@
       "path": "latest/klaviyo.jpg",
       "attempts": 1,
       "pixelDiff": 0.1910661764705882,
-      "structChanged": true,
+      "structChanged": false,
       "changed": true,
-      "changeReason": "obraz 19.1 % + struktura (H1/CTA/og:image/CSS)",
+      "changeReason": "obraz 19.1 %",
       "changedPath": "changed/2026-12-03/klaviyo.jpg"
     },
     {
@@ -701,11 +586,10 @@
       "suspicious": false,
       "path": "latest/brevo.jpg",
       "attempts": 1,
-      "pixelDiff": 0.008590686274509804,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/brevo.jpg"
+      "pixelDiff": 0.0031801470588235293,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "mailerlite",
@@ -726,11 +610,10 @@
       "suspicious": false,
       "path": "latest/mailerlite.jpg",
       "attempts": 1,
-      "pixelDiff": 0.061421568627450976,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/mailerlite.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "omnisend",
@@ -751,11 +634,10 @@
       "suspicious": false,
       "path": "latest/omnisend.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0052634803921568635,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/omnisend.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "activecampaign",
@@ -834,7 +716,7 @@
       "url": "https://www.constantcontact.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.constantcontact.com/?__cf_chl_rt_tk=hoaIuodbr3UerlZuXv4IbCU40u9mxq.KQvINKSxj1E8-1796266657-1.0.1.1-AchISldSYKfK968.U551vk9quLI8K.Y08q6KoPyeB.Y",
+      "finalUrl": "https://www.constantcontact.com/?__cf_chl_rt_tk=tVr5dpvVUOBuMNWVpq6TLfi7YfDYVlQuOR546DI1kOw-1796272645-1.0.1.1-xwRmHZIcYcLtlOWJ5lW21sdpUUrDjI248mF5N1Bo_gc",
       "health": {
         "ruleCount": 235,
         "imgBroken": 0,
@@ -848,7 +730,7 @@
       "suspicious": false,
       "path": "latest/constantcontact.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00002450980392156863,
+      "pixelDiff": 0.0003676470588235294,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -860,10 +742,10 @@
       "status": 200,
       "finalUrl": "https://www.aweber.com/",
       "health": {
-        "ruleCount": 13,
+        "ruleCount": 9,
         "imgBroken": 0,
         "imgTotal": 24,
-        "bodyHeight": 10085,
+        "bodyHeight": 9865,
         "failedResources": 0
       },
       "title": "AWeber | Email Marketing & More for Small Businesses",
@@ -872,7 +754,7 @@
       "suspicious": false,
       "path": "latest/aweber.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00001838235294117647,
+      "pixelDiff": 0.0000061274509803921575,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -888,7 +770,7 @@
         "imgBroken": 5,
         "imgTotal": 167,
         "bodyHeight": 10597,
-        "failedResources": 0
+        "failedResources": 2
       },
       "title": "Email Marketing and Automation Platform | Moosend",
       "struct": "42e697ada205bd592b4260c72d9979772e55da4b",
@@ -896,11 +778,10 @@
       "suspicious": false,
       "path": "latest/moosend.jpg",
       "attempts": 1,
-      "pixelDiff": 0.07909313725490195,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "obraz 7.9 % + struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/moosend.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "sender",
@@ -921,11 +802,10 @@
       "suspicious": false,
       "path": "latest/sender.jpg",
       "attempts": 1,
-      "pixelDiff": 0.6201409313725491,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "obraz 62.0 % + struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/sender.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "benchmarkemail",
@@ -935,8 +815,8 @@
       "finalUrl": "https://www.benchmarkemail.com/",
       "health": {
         "ruleCount": 1066,
-        "imgBroken": 0,
-        "imgTotal": 51,
+        "imgBroken": 1,
+        "imgTotal": 52,
         "bodyHeight": 11265,
         "failedResources": 0
       },
@@ -970,7 +850,7 @@
       "suspicious": false,
       "path": "latest/emailoctopus.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00018995098039215687,
+      "pixelDiff": 0.0011213235294117647,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -994,7 +874,7 @@
       "suspicious": false,
       "path": "latest/mailjet.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0003676470588235294,
+      "pixelDiff": 0.003235294117647059,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1007,8 +887,8 @@
       "finalUrl": "https://www.mailercloud.com/",
       "health": {
         "ruleCount": 5242,
-        "imgBroken": 1,
-        "imgTotal": 99,
+        "imgBroken": 0,
+        "imgTotal": 98,
         "bodyHeight": 11382,
         "failedResources": 0
       },
@@ -1042,7 +922,7 @@
       "suspicious": false,
       "path": "latest/elasticemail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0009865196078431373,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1066,11 +946,10 @@
       "suspicious": false,
       "path": "latest/sendpulse.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0026348039215686276,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/sendpulse.jpg"
+      "pixelDiff": 0.00016544117647058825,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "sendx",
@@ -1092,10 +971,9 @@
       "path": "latest/sendx.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/sendx.jpg"
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "mailmodo",
@@ -1116,7 +994,7 @@
       "suspicious": false,
       "path": "latest/mailmodo.jpg",
       "attempts": 1,
-      "pixelDiff": 0.006004901960784314,
+      "pixelDiff": 0.05069240196078431,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1126,7 +1004,7 @@
       "url": "https://www.drip.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.drip.com/?__cf_chl_rt_tk=1K9lCFUP5fRr1fx234XbyPkpxbN6oHGR0gtkIun1_Bc-1796266684-1.0.1.1-9LDiALHWZpDngHYbWdnYZr58VGzsGBcUL4uMSBs_CCI",
+      "finalUrl": "https://www.drip.com/?__cf_chl_rt_tk=yj63i93_lijnud0qMqDXmelz7w8TSBC11NbscknGHww-1796272671-1.0.1.1-zWavicsZFARhraY.UKNw0VTWGib1bWn3v.RGxngwzes",
       "health": {
         "ruleCount": 235,
         "imgBroken": 1,
@@ -1140,7 +1018,7 @@
       "suspicious": false,
       "path": "latest/drip.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00002450980392156863,
+      "pixelDiff": 0.000030637254901960784,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1150,7 +1028,7 @@
       "url": "https://kit.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://kit.com/?__cf_chl_rt_tk=hoWaYfeZIKBQH9ls8wIOQFFa.HvXajPltaIldYG1gY4-1796266688-1.0.1.1-hwBhIUCCETpsA51gKTUIeKzOl5DYyf4m0VxBj1Hzk78",
+      "finalUrl": "https://kit.com/?__cf_chl_rt_tk=Illq9zAT6jcJPVaFzaRfYu8RZEA_W3brbxrfNswQxD0-1796272677-1.0.1.1-PMINt66bcroMMQFPkzDlhAfWcPS09wi453jdM4brpyI",
       "health": {
         "ruleCount": 47,
         "imgBroken": 0,
@@ -1164,7 +1042,7 @@
       "suspicious": false,
       "path": "latest/kit.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
+      "pixelDiff": 0.00031249999999999995,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1236,7 +1114,7 @@
       "suspicious": false,
       "path": "latest/loops.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00004289215686274509,
+      "pixelDiff": 0.002352941176470588,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1270,7 +1148,7 @@
       "url": "https://encharge.io/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://encharge.io/?__cf_chl_rt_tk=8bLoO9rMYTacu1_HcNo0fU2D5mz5PxKiIrE4R9iXzFY-1796266697-1.0.1.1-pnvyvs8YmtY_YOoYysEFMpziPfPUz9Z2K8h9y1aiq0Y",
+      "finalUrl": "https://encharge.io/?__cf_chl_rt_tk=uGgoH6szYzSGmlhZuxdtopRtEsfkAc6WZ7HVI0prGpA-1796272686-1.0.1.1-Cd1jElIFOjLsKrjV3u9BPuQSo2PpMcJjOFOdKVDIzLU",
       "health": {
         "ruleCount": 235,
         "imgBroken": 0,
@@ -1284,7 +1162,7 @@
       "suspicious": false,
       "path": "latest/encharge.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00035539215686274507,
+      "pixelDiff": 0.00002450980392156863,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1308,7 +1186,7 @@
       "suspicious": false,
       "path": "latest/ortto.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00009803921568627452,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1332,7 +1210,7 @@
       "suspicious": false,
       "path": "latest/sendlane.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0005392156862745099,
+      "pixelDiff": 0.0006862745098039215,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1396,7 +1274,7 @@
         "imgBroken": 0,
         "imgTotal": 58,
         "bodyHeight": 9428,
-        "failedResources": 0
+        "failedResources": 1
       },
       "title": "Dotdigital: Cross-channel marketing automation platform",
       "struct": "950417abe8dd4b6361a7f7c8209b7e5c674e4fba",
@@ -1405,10 +1283,9 @@
       "path": "latest/dotdigital.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/dotdigital.jpg"
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "cleverreach",
@@ -1453,7 +1330,7 @@
       "suspicious": false,
       "path": "latest/rapidmail.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
+      "pixelDiff": 0.00027573529411764705,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1469,7 +1346,7 @@
         "imgBroken": 0,
         "imgTotal": 38,
         "bodyHeight": 7546,
-        "failedResources": 13
+        "failedResources": 10
       },
       "title": "Email Marketing Software | Email, SMS, Whatsapp - ActiveTrail",
       "struct": "79953882c5d26f1124a71324cca29b4fff74a556",
@@ -1514,7 +1391,7 @@
       "finalUrl": "https://acumbamail.com/en/",
       "health": {
         "ruleCount": 1750,
-        "imgBroken": 23,
+        "imgBroken": 24,
         "imgTotal": 86,
         "bodyHeight": 6810,
         "failedResources": 1
@@ -1537,22 +1414,23 @@
       "status": 200,
       "finalUrl": "https://expertsender.com/",
       "health": {
-        "ruleCount": 4444,
+        "ruleCount": 4318,
         "imgBroken": 0,
         "imgTotal": 2132,
         "bodyHeight": 7582,
         "failedResources": 0
       },
       "title": "Marketing Automation for e-commerce | ExpertSender",
-      "struct": "5c24d49a236dacf8ffa7693b2771a961e61a230c",
+      "struct": "d928062ab5653a6160b768ec9ffbcc0bc9d1959c",
       "h1": "Boost your e-commerce sales with \npersonalization",
       "suspicious": false,
       "path": "latest/expertsender.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-03/expertsender.jpg"
     },
     {
       "key": "manago-ai",
@@ -1573,7 +1451,7 @@
       "suspicious": false,
       "path": "latest/manago-ai.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00001838235294117647,
+      "pixelDiff": 0.00006127450980392157,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1597,11 +1475,10 @@
       "suspicious": false,
       "path": "latest/edrone.jpg",
       "attempts": 1,
-      "pixelDiff": 0.004662990196078431,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/edrone.jpg"
+      "pixelDiff": 0.005759803921568628,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "resend",
@@ -1622,11 +1499,10 @@
       "suspicious": false,
       "path": "latest/resend.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00006740196078431374,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/resend.jpg"
+      "pixelDiff": 0.0014338235294117645,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "sessy",
@@ -1671,7 +1547,7 @@
       "suspicious": false,
       "path": "latest/termii.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00034313725490196074,
+      "pixelDiff": 0.0020833333333333333,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1719,7 +1595,7 @@
       "suspicious": false,
       "path": "latest/unifonic-ar.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0006862745098039215,
+      "pixelDiff": 0.0007291666666666667,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1767,11 +1643,10 @@
       "suspicious": false,
       "path": "latest/e-goi.jpg",
       "attempts": 1,
-      "pixelDiff": 0.020018382352941174,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/e-goi.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "mailtarget",
@@ -1841,10 +1716,9 @@
       "path": "latest/doppler.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/doppler.jpg"
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "taximail",
@@ -1854,7 +1728,7 @@
       "finalUrl": "https://www.taximail.com/",
       "health": {
         "ruleCount": 885,
-        "imgBroken": 17,
+        "imgBroken": 12,
         "imgTotal": 33,
         "bodyHeight": 7764,
         "failedResources": 0
@@ -1865,7 +1739,7 @@
       "suspicious": false,
       "path": "latest/taximail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.007536764705882353,
+      "pixelDiff": 0.010386029411764705,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1913,7 +1787,7 @@
       "suspicious": false,
       "path": "latest/stibee.jpg",
       "attempts": 1,
-      "pixelDiff": 0.000030637254901960784,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1947,7 +1821,7 @@
       "url": "https://www.czechdesign.cz/kalendar-akci",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.czechdesign.cz/kalendar-akci?__cf_chl_rt_tk=3BoL7pE44hQfaYOyioNNkhjtrhIcVGrhKGF.LFN0i.8-1796266771-1.0.1.1-Tv3Hlsbgz1l748nTiM7aXKLAjOgMwsX9JbgY20AUskU",
+      "finalUrl": "https://www.czechdesign.cz/kalendar-akci?__cf_chl_rt_tk=RJdFiZtXYlmPHLNZc97VH4P68t_LiLSwA_OTorkxmCo-1796272755-1.0.1.1-PAFTtIs8gLjVHj20c4B9uaQggEVji7HpCbL7NGkzmqc",
       "health": {
         "ruleCount": 235,
         "imgBroken": 0,
@@ -1961,7 +1835,7 @@
       "suspicious": false,
       "path": "latest/czechdesign-kalendar.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00002450980392156863,
+      "pixelDiff": 0.000030637254901960784,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1971,7 +1845,7 @@
       "url": "https://www.czechdesign.cz/graficky-design",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.czechdesign.cz/graficky-design?__cf_chl_rt_tk=S58eiYvSoHwP_gUAAECUElxXAxxroz2KnN1J0.CFCFo-1796266772-1.0.1.1-QYnhZ.EwCQoWKoB6JpD8WqGXapA_UYhL2Dny2eeL8nc",
+      "finalUrl": "https://www.czechdesign.cz/graficky-design?__cf_chl_rt_tk=0LkmIDPbBfhV8v3oysOdn7oEF2r._e8IVIbbRhxTlhc-1796272756-1.0.1.1-f7eXEDLW5o6bRm.QvjP1Vdp9Gbos15ssp1AmiGb98es",
       "health": {
         "ruleCount": 235,
         "imgBroken": 0,
@@ -1985,7 +1859,7 @@
       "suspicious": false,
       "path": "latest/czechdesign-graficky.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00035539215686274507,
+      "pixelDiff": 0.0003370098039215686,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -2009,11 +1883,10 @@
       "suspicious": false,
       "path": "latest/nas-ebooky.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/nas-ebooky.jpg"
+      "pixelDiff": 0.000428921568627451,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "nas-adresar-partneru",
@@ -2035,10 +1908,9 @@
       "path": "latest/nas-adresar-partneru.jpg",
       "attempts": 1,
       "pixelDiff": 0.00043504901960784314,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-03/nas-adresar-partneru.jpg"
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "smartemailing-brozura",
@@ -2059,7 +1931,7 @@
       "suspicious": false,
       "path": "latest/smartemailing-brozura.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0034375,
+      "pixelDiff": 0.0026838235294117645,
       "structChanged": false,
       "changed": false,
       "changeReason": null
