@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-02T04:42:51.667Z",
+  "generatedAt": "2026-12-03T03:02:41.125Z",
   "konkurence": [],
-  "inspirace": [],
+  "inspirace": [
+    {
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/bolt-welcome-onboarding",
+      "title": "1/4 Welcome to Bolt. Let's build ⚡ from Bolt - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-03/inspirace--rge-welcome-1.jpg"
+    },
+    {
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/android-welcome-onboarding-guide",
+      "title": "Hey Michael, welcome to the Android fam from Android - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-03/inspirace--rge-welcome-2.jpg"
+    },
+    {
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/remarkable-welcome-onboarding",
+      "title": "Thanks for signing up from reMarkable - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-03/inspirace--rge-welcome-3.jpg"
+    }
+  ],
   "katalogy": [
     {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
-      "odkazu": 0,
-      "shot": "emails/2026-12-02/_katalog--rge-announcement.jpg",
-      "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
+      "odkazu": 50
     },
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
-      "odkazu": 0,
-      "shot": "emails/2026-12-02/_katalog--rge-onboarding.jpg",
-      "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
+      "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
-      "odkazu": 0,
-      "shot": "emails/2026-12-02/_katalog--rge-newsletter.jpg",
-      "poznamka": "žádné odkazy na jednotlivé e-maily — katalog vyfocen jako důkaz"
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "odkazu": 50
     }
   ],
-  "archivy": [
-    {
-      "znacka": "Mailchimp",
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/blog/newsletter",
-      "title": "Marketing Resources | Mailchimp",
-      "shot": "emails/2026-12-02/mailchimp--archiv.jpg"
-    },
-    {
-      "znacka": "ActiveCampaign",
-      "key": "activecampaign",
-      "url": "https://www.activecampaign.com/newsletter",
-      "title": "Blog | ActiveCampaign",
-      "shot": "emails/2026-12-02/activecampaign--archiv.jpg"
-    }
-  ],
-  "poznamky": []
+  "archivy": [],
+  "poznamky": [
+    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
+  ]
 }

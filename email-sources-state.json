@@ -321,12 +321,16 @@
     "https://reallygoodemails.com/emails/bbc-earth-welcome-onboarding",
     "https://reallygoodemails.com/emails/use-your-1520-in-onekeycash",
     "https://reallygoodemails.com/emails/zapier-zap-error-alert",
-    "https://reallygoodemails.com/emails/delta-air-lines-flight-check-reminder"
+    "https://reallygoodemails.com/emails/delta-air-lines-flight-check-reminder",
+    "https://reallygoodemails.com/emails/bolt-welcome-onboarding",
+    "https://reallygoodemails.com/emails/android-welcome-onboarding-guide",
+    "https://reallygoodemails.com/emails/remarkable-welcome-onboarding"
   ],
   "catalogs": {
     "rge-cart": {
-      "fails": 1,
-      "date": "2026-12-01"
+      "fails": 0,
+      "date": "2026-12-03",
+      "odkazu": 50
     },
     "emaillove-newsletter": {
       "fails": 1,
@@ -353,12 +357,14 @@
       "date": "2026-12-02"
     },
     "rge-welcome": {
-      "fails": 1,
-      "date": "2026-11-30"
+      "fails": 0,
+      "date": "2026-12-03",
+      "odkazu": 50
     },
     "rge-promo": {
-      "fails": 1,
-      "date": "2026-12-01"
+      "fails": 0,
+      "date": "2026-12-03",
+      "odkazu": 50
     }
   },
   "archives": {

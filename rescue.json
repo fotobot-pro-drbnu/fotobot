@@ -1,29 +1,17 @@
 {
-  "generatedAt": "2026-12-02T04:43:23.282Z",
-  "pacienti": 2,
+  "generatedAt": "2026-12-03T03:03:13.693Z",
+  "pacienti": 1,
   "zachraneno": [
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-02/targito.jpg",
+      "shot": "rescue/2026-12-03/targito.jpg",
       "health": {
         "imgTotal": 71,
         "imgBroken": 40,
         "h1": "",
         "ruleCount": 80
-      }
-    },
-    {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/",
-      "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-02/mailerlite.jpg",
-      "health": {
-        "imgTotal": 77,
-        "imgBroken": 6,
-        "h1": "Create\nemail marketing\nautomations\nlanding pages\nsignup forms\nwebsites\nyour audience will love",
-        "ruleCount": 6
       }
     }
   ],
