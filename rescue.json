@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T04:47:48.365Z",
-  "pacienti": 1,
+  "generatedAt": "2026-12-04T04:44:52.215Z",
+  "pacienti": 2,
   "zachraneno": [
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-03/targito.jpg",
+      "shot": "rescue/2026-12-04/targito.jpg",
       "health": {
         "imgTotal": 71,
         "imgBroken": 40,
@@ -15,5 +15,12 @@
       }
     }
   ],
-  "neuspech": []
+  "neuspech": [
+    {
+      "key": "mailkit",
+      "url": "https://mailkit.com/cz",
+      "duvod": "spadlo",
+      "error": "Error: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mailkit.com/cz\nCall log:\n  - navigating to \"https://mailkit.com/cz\", waiting until \"commit\"\n"
+    }
+  ]
 }

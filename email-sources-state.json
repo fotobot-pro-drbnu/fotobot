@@ -327,7 +327,10 @@
     "https://reallygoodemails.com/emails/remarkable-welcome-onboarding",
     "https://reallygoodemails.com/emails/house-of-hackney-welcome-coupon",
     "https://reallygoodemails.com/emails/playstation-helldivers-2-survival-manual",
-    "https://reallygoodemails.com/emails/mobbin-welcome-onboarding"
+    "https://reallygoodemails.com/emails/mobbin-welcome-onboarding",
+    "https://reallygoodemails.com/emails/shop-pay-reward",
+    "https://reallygoodemails.com/emails/bilt-rent-payment-processing",
+    "https://reallygoodemails.com/emails/remaining-nyc-capsule-now-available"
   ],
   "catalogs": {
     "rge-cart": {
@@ -344,16 +347,19 @@
       "date": "2026-09-13"
     },
     "rge-transactional": {
-      "fails": 1,
-      "date": "2026-12-01"
+      "fails": 0,
+      "date": "2026-12-04",
+      "odkazu": 50
     },
     "rge-announcement": {
-      "fails": 1,
-      "date": "2026-12-02"
+      "fails": 0,
+      "date": "2026-12-04",
+      "odkazu": 50
     },
     "rge-onboarding": {
-      "fails": 2,
-      "date": "2026-12-02"
+      "fails": 0,
+      "date": "2026-12-04",
+      "odkazu": 50
     },
     "rge-newsletter": {
       "fails": 2,
