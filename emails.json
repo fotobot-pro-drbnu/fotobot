@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-04T04:54:17.003Z",
+  "generatedAt": "2026-12-07T04:54:55.406Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/ally-bank-application-denial-alert",
-      "title": "We can't open an account for you. from Ally - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-04/inspirace--rge-transactional-1.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/quo-introducing-tasks-feature",
+      "title": "Introducing Tasks: never miss a follow-up again from Quo - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-07/inspirace--rge-onboarding-1.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/new-sign-in-detected-wave",
-      "title": "New sign-in detected from Wave - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-04/inspirace--rge-transactional-2.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/dropbox-app-file-editing",
+      "title": "You can edit files directly in Dropbox from Dropbox - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-07/inspirace--rge-onboarding-2.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/you-subscribed-to-mgm-on-prime-video",
-      "title": "You subscribed to MGM+ on Prime Video from Amazon - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-04/inspirace--rge-transactional-3.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/zillow-rentals-pay-rent-onboarding",
+      "title": "Build your credit when you pay rent 💸 from Zillow - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-07/inspirace--rge-onboarding-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
-      "odkazu": 50
-    },
-    {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
-      "odkazu": 50
-    },
-    {
       "key": "rge-onboarding",
       "name": "Really Good Emails — onboarding",
       "url": "https://reallygoodemails.com/categories/onboarding",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 50
     }
   ],
@@ -47,21 +47,14 @@
       "key": "flodesk",
       "url": "https://flodesk.com/emails",
       "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-04/flodesk--archiv.jpg"
+      "shot": "emails/2026-12-07/flodesk--archiv.jpg"
     },
     {
       "znacka": "Customer.io",
       "key": "customerio",
       "url": "https://customer.io/blog/newsletter",
       "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-04/customerio--archiv.jpg"
-    },
-    {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-04/smartemailing--archiv.jpg"
+      "shot": "emails/2026-12-07/customerio--archiv.jpg"
     }
   ],
   "poznamky": []

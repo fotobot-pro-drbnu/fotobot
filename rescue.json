@@ -1,26 +1,19 @@
 {
-  "generatedAt": "2026-12-04T04:55:06.798Z",
+  "generatedAt": "2026-12-07T04:55:34.535Z",
   "pacienti": 2,
-  "zachraneno": [
-    {
-      "key": "targito",
-      "url": "https://www.targito.com/",
-      "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-04/targito.jpg",
-      "health": {
-        "imgTotal": 71,
-        "imgBroken": 40,
-        "h1": "",
-        "ruleCount": 80
-      }
-    }
-  ],
+  "zachraneno": [],
   "neuspech": [
     {
-      "key": "mailkit",
-      "url": "https://mailkit.com/cz",
+      "key": "cleverreach",
+      "url": "https://www.cleverreach.com/en/",
       "duvod": "spadlo",
-      "error": "Error: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mailkit.com/cz\nCall log:\n  - navigating to \"https://mailkit.com/cz\", waiting until \"commit\"\n"
+      "error": "TimeoutError: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleverreach.com/en/\", waiting until \"commit\"\n"
+    },
+    {
+      "key": "stibee",
+      "url": "https://stibee.com/",
+      "duvod": "spadlo",
+      "error": "TimeoutError: page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n"
     }
   ]
 }
