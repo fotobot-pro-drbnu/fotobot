@@ -1,12 +1,148 @@
 {
-  "generatedAt": "2026-12-07T04:43:06.660Z",
+  "generatedAt": "2026-12-08T04:41:47.410Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 14,
+      "count": 22,
       "items": [
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Taboola a&#160;Project Agora přinášejí Performance Video na otevřený web",
+          "url": "https://www.mediar.cz/taboola-a-project-agora-prinaseji-performance-video-na-otevreny-web/",
+          "date": "Mon, 07 Dec 2026 23:00:05 +0000",
+          "ts": 1796684405000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Obchodní centrum Šestka svěřilo svou komunikaci agentuře Media:list",
+          "url": "https://www.mediar.cz/obchodni-centrum-sestka-sverilo-svou-komunikaci-agenture-medialist/",
+          "date": "Mon, 07 Dec 2026 22:00:41 +0000",
+          "ts": 1796680841000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Na Oneplay míří Onyx, nejvýpravnější seriál Markízy, drama vlivných rodin",
+          "url": "https://www.mediar.cz/na-oneplay-miri-onyx-nejvypravnejsi-serial-markizy-drama-vlivnych-rodin/",
+          "date": "Mon, 07 Dec 2026 20:36:38 +0000",
+          "ts": 1796675798000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Komunikaci České televize povede Luboš Kříž, dlouholetý šéf Telexportu",
+          "url": "https://www.mediar.cz/lubos-kriz-komunikace-ceske-televize/",
+          "date": "Mon, 07 Dec 2026 12:15:06 +0000",
+          "ts": 1796645706000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Globální reklamní trh zrychluje, odhaduje WPP Media. Retail média překonávají televizi",
+          "url": "https://www.mediaguru.cz/globalni-reklamni-trh-zrychluje-odhaduje-wpp-media-retail-media-prekonavaji-televizi",
+          "date": "Mon, 07 Dec 2026 13:10:00 +0100",
+          "ts": 1796645400000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Agentní nakupování na Zboží.cz využívá přes čtyři tisíce e-shopů",
+          "url": "https://www.mediaguru.cz/agentni-nakupovani-na-zbozi-cz-vyuziva-pres-ctyri-tisice-e-shopu",
+          "date": "Mon, 07 Dec 2026 12:50:00 +0100",
+          "ts": 1796644200000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Luboš Kříž povede komunikaci, charitu a mediální partnerství České televize",
+          "url": "https://www.mediaguru.cz/lubos-kriz-povede-komunikaci-charitu-a-medialni-partnerstvi-ceske-televize",
+          "date": "Mon, 07 Dec 2026 12:20:00 +0100",
+          "ts": 1796642400000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Warner TV končí, od ledna zmizí z DVB-T2 i placených nabídek",
+          "url": "https://www.mediaguru.cz/warner-tv-konci-od-ledna-zmizi-z-dvb-t2-i-placenych-nabidek",
+          "date": "Mon, 07 Dec 2026 12:05:00 +0100",
+          "ts": 1796641500000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Slámová zůstává v čele Státního fondu audiovize, pobídky jsou uzavřeny",
+          "url": "https://www.mediaguru.cz/slamova-zustava-v-cele-statniho-fondu-audiovize-pobidky-jsou-uzavreny",
+          "date": "Mon, 07 Dec 2026 11:40:00 +0100",
+          "ts": 1796640000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Úvodní díl filmu Anežka překonal milion a v neděli zvítězil",
+          "url": "https://www.mediaguru.cz/uvodni-dil-filmu-anezka-prekonal-milion-a-v-nedeli-zvitezil",
+          "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+          "ts": 1796634000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Canal+ láká na své nové stanice formou proma i v prosinci",
+          "url": "https://www.mediaguru.cz/canal-laka-na-sve-nove-stanice-formou-proma-i-v-prosinci",
+          "date": "Mon, 07 Dec 2026 09:05:00 +0100",
+          "ts": 1796630700000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Esquire se vrátí do Česka jako čtvrtletník, přebírá ho Luxury Guide International",
+          "url": "https://www.mediar.cz/esquire-se-vrati-do-ceska-jako-ctvrtletnik-prebira-ho-luxury-guide-international/",
+          "date": "Mon, 07 Dec 2026 08:00:56 +0000",
+          "ts": 1796630456000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Cinema City přestavělo Slovanský dům na prémiový multiplex",
+          "url": "https://www.mediaguru.cz/cinema-city-prestavelo-slovansky-dum-na-premiovy-multiplex",
+          "date": "Mon, 07 Dec 2026 09:00:00 +0100",
+          "ts": 1796630400000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Británie zvažuje televizní poplatek za Netflix. Opovažte se, hrozí USA",
+          "url": "https://www.mediar.cz/britanie-televizni-poplatek-bbc-netflix/",
+          "date": "Mon, 07 Dec 2026 07:45:25 +0000",
+          "ts": 1796629525000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Esquire se vrátí na český trh. Vydávat ho bude Luxury Guide International",
+          "url": "https://www.mediaguru.cz/esquire-se-vrati-na-cesky-trh-vydavat-ho-bude-luxury-guide-international",
+          "date": "Mon, 07 Dec 2026 07:30:00 +0100",
+          "ts": 1796625000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Časopisy Týden, Sedmička či Instinkt skončily s insolvencí Empresa Media",
+          "url": "https://www.mediaguru.cz/casopisy-tyden-sedmicka-ci-instinkt-skoncily-s-insolvenci-empresa-media",
+          "date": "Mon, 07 Dec 2026 07:10:00 +0100",
+          "ts": 1796623800000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Žádosti o&#160;filmové pobídky mají stopku, Klempíř to hází na Baxu a&#160;šéfku fondu audiovize",
+          "url": "https://www.mediar.cz/zadosti-o-filmove-pobidky-maji-stopku-klempir-to-hazi-na-baxu-a-sefku-fondu-audiovize/",
+          "date": "Mon, 07 Dec 2026 04:55:58 +0000",
+          "ts": 1796619358000
+        },
         {
           "source": "mediar",
           "name": "Médiář",
@@ -40,104 +176,122 @@
           "ts": 1796570100000
         },
         {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "StarDance opět ovládla sobotní televizní den",
-          "url": "https://www.mediaguru.cz/stardance-opet-ovladla-sobotni-televizni-den",
-          "date": "Sun, 06 Dec 2026 09:50:00 +0100",
-          "ts": 1796547000000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Firmám chybějí lidé. Jen 2 % zkoumají potenciální zaměstnance profesionálně",
-          "url": "https://www.mediaguru.cz/firmam-chybeji-lide-jen-2-zkoumaji-potencialni-zamestnance-profesionalne",
-          "date": "Sun, 06 Dec 2026 09:25:00 +0100",
-          "ts": 1796545500000
-        },
-        {
           "source": "mediar",
           "name": "Médiář",
           "title": "Komerční banka si za ambasadory vybrala Martina Nečase a&#160;Metoděje Jílka",
           "url": "https://www.mediar.cz/galerie-reklamy/komercni-banka-si-za-ambasadory-vybrala-martina-necase-a-metodeje-jilka/",
           "date": "Sun, 06 Dec 2026 04:55:49 +0000",
           "ts": 1796532949000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Diamo po půlstoletí mění logo, novou vizuální identitu navrhla COT Group",
-          "url": "https://www.mediar.cz/diamo-nove-logo-vizualni-identita/",
-          "date": "Sat, 05 Dec 2026 23:00:29 +0000",
-          "ts": 1796511629000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Vysílání televize A 11 bylo po čas nedostupné",
-          "url": "https://www.mediaguru.cz/vysilani-televize-a-11-neni-dostupne",
-          "date": "Sat, 05 Dec 2026 10:25:00 +0100",
-          "ts": 1796462700000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Komedie Ženy v běhu byla těsným vítězem pátečního večera",
-          "url": "https://www.mediaguru.cz/komedie-zeny-v-behu-byla-tesnym-vitezem-patecniho-vecera",
-          "date": "Sat, 05 Dec 2026 09:55:00 +0100",
-          "ts": 1796460900000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "BBC chce rozšířit okruh plátců poplatku. Ofcom jí zajišťuje lepší pozici v chytrých televizorech",
-          "url": "https://www.mediaguru.cz/verejnopravni-aplikace-jako-bbc-iplayer-maji-byt-na-chytrych-televizich-mezi-prvnimi-rika-ofcom",
-          "date": "Sat, 05 Dec 2026 09:35:00 +0100",
-          "ts": 1796459700000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Diamo má po padesáti letech nové logo od COT group",
-          "url": "https://www.mediaguru.cz/diamo-ma-po-padesati-letech-nove-logo-od-cot-group",
-          "date": "Sat, 05 Dec 2026 09:20:00 +0100",
-          "ts": 1796458800000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "ČT si pojistila světové poháry v&#160;lyžování a&#160;snowboardingu, opci má do roku 2030",
-          "url": "https://www.mediar.cz/ct-prava-lyzovani-snowboarding-fis/",
-          "date": "Sat, 05 Dec 2026 06:00:24 +0000",
-          "ts": 1796450424000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Barvou roku je šplouchnutí vody a&#160;někde po světě chodí vaše dvojče ze Spotify",
-          "url": "https://www.mediar.cz/barvou-roku-je-splouchnuti-vody-a-nekde-po-svete-chodi-vase-dvojce-ze-spotify/",
-          "date": "Sat, 05 Dec 2026 04:55:34 +0000",
-          "ts": 1796446534000
         }
       ]
     },
     "design": {
       "label": "Design a identity",
       "oknoHodin": 48,
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "source": "logodesigner",
+          "name": "Logo Designer",
+          "title": "Sunhouse Designs Packaging for Rexona&#8217;s New Balm Stick",
+          "url": "https://www.logo-designer.co/sunhouse-designs-packaging-for-rexonas-new-balm-stick/",
+          "date": "Mon, 07 Dec 2026 21:18:36 +0000",
+          "ts": 1796678316000
+        }
+      ]
     },
     "obor": {
       "label": "Oborový tisk",
       "oknoHodin": 48,
-      "count": 0,
-      "items": []
+      "count": 6,
+      "items": [
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Email won’t tell you when it breaks. But your missed targets will.",
+          "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
+          "date": "Mon, 07 Dec 2026 17:00:00 -0500",
+          "ts": 1796680800000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+          "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+          "date": "Mon, 07 Dec 2026 10:51:24 -0500",
+          "ts": 1796658684000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+          "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+          "date": "Mon, 07 Dec 2026 09:30:00 -0500",
+          "ts": 1796653800000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
+          "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
+          "date": "Mon, 07 Dec 2026 09:00:00 -0500",
+          "ts": 1796652000000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "How Hinge turns Gen Z dating insights into relatable campaigns",
+          "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+          "date": "Mon, 07 Dec 2026 08:00:00 -0500",
+          "ts": 1796648400000
+        },
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "How global brands can balance scale and local relevance in 2027",
+          "url": "https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/",
+          "date": "Mon, 07 Dec 2026 05:00:00 -0500",
+          "ts": 1796637600000
+        }
+      ]
     },
     "konkurence": {
       "label": "Blogy a newsroomy konkurence",
       "oknoHodin": 48,
-      "count": 1,
+      "count": 5,
       "items": [
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "15 January newsletter ideas with real brand examples",
+          "url": "https://www.omnisend.com/blog/january-newsletter-ideas/",
+          "date": "Mon, 07 Dec 2026 10:20:12 +0000",
+          "ts": 1796638812000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "12 New Year email examples for ecommerce",
+          "url": "https://www.omnisend.com/blog/new-year-email-examples/",
+          "date": "Mon, 07 Dec 2026 09:06:41 +0000",
+          "ts": 1796634401000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "Why “new job scaries” don’t last long at Omnisend",
+          "url": "https://www.omnisend.com/blog/new-job-onboarding-omnisend/",
+          "date": "Mon, 07 Dec 2026 03:27:51 +0000",
+          "ts": 1796614071000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "A coding task costs €4.95 in AI tokens. But is that enough to call it a win?",
+          "url": "https://www.omnisend.com/blog/ai-coding-task-cost/",
+          "date": "Mon, 07 Dec 2026 03:17:43 +0000",
+          "ts": 1796613463000
+        },
         {
           "source": "aweber",
           "name": "AWeber",
@@ -156,82 +310,82 @@
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Osm dní do džungle a po pás v bažině. Z bakalářky o kratomu se stal film pro ČT i festivaly",
-          "url": "https://cc.cz/osm-dni-do-dzungle-a-po-pas-v-bazine-z-bakalarky-o-kratomu-se-stal-film-pro-ct-i-festivaly/",
-          "date": "Sun, 06 Dec 2026 18:12:04 +0000",
-          "ts": 1796580724000
+          "title": "Za rok vyrostli z 22 milionů na stonásobek. Poláci tvoří AI kolegu pro týmy, na raketě se vezou i Češi",
+          "url": "https://cc.cz/za-rok-vyrostli-z-22-milionu-na-stonasobek-polaci-tvori-ai-kolegu-pro-tymy-na-rakete-se-vezou-i-cesi/",
+          "date": "Mon, 07 Dec 2026 18:29:50 +0000",
+          "ts": 1796668190000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Nejlepší příběhy týdne: stěhování do USA, velký deal Ondřeje Novotného a piana Karla Komárka",
-          "url": "https://cc.cz/nejlepsi-pribehy-tydne-stehovani-do-usa-velky-deal-ondreje-novotneho-a-piana-karla-komarka/",
-          "date": "Sun, 06 Dec 2026 15:51:07 +0000",
-          "ts": 1796572267000
+          "title": "Tipy na knižní dárky, co nezůstanou na nočním stolku: Mrazivý thriller nebo návrat autorky Černobílého světa",
+          "url": "https://cc.cz/tipy-na-knizni-darky-co-nezustanou-na-nocnim-stolku-mrazivy-thriller-nebo-navrat-autorky-cernobileho-sveta/",
+          "date": "Mon, 07 Dec 2026 15:20:32 +0000",
+          "ts": 1796656832000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Raci k pití i namazání na chleba. Zakladatel dejvického seafoodu rozšiřuje byznys a chystá další podnik",
-          "url": "https://cc.cz/raci-k-piti-i-namazani-na-chleba-zakladatel-dejvickeho-seafoodu-rozsiruje-byznys-a-chysta-dalsi-podnik/",
-          "date": "Sun, 06 Dec 2026 15:47:19 +0000",
-          "ts": 1796572039000
+          "title": "V bývalých sklenících na rajčata teď roste konopí za stovky milionů. Malý ostrov našel nečekaný zlatý důl",
+          "url": "https://cc.cz/v-byvalych-sklenicich-na-rajcata-ted-roste-konopi-za-stovky-milionu-maly-ostrov-nasel-necekany-zlaty-dul/",
+          "date": "Mon, 07 Dec 2026 14:15:06 +0000",
+          "ts": 1796652906000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Na Netflixu objevili kouzlo malých domků. Pak si jeden postavili a rok v něm žili i s batoletem",
-          "url": "https://cc.cz/na-netflixu-objevili-kouzlo-malych-domku-pak-si-jeden-postavili-a-rok-v-nem-zili-i-s-batoletem/",
-          "date": "Sun, 06 Dec 2026 13:33:08 +0000",
-          "ts": 1796563988000
+          "title": "Z nechuti k přesčasům ke sto milionům korun. Dva parťáci vydělali na hře, co vypadá jak z minulého století",
+          "url": "https://cc.cz/z-nechuti-k-prescasum-ke-sto-milionum-korun-dva-partaci-vydelali-na-hre-co-vypada-jak-z-minuleho-stoleti/",
+          "date": "Mon, 07 Dec 2026 11:55:04 +0000",
+          "ts": 1796644504000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Volají přes ně Mercedes-Benz, Uber i Nokia. Slovenský CloudTalk teď posílá k telefonům AI agenty",
-          "url": "https://cc.cz/volaji-pres-ne-mercedes-benz-uber-i-nokia-slovensky-cloudtalk-ted-posila-k-telefonum-ai-agenty/",
-          "date": "Sun, 06 Dec 2026 10:22:31 +0000",
-          "ts": 1796552551000
+          "title": "První fondy z nového projektu kolem Michala Semotana jdou na trh. Dočkají se klienti PPF banky",
+          "url": "https://cc.cz/prvni-fondy-z-noveho-projektu-kolem-michala-semotana-jdou-na-trh-dockaji-se-klienti-ppf-banky/",
+          "date": "Mon, 07 Dec 2026 10:21:33 +0000",
+          "ts": 1796638893000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Plán napíše drahý model, práci udělá levný. Tom Krcha popisuje, jak u AI ušetřit a proč nestačí Claude",
-          "url": "https://cc.cz/plan-napise-drahy-model-praci-udela-levny-tom-krcha-popisuje-jak-u-ai-usetrit-a-proc-nestaci-claude/",
-          "date": "Sun, 06 Dec 2026 09:20:15 +0000",
-          "ts": 1796548815000
+          "title": "Zaplatit, nebo odejít? Účty za VMware vyskočily o stovky procent, změna ale může zabrat až dva roky",
+          "url": "https://cc.cz/zaplatit-nebo-odejit-ucty-za-vmware-vyskocily-o-stovky-procent-zmena-ale-muze-zabrat-az-dva-roky/",
+          "date": "Mon, 07 Dec 2026 09:58:08 +0000",
+          "ts": 1796637488000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Dolar českým investorům letos dělá radost, ale vyhlídky nejsou nejlepší. Podle expertů bude oslabovat",
-          "url": "https://cc.cz/dolar-ceskym-investorum-letos-dela-radost-ale-vyhlidky-nejsou-nejlepsi-podle-expertu-bude-oslabovat/",
-          "date": "Sun, 06 Dec 2026 08:25:11 +0000",
-          "ts": 1796545511000
+          "title": "Čeští developeři dál dobývají Londýn. Penta tu přidává pátý projekt, postaví nájemní byty za 5 miliard",
+          "url": "https://cc.cz/cesti-developeri-dal-dobyvaji-londyn-penta-tu-pridava-paty-projekt-postavi-najemni-byty-za-5-miliard/",
+          "date": "Mon, 07 Dec 2026 08:46:56 +0000",
+          "ts": 1796633216000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Chtěl jen mapu hor. Za čtyři dny vytvořil celé Česko, teď lidé v jeho kresleném průvodci tráví hodiny",
-          "url": "https://cc.cz/700-chtel-jen-mapu-hor-za-ctyri-dny-vytvoril-cele-cesko-ted-lide-v-jeho-kreslenem-pruvodci-travi-hodiny/",
-          "date": "Sun, 06 Dec 2026 06:28:19 +0000",
-          "ts": 1796538499000
+          "title": "Čech a Slovák proměnili obyčejnou chůzi v globální byznys. A záměrně z něj odstraňují AI",
+          "url": "https://cc.cz/cech-a-slovak-promenili-obycejnou-chuzi-v-globalni-byznys-a-zamerne-z-nej-odstranuji-ai/",
+          "date": "Mon, 07 Dec 2026 05:18:43 +0000",
+          "ts": 1796620723000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Půlmiliardový e-shop vsadil na vánoční spot vytvořený AI. Náklady klesly z milionů na nižší stovky tisíc",
-          "url": "https://cc.cz/pulmiliardovy-e-shop-vsadil-na-vanocni-spot-vytvoreny-ai-naklady-klesly-z-milionu-na-nizsi-stovky-tisic/",
-          "date": "Sat, 05 Dec 2026 16:34:52 +0000",
-          "ts": 1796488492000
+          "title": "Realitní bonanza se zadrhává. Bytů v nabídce rychle přibývá a kupující po letech získávají navrch",
+          "url": "https://cc.cz/realitni-bonanza-se-zadrhava-bytu-v-nabidce-rychle-pribyva-a-kupujici-po-letech-ziskavaji-navrch/",
+          "date": "Mon, 07 Dec 2026 05:15:05 +0000",
+          "ts": 1796620505000
         },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
-          "title": "Navrhla místo, kde by se ze starého oblečení šilo nové. Mladé Češce to vyneslo stáž u slavného architekta",
-          "url": "https://cc.cz/navrhla-misto-kde-by-se-ze-stareho-obleceni-silo-nove-mlade-cesce-to-vyneslo-staz-u-slavneho-architekta/",
-          "date": "Sat, 05 Dec 2026 14:05:40 +0000",
-          "ts": 1796479540000
+          "title": "Začínali v dětských pokojích u rodičů. Na Valašsku pak potichu vybudovali miliardovou IT firmu",
+          "url": "https://cc.cz/zacinali-v-detskych-pokojich-u-rodicu-na-valassku-pak-potichu-vybudovali-miliardovou-it-firmu/",
+          "date": "Mon, 07 Dec 2026 05:10:23 +0000",
+          "ts": 1796620223000
         },
         {
           "source": "font-cz",
@@ -278,8 +432,72 @@
     "changelogy": {
       "label": "Veřejné changelogy (ověřený RSS)",
       "oknoHodin": 336,
-      "count": 15,
+      "count": 19,
       "items": [
+        {
+          "source": "chl-netcore",
+          "name": "Netcore changelog",
+          "title": "Turn Trends Into Action: Segments, Campaigns, and My Boards",
+          "url": "https://updates.netcorecloud.com/changelog/turn-trends-into-action-segments-campaigns-and-my-boards",
+          "date": "Mon, 07 Dec 2026 12:08:37 GMT",
+          "ts": 1796645317000
+        },
+        {
+          "source": "chl-netcore",
+          "name": "Netcore changelog",
+          "title": "Spot Where Segments Diverge: Compare to Segment in Funnels",
+          "url": "https://updates.netcorecloud.com/changelog/spot-where-segments-diverge-compare-to-segment-in-funnels",
+          "date": "Mon, 07 Dec 2026 12:07:11 GMT",
+          "ts": 1796645231000
+        },
+        {
+          "source": "chl-netcore",
+          "name": "Netcore changelog",
+          "title": "Liquid Tags Now Available for Email",
+          "url": "https://updates.netcorecloud.com/changelog/liquid-tags-now-available-for-email",
+          "date": "Mon, 07 Dec 2026 11:33:59 GMT",
+          "ts": 1796643239000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Novinka] Automatizace: odeslání WhatsApp zprávy",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Mon, 07 Dec 2026 09:00:00 GMT",
+          "ts": 1796634000000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Vylepšení] Reporty kampaní: hlavní číslo Otevřeno ukazuje rozdělená otevření",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Mon, 07 Dec 2026 09:00:00 GMT",
+          "ts": 1796634000000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Novinka] MCP: nové souhrnné nástroje pro rychlejší práci s daty",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Mon, 07 Dec 2026 09:00:00 GMT",
+          "ts": 1796634000000
+        },
+        {
+          "source": "chl-netcore",
+          "name": "Netcore changelog",
+          "title": "Web Personalization Gets a Refresh: Discover, Create and Reuse with Ease",
+          "url": "https://updates.netcorecloud.com/changelog/web-personalization-gets-a-refresh-discover-create-and-reuse-with",
+          "date": "Mon, 07 Dec 2026 06:11:33 GMT",
+          "ts": 1796623893000
+        },
+        {
+          "source": "chl-brevo",
+          "name": "Brevo dev changelog",
+          "title": "December 7, 2026",
+          "url": "https://developers.brevo.com/changelog/2026/12/7",
+          "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+          "ts": 1796601600000
+        },
         {
           "source": "chl-kit",
           "name": "Kit changelog",
@@ -289,12 +507,44 @@
           "ts": 1796425765000
         },
         {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Vylepšení] Kampaně: u naplánované kampaně je vidět datum a čas odeslání",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Thu, 03 Dec 2026 09:00:00 GMT",
+          "ts": 1796288400000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Novinka] Automatizace: odesílání papírových dopisů přes Zelenou poštu",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Wed, 02 Dec 2026 09:00:00 GMT",
+          "ts": 1796202000000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Oprava] Automatizace: export scénáře z odkazu v e-mailu funguje",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Wed, 02 Dec 2026 09:00:00 GMT",
+          "ts": 1796202000000
+        },
+        {
           "source": "chl-brevo",
           "name": "Brevo dev changelog",
           "title": "December 2, 2026",
           "url": "https://developers.brevo.com/changelog/2026/12/2",
           "date": "Wed, 02 Dec 2026 00:00:00 GMT",
           "ts": 1796169600000
+        },
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Oprava] Segmenty: podmínka Datum registrace v daný měsíc ukazuje správný počet kontaktů",
+          "url": "https://ecomail.cz/changelog/zelena-posta-whatsapp-autm-rozdeleni-otevreni/",
+          "date": "Tue, 01 Dec 2026 09:00:00 GMT",
+          "ts": 1796115600000
         },
         {
           "source": "chl-ecomail",
@@ -335,70 +585,6 @@
           "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
           "date": "Tue, 24 Nov 2026 09:00:00 GMT",
           "ts": 1795510800000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Editor: výběr merge tagů vlastních polí v panelu funguje správně",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Tue, 24 Nov 2026 09:00:00 GMT",
-          "ts": 1795510800000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Raynet: doplnění chybějících hodnot vlastních polí u kontaktů",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Tue, 24 Nov 2026 09:00:00 GMT",
-          "ts": 1795510800000
-        },
-        {
-          "source": "chl-brevo",
-          "name": "Brevo dev changelog",
-          "title": "November 24, 2026",
-          "url": "https://developers.brevo.com/changelog/2026/11/24",
-          "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-          "ts": 1795478400000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Novinka] Automatizace: chytrá rozesílka v kroku Odeslat e-mail",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "ts": 1795424400000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Vylepšení] Formuláře: zaškrtávací políčko je lépe vidět na světlém pozadí",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "ts": 1795424400000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Automatizace: trigger Úprava kontaktu reaguje i na kontakty přidané jinou automatizací",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "ts": 1795424400000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Segmenty: podmínka Nenakoupili v obchodě s rozmezím OD-DO se vyhodnocuje správně",
-          "url": "https://ecomail.cz/changelog/chytra-rozesilka-autm-slovenstina-opravy/",
-          "date": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "ts": 1795424400000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Novinka] EMA se propojuje s e-shopy: konektory pro Shopify, Shoptet a Upgates",
-          "url": "https://ecomail.cz/changelog/ema-mcp-upravy-automatizace-segmenty-konektory/",
-          "date": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "ts": 1795424400000
         }
       ]
     }
@@ -411,56 +597,72 @@
     {
       "key": "mam",
       "name": "Marketing & Media",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "designweek",
       "name": "Design Week",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "creativereview",
       "name": "Creative Review",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "martech",
       "name": "MarTech",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "mailerlite",
       "name": "MailerLite",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "constantcontact",
       "name": "Constant Contact",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "dotdigital",
       "name": "Dotdigital",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "netcore",
       "name": "Netcore",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "targito",
       "name": "Targito",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "czechdesign-graficky",
       "name": "CzechDesign — grafický design",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
     },
     {
       "key": "czechdesign-sklizen",
       "name": "CzechDesign — grafická sklizeň",
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-10"
+    },
+    {
+      "key": "printmag",
+      "name": "PRINT Magazine",
       "status": 403
     }
   ],
@@ -513,7 +715,7 @@
     {
       "key": "kit",
       "name": "Kit",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2026-12-21"
     },
     {
       "key": "loops",
@@ -524,11 +726,6 @@
       "key": "customerio",
       "name": "Customer.io",
       "reason": "feed se nenašel, další hledání až po 2026-12-08"
-    },
-    {
-      "key": "cleverreach",
-      "name": "CleverReach",
-      "reason": "feed nenalezen ani přes prohlížeč"
     },
     {
       "key": "rapidmail",

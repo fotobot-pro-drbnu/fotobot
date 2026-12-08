@@ -1,60 +1,67 @@
 {
-  "generatedAt": "2026-12-07T04:54:55.406Z",
+  "generatedAt": "2026-12-08T04:43:17.199Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/quo-introducing-tasks-feature",
-      "title": "Introducing Tasks: never miss a follow-up again from Quo - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-07/inspirace--rge-onboarding-1.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/brondell-black-friday-pre-sale",
+      "title": "25% off almost everything came early! from Brondell - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-08/inspirace--rge-promo-1.jpg"
     },
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/dropbox-app-file-editing",
-      "title": "You can edit files directly in Dropbox from Dropbox - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-07/inspirace--rge-onboarding-2.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/woodford-reserve-holiday-gift-guide",
+      "title": "Holiday Gifting from Woodford Reserve - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-08/inspirace--rge-promo-2.jpg"
     },
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/zillow-rentals-pay-rent-onboarding",
-      "title": "Build your credit when you pay rent 💸 from Zillow - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-07/inspirace--rge-onboarding-3.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/fleet-feet-run-first-feast-later",
+      "title": "Ready, Set, Trot from Fleet Feet - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-08/inspirace--rge-promo-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 50
     },
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     }
   ],
   "archivy": [
     {
-      "znacka": "Flodesk",
-      "key": "flodesk",
-      "url": "https://flodesk.com/emails",
-      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-07/flodesk--archiv.jpg"
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-08/smartemailing--archiv.jpg"
     },
     {
-      "znacka": "Customer.io",
-      "key": "customerio",
-      "url": "https://customer.io/blog/newsletter",
-      "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-07/customerio--archiv.jpg"
+      "znacka": "Targito",
+      "key": "targito",
+      "url": "https://www.targito.com/newsletter",
+      "title": "Newsletter - Targito",
+      "shot": "emails/2026-12-08/targito--archiv.jpg"
+    },
+    {
+      "znacka": "Boldem",
+      "key": "boldem",
+      "url": "https://www.boldem.cz/resources/newsletter",
+      "title": "Tak ten píše! 14 tipů pro efektivní e-mail copywriting | Blog | Boldem",
+      "shot": "emails/2026-12-08/boldem--archiv.jpg"
     }
   ],
   "poznamky": []
