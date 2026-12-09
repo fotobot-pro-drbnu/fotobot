@@ -339,7 +339,10 @@
     "https://reallygoodemails.com/emails/zillow-rentals-pay-rent-onboarding",
     "https://reallygoodemails.com/emails/brondell-black-friday-pre-sale",
     "https://reallygoodemails.com/emails/woodford-reserve-holiday-gift-guide",
-    "https://reallygoodemails.com/emails/fleet-feet-run-first-feast-later"
+    "https://reallygoodemails.com/emails/fleet-feet-run-first-feast-later",
+    "https://reallygoodemails.com/emails/noom-new-peptides-nad-launch",
+    "https://reallygoodemails.com/emails/ollama-mistral-large-open-source",
+    "https://reallygoodemails.com/emails/microsoft-surface-laptop-ultra-launch"
   ],
   "catalogs": {
     "rge-cart": {
@@ -362,17 +365,17 @@
     },
     "rge-announcement": {
       "fails": 0,
-      "date": "2026-12-04",
+      "date": "2026-12-09",
       "odkazu": 50
     },
     "rge-onboarding": {
       "fails": 0,
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "odkazu": 50
     },
     "rge-newsletter": {
       "fails": 0,
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "odkazu": 50
     },
     "rge-welcome": {
@@ -390,14 +393,14 @@
     "omnisend": {
       "working": "https://www.omnisend.com/newsletter",
       "fails": {
-        "https://www.omnisend.com/newsletter": 1,
-        "https://www.omnisend.com/newsletter-archive": 1,
-        "https://www.omnisend.com/emails": 1,
-        "https://www.omnisend.com/email-archive": 1,
-        "https://www.omnisend.com/resources/newsletter": 1,
-        "https://www.omnisend.com/blog/newsletter": 1,
-        "https://omnisend.beehiiv.com/archive": 1,
-        "https://omnisend.substack.com/archive": 1
+        "https://www.omnisend.com/newsletter": 2,
+        "https://www.omnisend.com/newsletter-archive": 2,
+        "https://www.omnisend.com/emails": 2,
+        "https://www.omnisend.com/email-archive": 2,
+        "https://www.omnisend.com/resources/newsletter": 2,
+        "https://www.omnisend.com/blog/newsletter": 2,
+        "https://omnisend.beehiiv.com/archive": 2,
+        "https://omnisend.substack.com/archive": 2
       }
     },
     "mailerlite": {
