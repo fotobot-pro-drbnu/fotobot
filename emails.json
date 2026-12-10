@@ -1,61 +1,48 @@
 {
-  "generatedAt": "2026-12-09T04:54:06.706Z",
+  "generatedAt": "2026-12-10T04:43:34.184Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/noom-new-peptides-nad-launch",
-      "title": "Noom just added peptides and NAD+ from Noom - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-09/inspirace--rge-announcement-1.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
+      "title": "Rgesubmissions, take control of your day in 30 seconds from Todoist - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-10/inspirace--rge-welcome-1.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/ollama-mistral-large-open-source",
-      "title": "Mistral Large 4 is now open source, with lower pricing on Ollama from Ollama - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-09/inspirace--rge-announcement-2.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/leafguard-welcome-worry-free-gutters",
+      "title": "Welcome to the worry-free gutter system. from Leafguard - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-10/inspirace--rge-welcome-2.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/microsoft-surface-laptop-ultra-launch",
-      "title": "The wait is over from Microsoft - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-09/inspirace--rge-announcement-3.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/livom-welcome-discount",
+      "title": "Willkommen bei Livom from Livom - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-10/inspirace--rge-welcome-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 50
     },
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 50
     }
   ],
-  "archivy": [
-    {
-      "znacka": "Mailchimp",
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/blog/newsletter",
-      "title": "Marketing Resources | Mailchimp",
-      "shot": "emails/2026-12-09/mailchimp--archiv.jpg"
-    },
-    {
-      "znacka": "ActiveCampaign",
-      "key": "activecampaign",
-      "url": "https://www.activecampaign.com/newsletter",
-      "title": "Blog | ActiveCampaign",
-      "shot": "emails/2026-12-09/activecampaign--archiv.jpg"
-    }
-  ],
-  "poznamky": []
+  "archivy": [],
+  "poznamky": [
+    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
+  ]
 }
