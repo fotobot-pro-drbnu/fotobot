@@ -345,7 +345,10 @@
     "https://reallygoodemails.com/emails/microsoft-surface-laptop-ultra-launch",
     "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
     "https://reallygoodemails.com/emails/leafguard-welcome-worry-free-gutters",
-    "https://reallygoodemails.com/emails/livom-welcome-discount"
+    "https://reallygoodemails.com/emails/livom-welcome-discount",
+    "https://reallygoodemails.com/emails/your-credit-card-statement-is-available",
+    "https://reallygoodemails.com/emails/your-zapier-premium-trial-has-ended",
+    "https://reallygoodemails.com/emails/get-started-with-monzo"
   ],
   "catalogs": {
     "rge-cart": {
@@ -363,17 +366,17 @@
     },
     "rge-transactional": {
       "fails": 0,
-      "date": "2026-12-08",
+      "date": "2026-12-11",
       "odkazu": 50
     },
     "rge-announcement": {
       "fails": 0,
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "odkazu": 50
     },
     "rge-onboarding": {
       "fails": 0,
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "odkazu": 50
     },
     "rge-newsletter": {

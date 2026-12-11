@@ -1,48 +1,68 @@
 {
-  "generatedAt": "2026-12-10T04:43:34.184Z",
+  "generatedAt": "2026-12-11T04:47:17.857Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-welcome",
-      "url": "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
-      "title": "Rgesubmissions, take control of your day in 30 seconds from Todoist - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-10/inspirace--rge-welcome-1.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/your-credit-card-statement-is-available",
+      "title": "Your credit card statement is available from Chase - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-11/inspirace--rge-transactional-1.jpg"
     },
     {
-      "katalog": "rge-welcome",
-      "url": "https://reallygoodemails.com/emails/leafguard-welcome-worry-free-gutters",
-      "title": "Welcome to the worry-free gutter system. from Leafguard - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-10/inspirace--rge-welcome-2.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/your-zapier-premium-trial-has-ended",
+      "title": "Your Zapier trial has ended 😢 from Zapier - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-11/inspirace--rge-transactional-2.jpg"
     },
     {
-      "katalog": "rge-welcome",
-      "url": "https://reallygoodemails.com/emails/livom-welcome-discount",
-      "title": "Willkommen bei Livom from Livom - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-10/inspirace--rge-welcome-3.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/get-started-with-monzo",
+      "title": "Get started with Monzo from Monzo - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-11/inspirace--rge-transactional-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     },
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 50
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 50
     }
   ],
-  "archivy": [],
-  "poznamky": [
-    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
-  ]
+  "archivy": [
+    {
+      "znacka": "Flodesk",
+      "key": "flodesk",
+      "url": "https://flodesk.com/emails",
+      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
+      "shot": "emails/2026-12-11/flodesk--archiv.jpg"
+    },
+    {
+      "znacka": "Customer.io",
+      "key": "customerio",
+      "url": "https://customer.io/blog/newsletter",
+      "title": "Learn with Customer.io",
+      "shot": "emails/2026-12-11/customerio--archiv.jpg"
+    },
+    {
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-11/smartemailing--archiv.jpg"
+    }
+  ],
+  "poznamky": []
 }
