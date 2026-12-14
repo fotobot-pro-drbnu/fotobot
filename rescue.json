@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-11T04:48:07.328Z",
-  "pacienti": 1,
+  "generatedAt": "2026-12-14T04:49:17.738Z",
+  "pacienti": 2,
   "zachraneno": [
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-11/targito.jpg",
+      "shot": "rescue/2026-12-14/targito.jpg",
       "health": {
         "imgTotal": 71,
-        "imgBroken": 38,
+        "imgBroken": 40,
         "h1": "",
         "ruleCount": 80
+      }
+    },
+    {
+      "key": "mailerlite",
+      "url": "https://www.mailerlite.com/",
+      "duvod": "rozbitá fotka",
+      "shot": "rescue/2026-12-14/mailerlite.jpg",
+      "health": {
+        "imgTotal": 77,
+        "imgBroken": 0,
+        "h1": "\n        \n          Create\n          \n            \n            email marketing\n            \n            automations\n    ",
+        "ruleCount": 7
       }
     }
   ],

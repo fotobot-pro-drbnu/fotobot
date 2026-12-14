@@ -348,7 +348,10 @@
     "https://reallygoodemails.com/emails/livom-welcome-discount",
     "https://reallygoodemails.com/emails/your-credit-card-statement-is-available",
     "https://reallygoodemails.com/emails/your-zapier-premium-trial-has-ended",
-    "https://reallygoodemails.com/emails/get-started-with-monzo"
+    "https://reallygoodemails.com/emails/get-started-with-monzo",
+    "https://reallygoodemails.com/emails/apple-news-welcome-onboarding",
+    "https://reallygoodemails.com/emails/zillow-true-cost-home-newsletter",
+    "https://reallygoodemails.com/emails/public-announcement-daily-digest"
   ],
   "catalogs": {
     "rge-cart": {
@@ -376,17 +379,17 @@
     },
     "rge-onboarding": {
       "fails": 0,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "odkazu": 50
     },
     "rge-newsletter": {
       "fails": 0,
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "odkazu": 50
     },
     "rge-welcome": {
       "fails": 0,
-      "date": "2026-12-10",
+      "date": "2026-12-14",
       "odkazu": 50
     },
     "rge-promo": {

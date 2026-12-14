@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-11T04:47:17.857Z",
+  "generatedAt": "2026-12-14T04:48:36.517Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/your-credit-card-statement-is-available",
-      "title": "Your credit card statement is available from Chase - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-11/inspirace--rge-transactional-1.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/apple-news-welcome-onboarding",
+      "title": "Welcome to Apple News+ from Apple - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-14/inspirace--rge-onboarding-1.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/your-zapier-premium-trial-has-ended",
-      "title": "Your Zapier trial has ended 😢 from Zapier - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-11/inspirace--rge-transactional-2.jpg"
+      "katalog": "rge-newsletter",
+      "url": "https://reallygoodemails.com/emails/zillow-true-cost-home-newsletter",
+      "title": "The biggest hidden costs of owning a home from Zillow - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-14/inspirace--rge-newsletter-2.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/get-started-with-monzo",
-      "title": "Get started with Monzo from Monzo - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-11/inspirace--rge-transactional-3.jpg"
+      "katalog": "rge-newsletter",
+      "url": "https://reallygoodemails.com/emails/public-announcement-daily-digest",
+      "title": "Life just passing, flash right through me from Public Announcement - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-14/inspirace--rge-newsletter-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
-      "odkazu": 50
-    },
-    {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
-      "odkazu": 50
-    },
-    {
       "key": "rge-onboarding",
       "name": "Really Good Emails — onboarding",
       "url": "https://reallygoodemails.com/categories/onboarding",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 50
     }
   ],
@@ -47,21 +47,14 @@
       "key": "flodesk",
       "url": "https://flodesk.com/emails",
       "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-11/flodesk--archiv.jpg"
+      "shot": "emails/2026-12-14/flodesk--archiv.jpg"
     },
     {
       "znacka": "Customer.io",
       "key": "customerio",
       "url": "https://customer.io/blog/newsletter",
       "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-11/customerio--archiv.jpg"
-    },
-    {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-11/smartemailing--archiv.jpg"
+      "shot": "emails/2026-12-14/customerio--archiv.jpg"
     }
   ],
   "poznamky": []
