@@ -351,12 +351,15 @@
     "https://reallygoodemails.com/emails/get-started-with-monzo",
     "https://reallygoodemails.com/emails/apple-news-welcome-onboarding",
     "https://reallygoodemails.com/emails/zillow-true-cost-home-newsletter",
-    "https://reallygoodemails.com/emails/public-announcement-daily-digest"
+    "https://reallygoodemails.com/emails/public-announcement-daily-digest",
+    "https://reallygoodemails.com/emails/rocco-black-friday-holiday-fridge",
+    "https://reallygoodemails.com/emails/peloton-black-friday-equipment-sale",
+    "https://reallygoodemails.com/emails/playstation-phantom-blade-zero-launch"
   ],
   "catalogs": {
     "rge-cart": {
       "fails": 0,
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "odkazu": 50
     },
     "emaillove-newsletter": {
@@ -369,7 +372,7 @@
     },
     "rge-transactional": {
       "fails": 0,
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "odkazu": 50
     },
     "rge-announcement": {
@@ -394,7 +397,7 @@
     },
     "rge-promo": {
       "fails": 0,
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "odkazu": 50
     }
   },

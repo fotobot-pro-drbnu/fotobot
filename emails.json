@@ -1,60 +1,67 @@
 {
-  "generatedAt": "2026-12-14T04:48:36.517Z",
+  "generatedAt": "2026-12-15T04:49:07.572Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/apple-news-welcome-onboarding",
-      "title": "Welcome to Apple News+ from Apple - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-14/inspirace--rge-onboarding-1.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/rocco-black-friday-holiday-fridge",
+      "title": "Hosting for the holidays? from Rocco - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-15/inspirace--rge-promo-1.jpg"
     },
     {
-      "katalog": "rge-newsletter",
-      "url": "https://reallygoodemails.com/emails/zillow-true-cost-home-newsletter",
-      "title": "The biggest hidden costs of owning a home from Zillow - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-14/inspirace--rge-newsletter-2.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/peloton-black-friday-equipment-sale",
+      "title": "Black Friday is live: up to $1,300 off* Peloton equipment from Peloton - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-15/inspirace--rge-promo-2.jpg"
     },
     {
-      "katalog": "rge-newsletter",
-      "url": "https://reallygoodemails.com/emails/public-announcement-daily-digest",
-      "title": "Life just passing, flash right through me from Public Announcement - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-14/inspirace--rge-newsletter-3.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/playstation-phantom-blade-zero-launch",
+      "title": "Phantom Blade Zero is available now from PlayStation - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-15/inspirace--rge-promo-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 50
     },
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     }
   ],
   "archivy": [
     {
-      "znacka": "Flodesk",
-      "key": "flodesk",
-      "url": "https://flodesk.com/emails",
-      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-14/flodesk--archiv.jpg"
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-15/smartemailing--archiv.jpg"
     },
     {
-      "znacka": "Customer.io",
-      "key": "customerio",
-      "url": "https://customer.io/blog/newsletter",
-      "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-14/customerio--archiv.jpg"
+      "znacka": "Targito",
+      "key": "targito",
+      "url": "https://www.targito.com/newsletter",
+      "title": "Newsletter - Targito",
+      "shot": "emails/2026-12-15/targito--archiv.jpg"
+    },
+    {
+      "znacka": "Boldem",
+      "key": "boldem",
+      "url": "https://www.boldem.cz/resources/newsletter",
+      "title": "Tak ten píše! 14 tipů pro efektivní e-mail copywriting | Blog | Boldem",
+      "shot": "emails/2026-12-15/boldem--archiv.jpg"
     }
   ],
   "poznamky": []
