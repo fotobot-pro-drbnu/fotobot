@@ -1,26 +1,31 @@
 {
-  "generatedAt": "2026-12-15T04:50:02.390Z",
+  "generatedAt": "2026-12-16T04:42:59.947Z",
   "pacienti": 2,
   "zachraneno": [
     {
-      "key": "unifonic-ar",
-      "url": "https://www.unifonic.com/ar",
+      "key": "targito",
+      "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-15/unifonic-ar.jpg",
+      "shot": "rescue/2026-12-16/targito.jpg",
       "health": {
-        "imgTotal": 0,
-        "imgBroken": 0,
-        "h1": "You’ve been blocked for security reasons",
-        "ruleCount": 2
+        "imgTotal": 71,
+        "imgBroken": 40,
+        "h1": "",
+        "ruleCount": 80
+      }
+    },
+    {
+      "key": "mailerlite",
+      "url": "https://www.mailerlite.com/",
+      "duvod": "rozbitá fotka",
+      "shot": "rescue/2026-12-16/mailerlite.jpg",
+      "health": {
+        "imgTotal": 77,
+        "imgBroken": 6,
+        "h1": "Create\nemail marketing\nautomations\nlanding pages\nsignup forms\nwebsites\nyour audience will love",
+        "ruleCount": 8
       }
     }
   ],
-  "neuspech": [
-    {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/",
-      "duvod": "spadlo",
-      "error": "TimeoutError: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.cleverreach.com/en/\", waiting until \"commit\"\n"
-    }
-  ]
+  "neuspech": []
 }

@@ -1,67 +1,60 @@
 {
-  "generatedAt": "2026-12-15T04:49:07.572Z",
+  "generatedAt": "2026-12-16T04:42:16.129Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/rocco-black-friday-holiday-fridge",
-      "title": "Hosting for the holidays? from Rocco - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-15/inspirace--rge-promo-1.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/dwr-design-residency-launch",
+      "title": "Introducing the DWR Design Residency from Design Within Reach - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-16/inspirace--rge-announcement-1.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/peloton-black-friday-equipment-sale",
-      "title": "Black Friday is live: up to $1,300 off* Peloton equipment from Peloton - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-15/inspirace--rge-promo-2.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/artfinder-hockney-inspired-art",
+      "title": "Hockney-inspired art ⛱ from Artfinder - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-16/inspirace--rge-announcement-2.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/playstation-phantom-blade-zero-launch",
-      "title": "Phantom Blade Zero is available now from PlayStation - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-15/inspirace--rge-promo-3.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/printify-amplified-event-agenda",
+      "title": "The Amplified agenda just dropped 🤩 from Printify - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-16/inspirace--rge-announcement-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 50
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 50
     },
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
       "odkazu": 50
     }
   ],
   "archivy": [
     {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-15/smartemailing--archiv.jpg"
+      "znacka": "Mailchimp",
+      "key": "mailchimp",
+      "url": "https://mailchimp.com/blog/newsletter",
+      "title": "Marketing Resources | Mailchimp",
+      "shot": "emails/2026-12-16/mailchimp--archiv.jpg"
     },
     {
-      "znacka": "Targito",
-      "key": "targito",
-      "url": "https://www.targito.com/newsletter",
-      "title": "Newsletter - Targito",
-      "shot": "emails/2026-12-15/targito--archiv.jpg"
-    },
-    {
-      "znacka": "Boldem",
-      "key": "boldem",
-      "url": "https://www.boldem.cz/resources/newsletter",
-      "title": "Tak ten píše! 14 tipů pro efektivní e-mail copywriting | Blog | Boldem",
-      "shot": "emails/2026-12-15/boldem--archiv.jpg"
+      "znacka": "ActiveCampaign",
+      "key": "activecampaign",
+      "url": "https://www.activecampaign.com/newsletter",
+      "title": "Blog | ActiveCampaign",
+      "shot": "emails/2026-12-16/activecampaign--archiv.jpg"
     }
   ],
   "poznamky": []

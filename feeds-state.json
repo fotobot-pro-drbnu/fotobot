@@ -2,27 +2,27 @@
   "mediar": {
     "feed": "https://www.mediar.cz/feed/",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:07.292Z"
+    "ok": "2026-12-16T04:40:49.978Z"
   },
   "mediaguru": {
     "feed": "https://www.mediaguru.cz/rss",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:08.238Z"
+    "ok": "2026-12-16T04:40:50.886Z"
   },
   "brandnew": {
     "feed": "https://www.underconsideration.com/brandnew/atom.xml",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:11.693Z"
+    "ok": "2026-12-16T04:40:54.261Z"
   },
   "logodesigner": {
     "feed": "https://www.logo-designer.co/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:14.580Z"
+    "ok": "2026-12-16T04:40:56.891Z"
   },
   "marketingdive": {
     "feed": "https://www.marketingdive.com/feeds/news/",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:14.630Z"
+    "ok": "2026-12-16T04:40:56.960Z"
   },
   "emailgeeks": {
     "feed": "https://www.litmus.com/feed",
@@ -31,17 +31,17 @@
   "omnisend": {
     "feed": "https://www.omnisend.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:15.161Z"
+    "ok": "2026-12-16T04:40:57.271Z"
   },
   "getresponse": {
     "feed": "https://www.getresponse.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:15.617Z"
+    "ok": "2026-12-16T04:40:57.667Z"
   },
   "aweber": {
     "feed": "https://blog.aweber.com/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:15.689Z"
+    "ok": "2026-12-16T04:40:57.748Z"
   },
   "dotdigital": {
     "feed": "https://dotdigital.com/feed",
@@ -60,23 +60,22 @@
   "cleverreach": {
     "feed": "https://www.cleverreach.com/feed",
     "via": "fetch",
-    "ok": "2026-12-14T04:45:50.328Z",
-    "noFeedUntil": "2026-12-29T04:42:05.375Z"
+    "ok": "2026-12-16T04:40:58.419Z"
   },
   "boldem": {
     "feed": "https://www.boldem.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:28.143Z"
+    "ok": "2026-12-16T04:41:00.464Z"
   },
   "targito": {
     "feed": "https://www.targito.com/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:30.916Z"
+    "ok": "2026-12-16T04:41:03.209Z"
   },
   "samba-ai": {
     "feed": "https://samba.ai/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:32.887Z"
+    "ok": "2026-12-16T04:41:04.540Z"
   },
   "ecommerce-bridge": {
     "feed": "https://ecommercebridge.cz/feed",
@@ -86,62 +85,62 @@
   "shoptet-blog": {
     "feed": "https://blog.shoptet.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:11.432Z"
+    "ok": "2026-12-16T04:40:54.171Z"
   },
   "litmus": {
     "feed": "https://www.litmus.com/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:42:14.701Z"
+    "ok": "2026-12-16T04:40:57.027Z"
   },
   "smartemailing": {
     "feed": "https://www.smartemailing.cz/feed/",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:24.931Z"
+    "ok": "2026-12-16T04:40:59.036Z"
   },
   "emailmachine": {
     "feed": "https://www.emailmachine.cz/feed",
     "via": "browser",
-    "ok": "2026-12-15T04:46:38.776Z"
+    "ok": "2026-12-16T04:41:09.964Z"
   },
   "czechcrunch": {
     "feed": "https://cc.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:42.189Z"
+    "ok": "2026-12-16T04:41:12.405Z"
   },
   "font-cz": {
     "feed": "https://www.font.cz/rss-clanky.html",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:43.806Z"
+    "ok": "2026-12-16T04:41:13.662Z"
   },
   "fontsinuse": {
     "feed": "https://fontsinuse.com/staff-picks.rss",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:44.308Z"
+    "ok": "2026-12-16T04:41:13.838Z"
   },
   "printmag": {
     "feed": "https://www.printmag.com/feed/",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:44.554Z"
+    "ok": "2026-12-16T04:41:13.905Z"
   },
   "chl-ecomail": {
     "feed": "https://ecomail.cz/changelog/rss.xml",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:44.870Z"
+    "ok": "2026-12-16T04:41:14.197Z"
   },
   "chl-kit": {
     "feed": "https://updates.kit.com/rss",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:45.574Z"
+    "ok": "2026-12-16T04:41:14.864Z"
   },
   "chl-netcore": {
     "feed": "https://updates.netcorecloud.com/api/v1/changelog/feed.rss",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:46.431Z"
+    "ok": "2026-12-16T04:41:15.621Z"
   },
   "chl-brevo": {
     "feed": "https://developers.brevo.com/changelog.rss",
     "via": "fetch",
-    "ok": "2026-12-15T04:46:46.630Z"
+    "ok": "2026-12-16T04:41:15.824Z"
   },
   "tyinternety": {
     "noFeedUntil": "2026-12-23T04:41:01.312Z"
