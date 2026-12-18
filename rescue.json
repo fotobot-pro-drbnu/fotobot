@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-17T04:43:46.848Z",
-  "pacienti": 1,
+  "generatedAt": "2026-12-18T04:49:28.999Z",
+  "pacienti": 2,
   "zachraneno": [
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-17/targito.jpg",
+      "shot": "rescue/2026-12-18/targito.jpg",
       "health": {
         "imgTotal": 71,
         "imgBroken": 40,
         "h1": "",
         "ruleCount": 80
+      }
+    },
+    {
+      "key": "mailerlite",
+      "url": "https://www.mailerlite.com/",
+      "duvod": "rozbitá fotka",
+      "shot": "rescue/2026-12-18/mailerlite.jpg",
+      "health": {
+        "imgTotal": 0,
+        "imgBroken": 0,
+        "h1": "Checking if the site connection is secure",
+        "ruleCount": 3
       }
     }
   ],

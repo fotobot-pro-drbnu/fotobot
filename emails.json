@@ -1,48 +1,68 @@
 {
-  "generatedAt": "2026-12-17T04:43:15.207Z",
+  "generatedAt": "2026-12-18T04:48:38.904Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-welcome",
-      "url": "https://reallygoodemails.com/emails/jagermeister-welcome-contest",
-      "title": "You’re in to win a premium Jägermeister speaker from Jägermeister - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-17/inspirace--rge-welcome-1.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/enjoy-your-stay-at-splendor-suite-rome",
+      "title": "Enjoy your stay at Splendor Suite Rome! from HotelTonight - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-18/inspirace--rge-transactional-1.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/liquid-death-halloween-trick-kids",
-      "title": "Trick Kids This Halloween from Liquid Death - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-17/inspirace--rge-promo-2.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/youve-been-invited-to-join-a-trip",
+      "title": "You've been invited to join a trip from Expedia - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-18/inspirace--rge-transactional-2.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/stripe-sessions-2027-event-promo",
-      "title": "Join the hosts of Acquired at Sessions 2027 from Stripe - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-17/inspirace--rge-promo-3.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/our-terms-conditions-are-changing",
+      "title": "Our Terms & Conditions are changing from CAVA - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-18/inspirace--rge-transactional-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     },
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 50
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 50
     }
   ],
-  "archivy": [],
-  "poznamky": [
-    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
-  ]
+  "archivy": [
+    {
+      "znacka": "Flodesk",
+      "key": "flodesk",
+      "url": "https://flodesk.com/emails",
+      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
+      "shot": "emails/2026-12-18/flodesk--archiv.jpg"
+    },
+    {
+      "znacka": "Customer.io",
+      "key": "customerio",
+      "url": "https://customer.io/blog/newsletter",
+      "title": "Learn with Customer.io",
+      "shot": "emails/2026-12-18/customerio--archiv.jpg"
+    },
+    {
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-18/smartemailing--archiv.jpg"
+    }
+  ],
+  "poznamky": []
 }
