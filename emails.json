@@ -1,43 +1,52 @@
 {
-  "generatedAt": "2026-12-18T04:48:38.904Z",
-  "konkurence": [],
+  "generatedAt": "2026-12-21T04:48:12.805Z",
+  "konkurence": [
+    {
+      "znacka": "beehiiv",
+      "key": "beehiiv",
+      "katalog": "rge-newsletter",
+      "url": "https://reallygoodemails.com/emails/beehiiv-product-update",
+      "title": "🛼 year's not over yet from beehiiv - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-21/beehiiv--rge-newsletter-1.jpg"
+    }
+  ],
   "inspirace": [
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/enjoy-your-stay-at-splendor-suite-rome",
-      "title": "Enjoy your stay at Splendor Suite Rome! from HotelTonight - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-18/inspirace--rge-transactional-1.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/the-vancouver-club-welcome-series",
+      "title": "01/05 — Welcome to The Vancouver Club from The Vancouver Club - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-21/inspirace--rge-onboarding-1.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/youve-been-invited-to-join-a-trip",
-      "title": "You've been invited to join a trip from Expedia - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-18/inspirace--rge-transactional-2.jpg"
+      "katalog": "rge-onboarding",
+      "url": "https://reallygoodemails.com/emails/bbc-earth-passport-onboarding",
+      "title": "Your passport to discovery 🌍 from BBC - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-21/inspirace--rge-onboarding-2.jpg"
     },
     {
-      "katalog": "rge-transactional",
-      "url": "https://reallygoodemails.com/emails/our-terms-conditions-are-changing",
-      "title": "Our Terms & Conditions are changing from CAVA - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-18/inspirace--rge-transactional-3.jpg"
+      "katalog": "rge-newsletter",
+      "url": "https://reallygoodemails.com/emails/bluey-halloween-booey-takeover",
+      "title": "[Name], get ready for Halloween with Bluey 🎃 from Bluey - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-21/inspirace--rge-newsletter-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
-      "odkazu": 50
-    },
-    {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
-      "odkazu": 50
-    },
-    {
       "key": "rge-onboarding",
       "name": "Really Good Emails — onboarding",
       "url": "https://reallygoodemails.com/categories/onboarding",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
+      "odkazu": 50
+    },
+    {
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 50
     }
   ],
@@ -47,21 +56,14 @@
       "key": "flodesk",
       "url": "https://flodesk.com/emails",
       "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-18/flodesk--archiv.jpg"
+      "shot": "emails/2026-12-21/flodesk--archiv.jpg"
     },
     {
       "znacka": "Customer.io",
       "key": "customerio",
       "url": "https://customer.io/blog/newsletter",
       "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-18/customerio--archiv.jpg"
-    },
-    {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-18/smartemailing--archiv.jpg"
+      "shot": "emails/2026-12-21/customerio--archiv.jpg"
     }
   ],
   "poznamky": []

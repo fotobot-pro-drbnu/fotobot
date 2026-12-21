@@ -363,7 +363,11 @@
     "https://reallygoodemails.com/emails/stripe-sessions-2027-event-promo",
     "https://reallygoodemails.com/emails/enjoy-your-stay-at-splendor-suite-rome",
     "https://reallygoodemails.com/emails/youve-been-invited-to-join-a-trip",
-    "https://reallygoodemails.com/emails/our-terms-conditions-are-changing"
+    "https://reallygoodemails.com/emails/our-terms-conditions-are-changing",
+    "https://reallygoodemails.com/emails/beehiiv-product-update",
+    "https://reallygoodemails.com/emails/the-vancouver-club-welcome-series",
+    "https://reallygoodemails.com/emails/bbc-earth-passport-onboarding",
+    "https://reallygoodemails.com/emails/bluey-halloween-booey-takeover"
   ],
   "catalogs": {
     "rge-cart": {
@@ -391,17 +395,17 @@
     },
     "rge-onboarding": {
       "fails": 0,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "odkazu": 50
     },
     "rge-newsletter": {
       "fails": 0,
-      "date": "2026-12-16",
+      "date": "2026-12-21",
       "odkazu": 50
     },
     "rge-welcome": {
       "fails": 0,
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "odkazu": 50
     },
     "rge-promo": {
