@@ -1,130 +1,146 @@
 {
-  "runAt": "2026-12-21T04:41:04.748Z",
-  "date": "2026-12-21",
+  "runAt": "2026-12-22T04:41:01.104Z",
+  "date": "2026-12-22",
   "pixelThreshold": 0.07,
-  "tema": "automatizace",
+  "tema": "cenik",
   "counts": {
     "targets": 76,
     "ok": 76,
     "failed": 0,
     "suspicious": 2,
-    "changed": 17,
+    "changed": 19,
     "queue": 0,
-    "deep": 14,
-    "naseNovinky": 0
+    "deep": 15,
+    "naseNovinky": 1
   },
-  "naseNovinky": [],
+  "naseNovinky": [
+    {
+      "key": "nase--novinka--changelog-hubspot-marketplace-kredity-ema-opravy-integraci",
+      "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
+      "shot": "deep/2026-12-22/nase--novinka--changelog-hubspot-marketplace-kredity-ema-opravy-integraci.jpg",
+      "h1": "Ecomail v HubSpot Marketplace, přehled kreditů v EMA a opravy integrací",
+      "ok": true
+    }
+  ],
   "deep": [
     {
-      "key": "campaignmonitor--automatizace",
-      "url": "https://www.campaignmonitor.com/features/marketing-automation/",
-      "shot": "deep/2026-12-21/campaignmonitor--automatizace.jpg",
+      "key": "mailmodo--cenik",
+      "url": "https://www.mailmodo.com/pricing/",
+      "shot": "deep/2026-12-22/mailmodo--cenik.jpg",
       "own": false,
-      "h1": "403 Forbidden",
+      "h1": "Scale without breaking your bank",
       "ok": true
     },
     {
-      "key": "aweber--automatizace",
-      "url": "https://www.aweber.com/email-automation.htm",
-      "shot": "deep/2026-12-21/aweber--automatizace.jpg",
+      "key": "mailmodo--cenik-2",
+      "url": "https://www.mailmodo.com/pricing-calculator/",
+      "shot": "deep/2026-12-22/mailmodo--cenik-2.jpg",
       "own": false,
-      "h1": "Email Automations That Adapt to Every Subscriber",
+      "h1": "Email marketing pricing calculator",
       "ok": true
     },
     {
-      "key": "moosend--automatizace",
-      "url": "https://moosend.com/marketing-automation/",
-      "shot": "deep/2026-12-21/moosend--automatizace.jpg",
+      "key": "beehiiv--cenik",
+      "url": "https://www.beehiiv.com/pricing",
+      "shot": "deep/2026-12-22/beehiiv--cenik.jpg",
       "own": false,
-      "h1": "Automate the customer journey—from click to conversion",
+      "h1": "EVERY PLAN IS BUILT FOR GROWTH.",
       "ok": true
     },
     {
-      "key": "moosend--automatizace-2",
-      "url": "https://moosend.com/marketing-automation-reports/",
-      "shot": "deep/2026-12-21/moosend--automatizace-2.jpg",
+      "key": "flodesk--cenik",
+      "url": "https://flodesk.com/pricing",
+      "shot": "deep/2026-12-22/flodesk--cenik.jpg",
       "own": false,
-      "h1": "Track actionable data on your automations",
+      "h1": "Unlimited Emails.\nUnlimited Subscribers.\nOne flat rate.",
       "ok": true
     },
     {
-      "key": "sender--automatizace",
-      "url": "https://www.sender.net/email-automation/",
-      "shot": "deep/2026-12-21/sender--automatizace.jpg",
+      "key": "flodesk--cenik-2",
+      "url": "https://flodesk.com/tips/pricing-email-templates",
+      "shot": "deep/2026-12-22/flodesk--cenik-2.jpg",
       "own": false,
-      "h1": "Email automation software that sells 24/7",
+      "h1": "5 Great Pricing Email Templates To Copy & Paste",
       "ok": true
     },
     {
-      "key": "sender--automatizace-2",
-      "url": "https://www.sender.net/marketing-automation/",
-      "shot": "deep/2026-12-21/sender--automatizace-2.jpg",
+      "key": "loops--cenik",
+      "url": "https://loops.so/pricing",
+      "shot": "deep/2026-12-22/loops--cenik.jpg",
       "own": false,
-      "h1": "Replace hard work\nwith smart marketing automation",
+      "h1": "Pricing",
       "ok": true
     },
     {
-      "key": "benchmarkemail--automatizace",
-      "url": "https://www.benchmarkemail.com/marketing-automation-info/",
-      "shot": "deep/2026-12-21/benchmarkemail--automatizace.jpg",
+      "key": "customerio--cenik",
+      "url": "https://customer.io/pricing",
+      "shot": "deep/2026-12-22/customerio--cenik.jpg",
       "own": false,
-      "h1": "Marketing Automation",
+      "h1": "Pricing\nfor how you work",
       "ok": true
     },
     {
-      "key": "benchmarkemail--automatizace-2",
-      "url": "https://www.benchmarkemail.com/features/marketing-automation/",
-      "shot": "deep/2026-12-21/benchmarkemail--automatizace-2.jpg",
+      "key": "encharge--cenik",
+      "url": "https://encharge.io/pricing/",
+      "shot": "deep/2026-12-22/encharge--cenik.jpg",
       "own": false,
-      "h1": "Marketing automation that's personal",
+      "h1": "encharge.io",
       "ok": true
     },
     {
-      "key": "emailoctopus--automatizace",
-      "url": "https://emailoctopus.com/features/automation",
-      "shot": "deep/2026-12-21/emailoctopus--automatizace.jpg",
+      "key": "encharge--cenik-2",
+      "url": "https://encharge.io/moosend-pricing/",
+      "shot": "deep/2026-12-22/encharge--cenik-2.jpg",
       "own": false,
-      "h1": "Email marketing on autopilot",
+      "h1": "encharge.io",
       "ok": true
     },
     {
-      "key": "mailjet--automatizace",
-      "url": "https://www.mailjet.com/fr/a-propos/evenements/evenement-automationday/",
-      "shot": "deep/2026-12-21/mailjet--automatizace.jpg",
+      "key": "ortto--cenik",
+      "url": "https://ortto.com/templates/average-sale-price-asp-in-mrr/",
+      "shot": "deep/2026-12-22/ortto--cenik.jpg",
       "own": false,
-      "h1": "Evénement AutomationDay",
+      "h1": "Chargebee average sale price (ASP) in MRR",
       "ok": true
     },
     {
-      "key": "mailercloud--automatizace",
-      "url": "https://www.mailercloud.com/features/email-automation/",
-      "shot": "deep/2026-12-21/mailercloud--automatizace.jpg",
+      "key": "sendlane--cenik",
+      "url": "https://www.sendlane.com/pricing",
+      "shot": "deep/2026-12-22/sendlane--cenik.jpg",
       "own": false,
-      "h1": "Build the perfect\nworkflow with\nAutomation!",
+      "h1": "Unlimited Contacts\n- Pay for sends, not profiles",
       "ok": true
     },
     {
-      "key": "elasticemail--automatizace",
-      "url": "https://elasticemail.com/email-automations",
-      "shot": "deep/2026-12-21/elasticemail--automatizace.jpg",
+      "key": "privy--cenik",
+      "url": "https://www.privy.com/pricing",
+      "shot": "deep/2026-12-22/privy--cenik.jpg",
       "own": false,
-      "h1": "Email Automations",
+      "h1": "Pricing",
       "ok": true
     },
     {
-      "key": "sendpulse--automatizace",
-      "url": "https://sendpulse.com/features/automation-360",
-      "shot": "deep/2026-12-21/sendpulse--automatizace.jpg",
+      "key": "privy--cenik-2",
+      "url": "https://www.privy.com/glossary/average-selling-price",
+      "shot": "deep/2026-12-22/privy--cenik-2.jpg",
       "own": false,
-      "h1": "Sales pipeline automation tools",
+      "h1": "Glossary - ASP",
       "ok": true
     },
     {
-      "key": "nase--automatizace",
-      "url": "https://ecomail.cz/funkce/automatizace/",
-      "shot": "deep/2026-12-21/nase--automatizace.jpg",
+      "key": "smartrmail--cenik",
+      "url": "https://www.smartrmail.com/pricing",
+      "shot": "deep/2026-12-22/smartrmail--cenik.jpg",
+      "own": false,
+      "h1": "Simple pricing that scales with your audience",
+      "ok": true
+    },
+    {
+      "key": "nase--cenik",
+      "url": "https://ecomail.cz/cenik/",
+      "shot": "deep/2026-12-22/nase--cenik.jpg",
       "own": true,
-      "h1": "Automatizace vám vydělávají, i když spíte",
+      "h1": "Ceník",
       "ok": true
     }
   ],
@@ -133,120 +149,134 @@
       "key": "nas-web",
       "url": "https://ecomail.cz/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/nas-web.jpg",
+      "shot": "changed/2026-12-22/nas-web.jpg",
       "h1": "E-mailing, který zvládne každý"
     },
     {
       "key": "nas-agent",
       "url": "https://ecomail.cz/funkce/ai/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/nas-agent.jpg",
+      "shot": "changed/2026-12-22/nas-agent.jpg",
       "h1": "E‑mailingový\nAI agent EMA"
-    },
-    {
-      "key": "boldem",
-      "url": "https://boldem.cz/",
-      "why": "obraz 42.9 % + struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/boldem.jpg",
-      "h1": "Nenecháme vás uváznout\nu opuštěného košíku."
-    },
-    {
-      "key": "smartmailer",
-      "url": "https://www.smartmailer.cz/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/smartmailer.jpg",
-      "h1": "Newsletter,\nkterý si\nnapíšete sami"
     },
     {
       "key": "intelimail",
       "url": "https://www.intelimail.sk/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/intelimail.jpg",
-      "h1": "Inteligentné riešenia podávajú vý|"
+      "shot": "changed/2026-12-22/intelimail.jpg",
+      "h1": "Inteligentné riešenia podávajú výko|"
     },
     {
       "key": "klaviyo",
       "url": "https://www.klaviyo.com/",
-      "why": "obraz 17.6 %",
-      "shot": "changed/2026-12-21/klaviyo.jpg",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/klaviyo.jpg",
       "h1": "Your AI marketing agent, always a step ahead"
     },
     {
-      "key": "brevo",
-      "url": "https://www.brevo.com/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/brevo.jpg",
-      "h1": "Turn Every\nEmail\nSMS\nOrder\nInteraction\ninto a Lifetime Customer"
+      "key": "getresponse",
+      "url": "https://www.getresponse.com/",
+      "why": "obraz 15.3 % + struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/getresponse.jpg",
+      "h1": "Convert more customers. Keep\nthem coming back."
     },
     {
       "key": "sender",
       "url": "https://www.sender.net/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/sender.jpg",
+      "why": "obraz 19.1 % + struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/sender.jpg",
       "h1": "Email marketing that sells without the hassle"
+    },
+    {
+      "key": "mailercloud",
+      "url": "https://mailercloud.com/",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/mailercloud.jpg",
+      "h1": "Email Marketing Platform That Delivers Results"
+    },
+    {
+      "key": "elasticemail",
+      "url": "https://elasticemail.com/",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/elasticemail.jpg",
+      "h1": "Modern email communication platform for growing businesses"
     },
     {
       "key": "sendpulse",
       "url": "https://sendpulse.com/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/sendpulse.jpg",
+      "shot": "changed/2026-12-22/sendpulse.jpg",
       "h1": "AI-driven email and chatbot marketing platform"
-    },
-    {
-      "key": "sendx",
-      "url": "https://www.sendx.io/",
-      "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/sendx.jpg",
-      "h1": "Email without the black box."
     },
     {
       "key": "customerio",
       "url": "https://customer.io/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/customerio.jpg",
+      "shot": "changed/2026-12-22/customerio.jpg",
       "h1": "More impact\nfrom every \ni\nn\n-\na\np\np"
     },
     {
-      "key": "ortto",
-      "url": "https://ortto.com/",
+      "key": "rapidmail",
+      "url": "https://www.rapidmail.com/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/ortto.jpg",
-      "h1": "DRIVING GROWTH"
+      "shot": "changed/2026-12-22/rapidmail.jpg",
+      "h1": "Email marketing that’s simply good – for everyone."
+    },
+    {
+      "key": "acumbamail",
+      "url": "https://acumbamail.com/en/",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/acumbamail.jpg",
+      "h1": "Create email and SMS campaigns with AI and automate your shipments"
     },
     {
       "key": "edrone",
       "url": "https://edrone.me/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/edrone.jpg",
+      "shot": "changed/2026-12-22/edrone.jpg",
       "h1": "Give customers a reason to buy more and come back"
     },
     {
       "key": "resend",
       "url": "https://resend.com/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/resend.jpg",
+      "shot": "changed/2026-12-22/resend.jpg",
       "h1": "Email for\ndevelopers"
     },
     {
-      "key": "termii",
-      "url": "https://termii.com/",
+      "key": "doppler",
+      "url": "https://www.fromdoppler.com/en/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/termii.jpg",
-      "h1": "Every \nNotification\nGuaranteed ."
+      "shot": "changed/2026-12-22/doppler.jpg",
+      "h1": "Multi-channel Marketing\nsimple and AI-powered"
+    },
+    {
+      "key": "stibee",
+      "url": "https://stibee.com/",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/stibee.jpg",
+      "h1": "고객이 좋아하는 이메일\n스티비로 보내세요"
     },
     {
       "key": "nas-ebooky",
       "url": "https://ecomail.cz/ebooky/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/nas-ebooky.jpg",
+      "shot": "changed/2026-12-22/nas-ebooky.jpg",
       "h1": "Vzdělávejte se v e‑mailingu\ns našimi e‑booky"
     },
     {
       "key": "nas-adresar-partneru",
       "url": "https://ecomail.cz/certifikace-partneri/",
       "why": "struktura (H1/CTA/og:image/CSS)",
-      "shot": "changed/2026-12-21/nas-adresar-partneru.jpg",
+      "shot": "changed/2026-12-22/nas-adresar-partneru.jpg",
       "h1": "Certifikovaní partneři"
+    },
+    {
+      "key": "beehiiv-shop",
+      "url": "https://shop.beehiiv.com/collections/all",
+      "why": "struktura (H1/CTA/og:image/CSS)",
+      "shot": "changed/2026-12-22/beehiiv-shop.jpg",
+      "h1": "ALL PRODUCTS"
     }
   ],
   "suspicious": [
@@ -270,24 +300,24 @@
       "status": 200,
       "finalUrl": "https://ecomail.cz/",
       "health": {
-        "ruleCount": 460,
+        "ruleCount": 492,
         "imgBroken": 1,
-        "imgTotal": 194,
-        "bodyHeight": 9942,
+        "imgTotal": 208,
+        "bodyHeight": 9979,
         "failedResources": 0
       },
       "title": "E-mailing pro každého s AI agentem EMA | Ecomail.cz",
-      "struct": "b2d2134af60e0611e315944a28d027c34114f945",
+      "struct": "cef24def641e267ddfa9fa02b0ea96b66cad6260",
       "h1": "E-mailing, který zvládne každý",
       "suspicious": false,
       "path": "latest/nas-web.jpg",
       "fullPath": "full/nas-web.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00012254901960784314,
+      "pixelDiff": 0.0607046568627451,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/nas-web.jpg"
+      "changedPath": "changed/2026-12-22/nas-web.jpg"
     },
     {
       "key": "nas-agent",
@@ -303,17 +333,17 @@
         "failedResources": 0
       },
       "title": "EMA: První AI agent pro váš e-mailing | Ecomail.cz",
-      "struct": "36cf8a89ad200d0fb7157679e05b8af97eb7828e",
+      "struct": "3655a9706da5a58eaa1fe7d2482daa189ace73f6",
       "h1": "E‑mailingový\nAI agent EMA",
       "suspicious": false,
       "path": "latest/nas-agent.jpg",
       "fullPath": "full/nas-agent.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0009191176470588235,
+      "pixelDiff": 0.0018504901960784313,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/nas-agent.jpg"
+      "changedPath": "changed/2026-12-22/nas-agent.jpg"
     },
     {
       "key": "smartemailing",
@@ -360,11 +390,10 @@
       "path": "latest/boldem.jpg",
       "fullPath": "full/boldem.jpg",
       "attempts": 1,
-      "pixelDiff": 0.4290073529411764,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "obraz 42.9 % + struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/boldem.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "leadhub",
@@ -385,7 +414,7 @@
       "suspicious": false,
       "path": "latest/leadhub.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0020833333333333333,
+      "pixelDiff": 0.004050245098039216,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -401,7 +430,7 @@
         "imgBroken": 38,
         "imgTotal": 71,
         "bodyHeight": 30717,
-        "failedResources": 138
+        "failedResources": 136
       },
       "title": "🎯 Targito - CDP pro Omnichannel komunikaci s AI",
       "struct": "9c8c6b7ffa4510af4589bc8c5cc2a4795d10ed48",
@@ -410,7 +439,7 @@
       "suspiciousWhy": "rozbite obrazky (38/71), nenacetl se stylesheet",
       "path": "latest/targito.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0018137254901960786,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -425,7 +454,7 @@
         "ruleCount": 117,
         "imgBroken": 0,
         "imgTotal": 49,
-        "bodyHeight": 8475,
+        "bodyHeight": 8501,
         "failedResources": 2
       },
       "title": "Incomaker — AI marketing automation for e-shops",
@@ -434,7 +463,7 @@
       "suspicious": false,
       "path": "latest/incomaker.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0000061274509803921575,
+      "pixelDiff": 0.00003676470588235294,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -506,11 +535,10 @@
       "suspicious": false,
       "path": "latest/smartmailer.jpg",
       "attempts": 1,
-      "pixelDiff": 0.027162990196078433,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/smartmailer.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "intelimail",
@@ -526,16 +554,16 @@
         "failedResources": 3
       },
       "title": "InteliMail - Inteligentné riešenia vybudované pre e-shopy",
-      "struct": "8fc387412838254099e4fb85a1bd9aa1c044fb36",
-      "h1": "Inteligentné riešenia podávajú vý|",
+      "struct": "21438f62f9a9812cea11f6e46936939827efb0ac",
+      "h1": "Inteligentné riešenia podávajú výko|",
       "suspicious": false,
       "path": "latest/intelimail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0014767156862745098,
+      "pixelDiff": 0.0015012254901960785,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/intelimail.jpg"
+      "changedPath": "changed/2026-12-22/intelimail.jpg"
     },
     {
       "key": "quanda",
@@ -556,7 +584,7 @@
       "suspicious": false,
       "path": "latest/quanda.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0039154411764705885,
+      "pixelDiff": 0.003314950980392157,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -652,7 +680,7 @@
       "suspicious": false,
       "path": "latest/mailchimp.jpg",
       "attempts": 1,
-      "pixelDiff": 0.012714460784313725,
+      "pixelDiff": 0.010012254901960786,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -664,23 +692,23 @@
       "status": 200,
       "finalUrl": "https://www.klaviyo.com/",
       "health": {
-        "ruleCount": 9673,
+        "ruleCount": 9740,
         "imgBroken": 2,
         "imgTotal": 198,
         "bodyHeight": 8713,
         "failedResources": 2
       },
       "title": "Klaviyo: AI Email Marketing & SMS | B2C CRM",
-      "struct": "f1bd173e69505bb2ea44643cffdd3753e0e98b75",
+      "struct": "9a55a7a0b51cc918017b01082d026d9d42fdb23e",
       "h1": "Your AI marketing agent, always a step ahead",
       "suspicious": false,
       "path": "latest/klaviyo.jpg",
       "attempts": 1,
-      "pixelDiff": 0.1764276960784314,
-      "structChanged": false,
+      "pixelDiff": 0.0479718137254902,
+      "structChanged": true,
       "changed": true,
-      "changeReason": "obraz 17.6 %",
-      "changedPath": "changed/2026-12-21/klaviyo.jpg"
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/klaviyo.jpg"
     },
     {
       "key": "brevo",
@@ -701,11 +729,10 @@
       "suspicious": false,
       "path": "latest/brevo.jpg",
       "attempts": 1,
-      "pixelDiff": 0.000704656862745098,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/brevo.jpg"
+      "pixelDiff": 0.0027818627450980392,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "mailerlite",
@@ -775,7 +802,7 @@
       "suspicious": false,
       "path": "latest/activecampaign.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00003676470588235294,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -787,22 +814,23 @@
       "status": 200,
       "finalUrl": "https://www.getresponse.com/",
       "health": {
-        "ruleCount": 2042,
+        "ruleCount": 2001,
         "imgBroken": 1,
         "imgTotal": 35,
-        "bodyHeight": 6887,
+        "bodyHeight": 6829,
         "failedResources": 0
       },
       "title": "Automation, Landing Pages and Email Marketing Platform",
-      "struct": "cb8265edfbfd3dd8d41258ff8cf0408d2d34629e",
+      "struct": "5732fddba37f01803e083338378eaa1b64f8de29",
       "h1": "Convert more customers. Keep\nthem coming back.",
       "suspicious": false,
       "path": "latest/getresponse.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "pixelDiff": 0.15263480392156864,
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "obraz 15.3 % + struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/getresponse.jpg"
     },
     {
       "key": "campaignmonitor",
@@ -833,7 +861,7 @@
       "url": "https://www.constantcontact.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.constantcontact.com/?__cf_chl_rt_tk=Cv1T0glpiFOHX_ceZDs9W5aY9XDa1M9VVcKATTziNCROG3_td2OWpp7Ct3LV23WzhH47HbV6d6egwQ3ExuLb61fyRoqW5hSDnpNtpMFWASJK-uUai1jcAymhWTwFbO-sXwjBikgS_uoFV-8eKXyW9lZW3vIehnEQyQ4",
+      "finalUrl": "https://www.constantcontact.com/?__cf_chl_rt_tk=CkjPsHat1hdWpyCbrctrg_0gOlwyhfDS3yNKeA5MNzxQCfcO5O0EoDN6tPRTms6uwSJxyIxxpzVYFUCdZVB99rMQw0cyW6daq1qf7U4FRf1KlcIfjRp-5xqXvfZ8mRVmQG7e0YGTNNDMAbaAJiZzOGYSoDcD49AZVNM",
       "health": {
         "ruleCount": 237,
         "imgBroken": 0,
@@ -847,7 +875,7 @@
       "suspicious": false,
       "path": "latest/constantcontact.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00002450980392156863,
+      "pixelDiff": 0.00004289215686274509,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -863,7 +891,7 @@
         "imgBroken": 0,
         "imgTotal": 42,
         "bodyHeight": 15337,
-        "failedResources": 1
+        "failedResources": 0
       },
       "title": "AWeber for ChatGPT & Claude",
       "struct": "5d2e3655c935a80848d3b89ce0866e842a97a1a9",
@@ -871,7 +899,7 @@
       "suspicious": false,
       "path": "latest/aweber.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0034375,
+      "pixelDiff": 0.003394607843137255,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -895,7 +923,7 @@
       "suspicious": false,
       "path": "latest/moosend.jpg",
       "attempts": 1,
-      "pixelDiff": 0.000857843137254902,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -907,23 +935,23 @@
       "status": 200,
       "finalUrl": "https://www.sender.net/",
       "health": {
-        "ruleCount": 6285,
+        "ruleCount": 6300,
         "imgBroken": 0,
-        "imgTotal": 69,
+        "imgTotal": 70,
         "bodyHeight": 9308,
         "failedResources": 0
       },
       "title": "Sender – Email Marketing Platform for Growing Businesses",
-      "struct": "126f7712ea25ded9347459806e54b68026aba5bf",
+      "struct": "33db31cea6243ab4f4a9afd418021944802912ab",
       "h1": "Email marketing that sells without the hassle",
       "suspicious": false,
       "path": "latest/sender.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
+      "pixelDiff": 0.19147058823529414,
       "structChanged": true,
       "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/sender.jpg"
+      "changeReason": "obraz 19.1 % + struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/sender.jpg"
     },
     {
       "key": "benchmarkemail",
@@ -968,7 +996,7 @@
       "suspicious": false,
       "path": "latest/emailoctopus.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0005147058823529412,
+      "pixelDiff": 0.0002573529411764706,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -992,7 +1020,7 @@
       "suspicious": false,
       "path": "latest/mailjet.jpg",
       "attempts": 1,
-      "pixelDiff": 0.000704656862745098,
+      "pixelDiff": 0.0019730392156862746,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1004,22 +1032,23 @@
       "status": 200,
       "finalUrl": "https://www.mailercloud.com/",
       "health": {
-        "ruleCount": 5268,
+        "ruleCount": 5270,
         "imgBroken": 1,
         "imgTotal": 99,
         "bodyHeight": 11382,
         "failedResources": 0
       },
       "title": "Mailercloud: An All In One Email Marketing Tool",
-      "struct": "5e52a82c110ec9e55124b1201dcafd2f76cb094a",
+      "struct": "acc10d4e3595c9c38a3894d659d63608fc8077b9",
       "h1": "Email Marketing Platform That Delivers Results",
       "suspicious": false,
       "path": "latest/mailercloud.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/mailercloud.jpg"
     },
     {
       "key": "elasticemail",
@@ -1035,15 +1064,16 @@
         "failedResources": 0
       },
       "title": "Email Communication, Marketing & API | Elastic Email",
-      "struct": "7a6a83db484c63bf420bc38a0387cf855c35977a",
+      "struct": "24f7d5bcfde46d54af4d3237b5a7d4536b6a1eda",
       "h1": "Modern email communication platform for growing businesses",
       "suspicious": false,
       "path": "latest/elasticemail.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/elasticemail.jpg"
     },
     {
       "key": "sendpulse",
@@ -1059,16 +1089,16 @@
         "failedResources": 0
       },
       "title": "AI-driven email and chatbot marketing platform | SendPulse",
-      "struct": "e2e486f6d86d2eb5c230d7fc48a9f2850b7cd092",
+      "struct": "bae2a3f7d2c4eedfac373a727f0c670f4b178b88",
       "h1": "AI-driven email and chatbot marketing platform",
       "suspicious": false,
       "path": "latest/sendpulse.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00550857843137255,
+      "pixelDiff": 0.003933823529411765,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/sendpulse.jpg"
+      "changedPath": "changed/2026-12-22/sendpulse.jpg"
     },
     {
       "key": "sendx",
@@ -1089,11 +1119,10 @@
       "suspicious": false,
       "path": "latest/sendx.jpg",
       "attempts": 1,
-      "pixelDiff": 0.03501225490196078,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/sendx.jpg"
+      "pixelDiff": 0,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "mailmodo",
@@ -1114,7 +1143,7 @@
       "suspicious": false,
       "path": "latest/mailmodo.jpg",
       "attempts": 1,
-      "pixelDiff": 0.015386029411764706,
+      "pixelDiff": 0.03959558823529412,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1124,7 +1153,7 @@
       "url": "https://www.drip.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.drip.com/?__cf_chl_rt_tk=ChHPdzeX9ehx6CA-AQXz21JGYWeqaI3Pfp9KIfPRpP8IaA5JM8hrU0pKdQd19phsBTswg9-SkJ5esWS0teJl2B6I_9iObU4rihd-au3J-_BKn9Kx_oXWj3_9gPZMrPLAOAwQMR6NUAxIcrUbBnTtOA0wQ23dLYicMfXq",
+      "finalUrl": "https://www.drip.com/?__cf_chl_rt_tk=CsY5QB0iWsG2oCxBM1cUdj1uOp7Q5hhqq6eSlrF9Y4QyAIU6uH_yem0Ou7KBNeVi7QLHXUSFOWXCnVnU5LKkKGCuebzcYbCAER4gNWlSSeg6ZnVI69_HFeXmfTeX80CCOig4-r1kh807DM70cHHIvHeCZzdpd-g1bMZG",
       "health": {
         "ruleCount": 237,
         "imgBroken": 1,
@@ -1138,7 +1167,7 @@
       "suspicious": false,
       "path": "latest/drip.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00003676470588235294,
+      "pixelDiff": 0.000030637254901960784,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1148,7 +1177,7 @@
       "url": "https://kit.com/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://kit.com/?__cf_chl_rt_tk=CiEikvBcU8ib03CxU95AR-VT-F5Io43ucltD-U4_3myfaBw8dtu-crYGut29_Tfk3ZPbTYUPU57X-hvyZHtuon7unJPfZdZLUkoazpul5hjPU2lxottx3uOOiSr6A2xSCM6z7QDaLtuyu_W8mSuMHJ58u98xQgrDlr5o",
+      "finalUrl": "https://kit.com/?__cf_chl_rt_tk=CiP3PM2YI_xbJ6Inwy6NFL7Nv2XKDPa8uT70vrpoSyZ-J9HlFSuvnwUpY2oI13wel6p0cTpy5up3ylS3uMiLIBUTPoFqM_NTbHHAgaRhTz1-xuYwv1g_n0foMWcrBL3USzpUcZtvKbw_JpfcwovzbcpnTYGCLC2aspEH",
       "health": {
         "ruleCount": 47,
         "imgBroken": 0,
@@ -1162,7 +1191,7 @@
       "suspicious": false,
       "path": "latest/kit.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0002941176470588235,
+      "pixelDiff": 0.000012254901960784315,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1234,7 +1263,7 @@
       "suspicious": false,
       "path": "latest/loops.jpg",
       "attempts": 1,
-      "pixelDiff": 0.001605392156862745,
+      "pixelDiff": 0.001795343137254902,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1253,7 +1282,7 @@
         "failedResources": 0
       },
       "title": "Customer.io: Customer Engagement Platform For Better Outcomes",
-      "struct": "44aff3f43b69b86591f9aab99b9638611bba7012",
+      "struct": "edbf84af85f560e20fade147d8fed928ca461a3e",
       "h1": "More impact\nfrom every \ni\nn\n-\na\np\np",
       "suspicious": false,
       "path": "latest/customerio.jpg",
@@ -1262,14 +1291,14 @@
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/customerio.jpg"
+      "changedPath": "changed/2026-12-22/customerio.jpg"
     },
     {
       "key": "encharge",
       "url": "https://encharge.io/",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://encharge.io/?__cf_chl_rt_tk=Cil4e_r1lTu584BEVBH5l50a7djsO7Snmv3JrzMvH4RhzAxxieOATZ3keyUTMYqEU9zpAu6qOxqGrMGzPDB5F4s7Lb7TcrNy80PXxQtmn_rfqWcKNN4jWzK2Nzx_8hhiKx3Khn-PDagQFLgdpibs1Dr9zL1ISXmViLI",
+      "finalUrl": "https://encharge.io/?__cf_chl_rt_tk=Ciuu9WjJe7PahAE3gcxtGEKlHevU3KrHildqYTMlyk6gCS8woCumk9By4pnszAt9HfkKbtQeteZpHE0XeuF6pKkYl6avag1ikXYI0_UK35JcDGTSUV0-x8CFpaRBuJOTA3-i6eblffNCsI79R1oQ19DquUC_4Iw7uWE",
       "health": {
         "ruleCount": 237,
         "imgBroken": 1,
@@ -1283,7 +1312,7 @@
       "suspicious": false,
       "path": "latest/encharge.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0003308823529411765,
+      "pixelDiff": 0.000055147058823529414,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1307,11 +1336,10 @@
       "suspicious": false,
       "path": "latest/ortto.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0004473039215686274,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/ortto.jpg"
+      "pixelDiff": 0.0000061274509803921575,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "sendlane",
@@ -1332,7 +1360,7 @@
       "suspicious": false,
       "path": "latest/sendlane.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0002512254901960784,
+      "pixelDiff": 0.0007781862745098038,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1440,22 +1468,23 @@
       "status": 200,
       "finalUrl": "https://www.rapidmail.com/en",
       "health": {
-        "ruleCount": 2232,
+        "ruleCount": 2346,
         "imgBroken": 2,
         "imgTotal": 55,
-        "bodyHeight": 8443,
+        "bodyHeight": 8408,
         "failedResources": 0
       },
       "title": "rapidmail: the simply good email marketing tool",
-      "struct": "5c4c1d1fb5486763f80db16924220fc3cc73f56f",
+      "struct": "e01c8e2763881f7e4f7ce0bab27563cbcae9a910",
       "h1": "Email marketing that’s simply good – for everyone.",
       "suspicious": false,
       "path": "latest/rapidmail.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/rapidmail.jpg"
     },
     {
       "key": "activetrail",
@@ -1468,7 +1497,7 @@
         "imgBroken": 0,
         "imgTotal": 28,
         "bodyHeight": 7331,
-        "failedResources": 7
+        "failedResources": 0
       },
       "title": "Email Marketing Software | Email, SMS, Whatsapp - ActiveTrail",
       "struct": "79953882c5d26f1124a71324cca29b4fff74a556",
@@ -1512,22 +1541,23 @@
       "status": 200,
       "finalUrl": "https://acumbamail.com/en/",
       "health": {
-        "ruleCount": 1751,
+        "ruleCount": 1754,
         "imgBroken": 24,
         "imgTotal": 86,
         "bodyHeight": 6810,
         "failedResources": 1
       },
       "title": "Acumbamail | Email Marketing & SMS Campaigns",
-      "struct": "dd3b6276e3ecb637e3a9b73404dfe7b280965892",
+      "struct": "c94ed9fc2692deb7a5ac8d848275168aa73daf48",
       "h1": "Create email and SMS campaigns with AI and automate your shipments",
       "suspicious": false,
       "path": "latest/acumbamail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0000061274509803921575,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "pixelDiff": 0,
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/acumbamail.jpg"
     },
     {
       "key": "expertsender",
@@ -1572,7 +1602,7 @@
       "suspicious": false,
       "path": "latest/manago-ai.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00004289215686274509,
+      "pixelDiff": 0.000012254901960784315,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1591,16 +1621,16 @@
         "failedResources": 0
       },
       "title": "Ecommerce CRM and marketing automation | edrone",
-      "struct": "2ae0e61e77c9f2a64c54ea63b0c5d76c224b876f",
+      "struct": "ca94a455e2f806bb53f6fe5a0af3e07200f26bfc",
       "h1": "Give customers a reason to buy more and come back",
       "suspicious": false,
       "path": "latest/edrone.jpg",
       "attempts": 1,
-      "pixelDiff": 0.011035539215686275,
+      "pixelDiff": 0.007941176470588234,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/edrone.jpg"
+      "changedPath": "changed/2026-12-22/edrone.jpg"
     },
     {
       "key": "resend",
@@ -1616,16 +1646,16 @@
         "failedResources": 0
       },
       "title": "Resend · Email for developers",
-      "struct": "70bf97eb27e6bb91b6a13eda4ac9d5e0a936c96e",
+      "struct": "79646866f4f61df499e7982608322600f8232302",
       "h1": "Email for\ndevelopers",
       "suspicious": false,
       "path": "latest/resend.jpg",
       "attempts": 1,
-      "pixelDiff": 0.001207107843137255,
+      "pixelDiff": 0,
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/resend.jpg"
+      "changedPath": "changed/2026-12-22/resend.jpg"
     },
     {
       "key": "sessy",
@@ -1670,11 +1700,10 @@
       "suspicious": false,
       "path": "latest/termii.jpg",
       "attempts": 1,
-      "pixelDiff": 0.004810049019607843,
-      "structChanged": true,
-      "changed": true,
-      "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/termii.jpg"
+      "pixelDiff": 0.006139705882352941,
+      "structChanged": false,
+      "changed": false,
+      "changeReason": null
     },
     {
       "key": "everlytic",
@@ -1687,7 +1716,7 @@
         "imgBroken": 1,
         "imgTotal": 85,
         "bodyHeight": 9187,
-        "failedResources": 0
+        "failedResources": 5
       },
       "title": "Everlytic | Bulk Messaging & Omnichannel Marketing Solutions",
       "struct": "19e170eab59bdb1854e1038e1e788b9c9b5f29d1",
@@ -1719,7 +1748,7 @@
       "suspicious": false,
       "path": "latest/unifonic-ar.jpg",
       "attempts": 1,
-      "pixelDiff": 0.0002389705882352941,
+      "pixelDiff": 0.0008823529411764706,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1743,7 +1772,7 @@
       "suspicious": false,
       "path": "latest/rdstation.jpg",
       "attempts": 1,
-      "pixelDiff": 0.000055147058823529414,
+      "pixelDiff": 0.00004289215686274509,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1767,7 +1796,7 @@
       "suspicious": false,
       "path": "latest/e-goi.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
+      "pixelDiff": 0.000012254901960784315,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1791,7 +1820,7 @@
       "suspicious": false,
       "path": "latest/mailtarget.jpg",
       "attempts": 1,
-      "pixelDiff": 0.00041666666666666664,
+      "pixelDiff": 0,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1827,22 +1856,23 @@
       "status": 200,
       "finalUrl": "https://www.fromdoppler.com/en/?utm_medium=none&utm_source=direct",
       "health": {
-        "ruleCount": 3993,
-        "imgBroken": 1,
-        "imgTotal": 98,
-        "bodyHeight": 7899,
+        "ruleCount": 4523,
+        "imgBroken": 3,
+        "imgTotal": 138,
+        "bodyHeight": 8175,
         "failedResources": 2
       },
       "title": "Multi-channel Marketing, simple and AI-powered | Doppler",
-      "struct": "4f42928472df9be92516e88c6421132358471233",
-      "h1": "Multi-channel Marketing, simple and AI-powered",
+      "struct": "7456f2fc52772721b531469b320a35b187ebc9ef",
+      "h1": "Multi-channel Marketing\nsimple and AI-powered",
       "suspicious": false,
       "path": "latest/doppler.jpg",
       "attempts": 1,
-      "pixelDiff": 0.011795343137254902,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "pixelDiff": 0.058069852941176475,
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/doppler.jpg"
     },
     {
       "key": "taximail",
@@ -1852,9 +1882,9 @@
       "finalUrl": "https://www.taximail.com/",
       "health": {
         "ruleCount": 885,
-        "imgBroken": 11,
+        "imgBroken": 18,
         "imgTotal": 33,
-        "bodyHeight": 7764,
+        "bodyHeight": 7508,
         "failedResources": 0
       },
       "title": "Taximail - Email Marketing, Automation & Newsletter Platform",
@@ -1863,7 +1893,7 @@
       "suspicious": false,
       "path": "latest/taximail.jpg",
       "attempts": 1,
-      "pixelDiff": 0.006556372549019608,
+      "pixelDiff": 0.0005208333333333333,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1905,16 +1935,17 @@
         "bodyHeight": 900,
         "failedResources": 0
       },
-      "title": "스티비 | 고객이 좋아하는 이메일 스티비로 보내세요",
-      "struct": "73c089679382c2731bd61c1d1e67b2ea64a39953",
+      "title": "스티비 | 이메일 마케팅, 뉴스레터 서비스",
+      "struct": "6aacef76702a59148f53d1f8f82d75e6cd5db952",
       "h1": "고객이 좋아하는 이메일\n스티비로 보내세요",
       "suspicious": false,
       "path": "latest/stibee.jpg",
       "attempts": 1,
       "pixelDiff": 0.0000061274509803921575,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/stibee.jpg"
     },
     {
       "key": "listmonk",
@@ -1935,7 +1966,7 @@
       "suspicious": false,
       "path": "latest/listmonk.jpg",
       "attempts": 1,
-      "pixelDiff": 0,
+      "pixelDiff": 0.0000061274509803921575,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -1945,7 +1976,7 @@
       "url": "https://www.czechdesign.cz/kalendar-akci",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.czechdesign.cz/kalendar-akci?__cf_chl_rt_tk=Ckdw3bQUGF3oYHLXq7-SXHEg6MaM2i6yEiC7LqQb0Pd3aoVSe7LU1pjRFQIlAJFu9HoiGlYD-TIXXZEhXuhDX1xbsdPFXwSUjDmmlekKPvj7adMVMHiO109iRPJo274g61d8Iwk3jwdmovm43Uuh62RX97JcHUomybhB",
+      "finalUrl": "https://www.czechdesign.cz/kalendar-akci?__cf_chl_rt_tk=CkPAmMEn1qDw_pfRprgWZ7ZQxaZNea82TbRZG6O_RuKGOvRh87n8opHjnTwWygezlD0HDz8qSnA8qTz_iyJbXoGOOdZtIAdT8wfeAx0CswKVI6JPe8Ud9bmD1VL6vKd3yttHjLV-XqXhirMY9SL1jYtAYFoQBEzRVeLl",
       "health": {
         "ruleCount": 237,
         "imgBroken": 0,
@@ -1969,7 +2000,7 @@
       "url": "https://www.czechdesign.cz/graficky-design",
       "ok": true,
       "status": 403,
-      "finalUrl": "https://www.czechdesign.cz/graficky-design?__cf_chl_rt_tk=Cnak2KqyqxtYfIX_FV_mPDskJoI-v9J2K-59ftKA-mK-9amj1yhuJjdKKRKolkPrnU_v1DtTNMsEFlxAoyq142jTNHzPAozCsLo9iG9EAKd0L9ZSaWWTEhkItuoExYfLrZJPq3VlWQE91cX2bPVjvsBX-xvzGIONz7EB",
+      "finalUrl": "https://www.czechdesign.cz/graficky-design?__cf_chl_rt_tk=Crx9x4PBL0q-nubjV3pBIdtinnd4F8Hd6pq6wDn8ctJzjENNirPoUj6_SwSZ2HgMXOUts0FT7iJSTTWzTX0ALVq2lsiSzbC-Emvu_lB-k2SwM5vLeDTOe7LbI0ld3DCPM4au84-q9Pj-XNE6Z4K16I5PLpQ6i0kQ1-xT",
       "health": {
         "ruleCount": 237,
         "imgBroken": 0,
@@ -2002,7 +2033,7 @@
         "failedResources": 0
       },
       "title": "Vzdělávejte se v e‑mailingu s našimi e‑booky | Ecomail.cz",
-      "struct": "720f7265f9f711bea642926057285469d441219e",
+      "struct": "d67bb426aa535f7344123f7c0d2fa952633084a7",
       "h1": "Vzdělávejte se v e‑mailingu\ns našimi e‑booky",
       "suspicious": false,
       "path": "latest/nas-ebooky.jpg",
@@ -2011,7 +2042,7 @@
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/nas-ebooky.jpg"
+      "changedPath": "changed/2026-12-22/nas-ebooky.jpg"
     },
     {
       "key": "nas-adresar-partneru",
@@ -2027,7 +2058,7 @@
         "failedResources": 0
       },
       "title": "Certifikovaní partneři | Ecomail.cz",
-      "struct": "2ecc296c5c77cdeb6fb20de3e641cbbdbf333afe",
+      "struct": "c1f717bc567f83cc0448c08d74daa8c470878785",
       "h1": "Certifikovaní partneři",
       "suspicious": false,
       "path": "latest/nas-adresar-partneru.jpg",
@@ -2036,7 +2067,7 @@
       "structChanged": true,
       "changed": true,
       "changeReason": "struktura (H1/CTA/og:image/CSS)",
-      "changedPath": "changed/2026-12-21/nas-adresar-partneru.jpg"
+      "changedPath": "changed/2026-12-22/nas-adresar-partneru.jpg"
     },
     {
       "key": "smartemailing-brozura",
@@ -2057,7 +2088,7 @@
       "suspicious": false,
       "path": "latest/smartemailing-brozura.jpg",
       "attempts": 1,
-      "pixelDiff": 0.002738970588235294,
+      "pixelDiff": 0.00303921568627451,
       "structChanged": false,
       "changed": false,
       "changeReason": null
@@ -2076,15 +2107,16 @@
         "failedResources": 0
       },
       "title": "All Products | beehiiv Shop",
-      "struct": "b15c51e32c5e5e3e16b9bd5ecf19d3c6412b9120",
+      "struct": "bd50055ae9cac163f9e087082649eabac95c84ce",
       "h1": "ALL PRODUCTS",
       "suspicious": false,
       "path": "latest/beehiiv-shop.jpg",
       "attempts": 1,
       "pixelDiff": 0,
-      "structChanged": false,
-      "changed": false,
-      "changeReason": null
+      "structChanged": true,
+      "changed": true,
+      "changeReason": "struktura (H1/CTA/og:image/CSS)",
+      "changedPath": "changed/2026-12-22/beehiiv-shop.jpg"
     },
     {
       "key": "loops-resources",
