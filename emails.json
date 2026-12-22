@@ -1,69 +1,60 @@
 {
-  "generatedAt": "2026-12-21T04:48:12.805Z",
-  "konkurence": [
-    {
-      "znacka": "beehiiv",
-      "key": "beehiiv",
-      "katalog": "rge-newsletter",
-      "url": "https://reallygoodemails.com/emails/beehiiv-product-update",
-      "title": "🛼 year's not over yet from beehiiv - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-21/beehiiv--rge-newsletter-1.jpg"
-    }
-  ],
+  "generatedAt": "2026-12-22T04:43:16.395Z",
+  "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/the-vancouver-club-welcome-series",
-      "title": "01/05 — Welcome to The Vancouver Club from The Vancouver Club - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-21/inspirace--rge-onboarding-1.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/taylor-morrison-online-home-reservation",
+      "title": "Find your perfect home and reserve it online from Taylor Morrison - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-22/inspirace--rge-promo-1.jpg"
     },
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/bbc-earth-passport-onboarding",
-      "title": "Your passport to discovery 🌍 from BBC - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-21/inspirace--rge-onboarding-2.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/thesis-hsa-fsa-savings-promo",
+      "title": "Wait… you could save 30% on Thesis?! 👀 from Thesis - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-22/inspirace--rge-promo-2.jpg"
     },
     {
-      "katalog": "rge-newsletter",
-      "url": "https://reallygoodemails.com/emails/bluey-halloween-booey-takeover",
-      "title": "[Name], get ready for Halloween with Bluey 🎃 from Bluey - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-21/inspirace--rge-newsletter-3.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/in-good-taste-wine-advent-wheres-waldo",
+      "title": "We spy with our little eyes 👀🔎 from In Good Taste - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-22/inspirace--rge-promo-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 50
     },
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     }
   ],
   "archivy": [
     {
-      "znacka": "Flodesk",
-      "key": "flodesk",
-      "url": "https://flodesk.com/emails",
-      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-21/flodesk--archiv.jpg"
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-22/smartemailing--archiv.jpg"
     },
     {
-      "znacka": "Customer.io",
-      "key": "customerio",
-      "url": "https://customer.io/blog/newsletter",
-      "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-21/customerio--archiv.jpg"
+      "znacka": "Targito",
+      "key": "targito",
+      "url": "https://www.targito.com/newsletter",
+      "title": "Newsletter - Targito",
+      "shot": "emails/2026-12-22/targito--archiv.jpg"
     }
   ],
   "poznamky": []

@@ -367,12 +367,15 @@
     "https://reallygoodemails.com/emails/beehiiv-product-update",
     "https://reallygoodemails.com/emails/the-vancouver-club-welcome-series",
     "https://reallygoodemails.com/emails/bbc-earth-passport-onboarding",
-    "https://reallygoodemails.com/emails/bluey-halloween-booey-takeover"
+    "https://reallygoodemails.com/emails/bluey-halloween-booey-takeover",
+    "https://reallygoodemails.com/emails/taylor-morrison-online-home-reservation",
+    "https://reallygoodemails.com/emails/thesis-hsa-fsa-savings-promo",
+    "https://reallygoodemails.com/emails/in-good-taste-wine-advent-wheres-waldo"
   ],
   "catalogs": {
     "rge-cart": {
       "fails": 0,
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "odkazu": 50
     },
     "emaillove-newsletter": {
@@ -385,7 +388,7 @@
     },
     "rge-transactional": {
       "fails": 0,
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "odkazu": 50
     },
     "rge-announcement": {
@@ -410,7 +413,7 @@
     },
     "rge-promo": {
       "fails": 0,
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "odkazu": 50
     }
   },
@@ -618,11 +621,14 @@
     "boldem": {
       "working": "https://www.boldem.cz/resources/newsletter",
       "fails": {
-        "https://www.boldem.cz/newsletter": 1,
-        "https://www.boldem.cz/newsletter-archive": 1,
-        "https://www.boldem.cz/emails": 1,
-        "https://www.boldem.cz/email-archive": 1,
-        "https://www.boldem.cz/resources/newsletter": 0
+        "https://www.boldem.cz/newsletter": 2,
+        "https://www.boldem.cz/newsletter-archive": 2,
+        "https://www.boldem.cz/emails": 2,
+        "https://www.boldem.cz/email-archive": 2,
+        "https://www.boldem.cz/resources/newsletter": 1,
+        "https://www.boldem.cz/blog/newsletter": 1,
+        "https://boldem.beehiiv.com/archive": 1,
+        "https://boldem.substack.com/archive": 1
       }
     },
     "mailchimp": {
