@@ -2,27 +2,29 @@
   "mediar": {
     "feed": "https://www.mediar.cz/feed/",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:07.229Z"
+    "ok": "2026-12-23T04:42:53.531Z"
   },
   "mediaguru": {
     "feed": "https://www.mediaguru.cz/rss",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:10.565Z"
+    "ok": "2026-12-23T04:42:54.545Z"
   },
   "brandnew": {
     "feed": "https://www.underconsideration.com/brandnew/atom.xml",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:14.033Z"
+    "ok": "2026-12-23T04:43:38.469Z"
   },
   "logodesigner": {
     "feed": "https://www.logo-designer.co/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:16.942Z"
+    "ok": "2026-12-22T04:41:16.942Z",
+    "blockedStatus": 403,
+    "blockedUntil": "2026-12-26T04:42:52.492Z"
   },
   "marketingdive": {
     "feed": "https://www.marketingdive.com/feeds/news/",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:17.002Z"
+    "ok": "2026-12-23T04:45:02.151Z"
   },
   "emailgeeks": {
     "feed": "https://www.litmus.com/feed",
@@ -31,17 +33,17 @@
   "omnisend": {
     "feed": "https://www.omnisend.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:17.338Z"
+    "ok": "2026-12-23T04:47:45.533Z"
   },
   "getresponse": {
     "feed": "https://www.getresponse.com/blog/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:17.807Z"
+    "ok": "2026-12-23T04:49:26.946Z"
   },
   "aweber": {
     "feed": "https://blog.aweber.com/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:17.879Z"
+    "ok": "2026-12-23T04:49:27.005Z"
   },
   "dotdigital": {
     "feed": "https://dotdigital.com/feed",
@@ -60,22 +62,23 @@
   "cleverreach": {
     "feed": "https://www.cleverreach.com/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:58.765Z"
+    "ok": "2026-12-22T04:41:58.765Z",
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "boldem": {
     "feed": "https://www.boldem.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:01.271Z"
+    "ok": "2026-12-23T04:53:38.057Z"
   },
   "targito": {
     "feed": "https://www.targito.com/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:04.014Z"
+    "ok": "2026-12-23T04:54:22.952Z"
   },
   "samba-ai": {
     "feed": "https://samba.ai/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:05.450Z"
+    "ok": "2026-12-23T04:54:24.769Z"
   },
   "ecommerce-bridge": {
     "feed": "https://ecommercebridge.cz/feed",
@@ -85,37 +88,37 @@
   "shoptet-blog": {
     "feed": "https://blog.shoptet.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:13.890Z"
+    "ok": "2026-12-23T04:43:38.212Z"
   },
   "litmus": {
     "feed": "https://www.litmus.com/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:17.085Z"
+    "ok": "2026-12-23T04:45:02.235Z"
   },
   "smartemailing": {
     "feed": "https://www.smartemailing.cz/feed/",
     "via": "fetch",
-    "ok": "2026-12-22T04:41:59.353Z"
+    "ok": "2026-12-23T04:53:35.777Z"
   },
   "emailmachine": {
     "feed": "https://www.emailmachine.cz/feed",
     "via": "browser",
-    "ok": "2026-12-22T04:42:11.045Z"
+    "ok": "2026-12-23T04:55:52.464Z"
   },
   "czechcrunch": {
     "feed": "https://cc.cz/feed",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:13.510Z"
+    "ok": "2026-12-23T04:55:55.720Z"
   },
   "font-cz": {
     "feed": "https://www.font.cz/rss-clanky.html",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:15.228Z"
+    "ok": "2026-12-23T04:55:57.147Z"
   },
   "fontsinuse": {
     "feed": "https://fontsinuse.com/staff-picks.rss",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:15.374Z"
+    "ok": "2026-12-23T04:55:57.639Z"
   },
   "printmag": {
     "feed": "https://www.printmag.com/feed/",
@@ -127,70 +130,70 @@
   "chl-ecomail": {
     "feed": "https://ecomail.cz/changelog/rss.xml",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:18.322Z"
+    "ok": "2026-12-23T04:55:58.094Z"
   },
   "chl-kit": {
     "feed": "https://updates.kit.com/rss",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:19.124Z"
+    "ok": "2026-12-23T04:55:58.683Z"
   },
   "chl-netcore": {
     "feed": "https://updates.netcorecloud.com/api/v1/changelog/feed.rss",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:19.818Z"
+    "ok": "2026-12-23T04:55:59.518Z"
   },
   "chl-brevo": {
     "feed": "https://developers.brevo.com/changelog.rss",
     "via": "fetch",
-    "ok": "2026-12-22T04:42:20.332Z"
+    "ok": "2026-12-23T04:55:59.938Z"
   },
   "tyinternety": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "itsnicethat": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "thebrandingjournal": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "emailonacid": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "mailchimp": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "klaviyo": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "brevo": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "activecampaign": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "beehiiv": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "loops": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "customerio": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "rapidmail": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "klaviyo-news": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "leadhub": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "emailkampane": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "quanda": {
-    "noFeedUntil": "2026-12-23T04:41:01.312Z"
+    "noFeedUntil": "2027-01-06T04:42:52.492Z"
   },
   "czechdesign-graficky": {
     "noFeedUntil": "2026-10-26T03:57:49.538Z",

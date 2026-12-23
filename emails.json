@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-22T04:43:16.395Z",
+  "generatedAt": "2026-12-23T04:58:02.347Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/taylor-morrison-online-home-reservation",
-      "title": "Find your perfect home and reserve it online from Taylor Morrison - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-22/inspirace--rge-promo-1.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/microsoft-surface-lineup-launch",
+      "title": "Three new ways to work, create, and connect with the new Surface lineup. from Microsoft - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-23/inspirace--rge-announcement-1.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/thesis-hsa-fsa-savings-promo",
-      "title": "Wait… you could save 30% on Thesis?! 👀 from Thesis - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-22/inspirace--rge-promo-2.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/brooklyn-museum-common-sense-exhibition",
+      "title": "Visiting the Brooklyn Museum? That’s common sense. from Brooklyn Museum - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-23/inspirace--rge-announcement-2.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/in-good-taste-wine-advent-wheres-waldo",
-      "title": "We spy with our little eyes 👀🔎 from In Good Taste - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-22/inspirace--rge-promo-3.jpg"
+      "katalog": "rge-announcement",
+      "url": "https://reallygoodemails.com/emails/wasted-shipping-nationwide-across-us",
+      "title": "Wasted is now shipping nationwide across the US. from Wasted - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-23/inspirace--rge-announcement-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 50
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 50
     },
     {
-      "key": "rge-transactional",
-      "name": "Really Good Emails — transakční",
-      "url": "https://reallygoodemails.com/categories/transactional",
+      "key": "rge-newsletter",
+      "name": "Really Good Emails — newslettery",
+      "url": "https://reallygoodemails.com/categories/newsletter",
       "odkazu": 50
     }
   ],
   "archivy": [
     {
-      "znacka": "SmartEmailing",
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/newsletter",
-      "title": "E-mail marketing pro firmy | SmartEmailing",
-      "shot": "emails/2026-12-22/smartemailing--archiv.jpg"
+      "znacka": "Mailchimp",
+      "key": "mailchimp",
+      "url": "https://mailchimp.com/blog/newsletter",
+      "title": "Marketing Resources | Mailchimp",
+      "shot": "emails/2026-12-23/mailchimp--archiv.jpg"
     },
     {
-      "znacka": "Targito",
-      "key": "targito",
-      "url": "https://www.targito.com/newsletter",
-      "title": "Newsletter - Targito",
-      "shot": "emails/2026-12-22/targito--archiv.jpg"
+      "znacka": "ActiveCampaign",
+      "key": "activecampaign",
+      "url": "https://www.activecampaign.com/newsletter",
+      "title": "Blog | ActiveCampaign",
+      "shot": "emails/2026-12-23/activecampaign--archiv.jpg"
     }
   ],
   "poznamky": []

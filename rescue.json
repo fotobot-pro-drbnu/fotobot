@@ -1,31 +1,26 @@
 {
-  "generatedAt": "2026-12-22T04:44:12.550Z",
+  "generatedAt": "2026-12-23T04:58:42.612Z",
   "pacienti": 2,
   "zachraneno": [
     {
-      "key": "targito",
-      "url": "https://www.targito.com/",
+      "key": "cleverreach",
+      "url": "https://www.cleverreach.com/en/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-22/targito.jpg",
+      "shot": "rescue/2026-12-23/cleverreach.jpg",
       "health": {
-        "imgTotal": 71,
-        "imgBroken": 40,
-        "h1": "",
-        "ruleCount": 80
-      }
-    },
-    {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/",
-      "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-22/mailerlite.jpg",
-      "health": {
-        "imgTotal": 77,
+        "imgTotal": 0,
         "imgBroken": 0,
-        "h1": "\n        \n          Create\n          \n            \n            email marketing\n            \n            automations\n    ",
-        "ruleCount": 7
+        "h1": "",
+        "ruleCount": 1
       }
     }
   ],
-  "neuspech": []
+  "neuspech": [
+    {
+      "key": "stibee",
+      "url": "https://stibee.com/",
+      "duvod": "spadlo",
+      "error": "TimeoutError: page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n"
+    }
+  ]
 }
