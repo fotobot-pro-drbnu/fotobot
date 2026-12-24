@@ -1,29 +1,439 @@
 {
-  "generatedAt": "2026-12-23T05:00:12.143Z",
+  "generatedAt": "2026-12-24T04:50:29.681Z",
   "verze": 1,
-  "datum": "2026-12-23",
-  "oknoOd": "2026-12-13",
+  "datum": "2026-12-24",
+  "oknoOd": "2026-12-14",
   "zdroje": [
     {
       "key": "ecommercebridge",
       "nazev": "Ecommerce Bridge Česko",
       "url": "https://www.ecommercebridge.cz/",
-      "ok": false,
+      "ok": true,
       "blokovano": false,
-      "status": null,
-      "chyba": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ecommercebridge.cz/\", waiting until \"domcontentloaded\"\n",
-      "titulStranky": null,
-      "metoda": null,
-      "pocetPolozek": 0,
+      "status": 200,
+      "chyba": null,
+      "titulStranky": "Ecommerce Bridge Česko",
+      "metoda": "odkazy",
+      "pocetPolozek": 35,
       "feedUrl": null,
       "navrhovanyVzor": null,
       "textVypisu": null
     }
   ],
-  "clanky": [],
+  "clanky": [
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/ma-ai-rozhodovat-kolik-konkretni-zakaznik-zaplati/",
+      "datum": "2026-12-23",
+      "perex": "Má AI určovat cenu podle toho, kolik je zákazník ochoten zaplatit? Experti řeší hranice personalizovaných cen, dat a důvěry.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Má AI rozhodovat, kolik konkrétní zákazník zaplatí?",
+        "meta": {
+          "ogTitle": "Personalizované ceny: Má o nich rozhodovat AI?",
+          "ogDesc": "Má AI určovat cenu podle toho, kolik je zákazník ochoten zaplatit? Experti řeší hranice personalizovaných cen, dat a důvěry.",
+          "published": "2026-12-23T11:11:17+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Má AI rozhodovat, kolik konkrétní zákazník zaplatí?"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n4 min. doba čtení\nMá AI rozhodovat, kolik konkrétní zákazník zaplatí?\n\nAI může při tvorbě cen pracovat s poptávkou, zásobami nebo konkurencí. Mnohem citlivější situace nastává, když začne odhadovat, kolik je ochoten zaplatit konkrétní člověk. Experti upozorňují, že pár eur navíc na jedné objednávce může e-shop stát mnohem víc, pokud zákazník přestane věřit cenám, které vidí.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nMá AI rozhodovat, kolik konkrétní zákazník zaplatí?\nZdroj: chatGPT\n\nPředstavte si dva zákazníky, kteří si ve stejnou chvíli otevřou stejný produkt. Jeden ho vidí za 80 eur, druhý za 92. Rozdíl nevznikl změnou skladových zásob ani ceny konkurence. Algoritmus jednoduše vyhodnotil, že druhý zákazník je ochoten zaplatit víc.\n\nTakový princip personalizované cenotvorby popisuje také portál Your Europe. Obchodníci mohou pomocí algoritmů vyhodnocovat online chování zákazníka a cenu přizpůsobit tomu, kolik je podle systému ochoten zaplatit. V EU taková praxe není sama o sobě obecně zakázaná, zákazník však musí být informován, pokud byla jeho cena personalizována na základě automatizovaného rozhodování a profilování.\n\nPrávě tady je rozdíl oproti běžné dynamické cenotvorbě. U ní se cena může měnit podle situace na trhu, například poptávky nebo času. U personalizované ceny vstupují do rozhodování údaje o konkrétním zákazníkovi nebo jeho chování.\n\nTéma se dostává pod větší dohled také v USA. Americká FTC si 28. října 2026 vyžádala informace od devíti společností včetně Walmartu a Targetu. Zkoumá, zda a jak používají osobní údaje při určování cen a zda se firmy snaží odhadnout nejvyšší cenu, kterou je člověk ochoten zaplatit.\n\nKdyž cenu mění trh, zákazník ji dokáže pochopit\n\nCena produktu nemusí být pevná. Může reagovat například na měnící se poptávku, zásoby nebo konkurenci. Otázkou je, kde končí optimalizace ceny produktu a začíná individuální oceňování konkrétního člověka.\n\nPodle mě ne. AI může pomáhat s tím, jakou cenu nastavit pro trh, segment nebo produkt, ale ne pro konkrétního člověka.\n\nZ analýzy recenzí v našem oboru víme, že zákazníci samotnou cenu chválí, ale také občas kritizují. Nejvíc je však naštve, když se nesplní slib. Stejně by působilo zjištění, že soused zaplatil méně. Rozdíl mezi slevou a navýšením je zásadní. Personalizovanou slevu používáme, zákazník ví, proč ji dostal, a nic neztrácí. Vyšší cena podle odhadu ochoty platit je však skrytá přirážka a při jejím odhalení ztratíte víc, než jste vydělali.\n\nPři tvorbě cen je v pořádku pracovat s poptávkou, náklady a konkurencí. Profil, chování nebo zařízení konkrétního zákazníka už ne.\n\nMartina Kičinová\nCMO, EUROCOC\nNOVINKY Z YOUTUBE KANÁLU\nEcommerce Bridge\n\nPŘIHLÁSIT SE K ODBĚRU\n\nAI u cen pomáhá, dokud pracuje s trhem: poptávka, zásoby, konkurence, čas. Když začne pracovat s člověkem a odhadovat, kolik je konkrétní zákazník ochoten zaplatit, z optimalizace se stává využívání informační převahy.\n\nTam bych hranici nastavil pevně. Personalizovaná sleva a personalizované zdražení jsou dvě odlišné věci. Sleva pro věrného zákazníka je odměna, kterou dokážete vysvětlit. Vyšší cena proto, že nakupuje z drahého telefonu, se vysvětlit nedá a při prvním porovnání na fóru je z ní kauza.\n\nPři návrhu našeho AI asistenta jsme si dali jednoduché pravidlo: AI připraví návrh, uloží nebo spustí ho člověk. U cen to platí dvojnásob. Model může nav"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/prodavate-hracky-na-slovensku-soi-odhalila-nebezpecne-vyrobky/",
+      "datum": "2026-12-23",
+      "perex": "Slovenská obchodní inspekce odhalila nebezpečné hračky. Zjistěte, kterých výrobků se upozornění týká a na co si dát pozor při prodeji.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Prodáváte hračky na Slovensku? SOI odhalila nebezpečné výrobky",
+        "meta": {
+          "ogTitle": "Nebezpečné hračky na Slovensku: Co musí e-shopy prověřit?",
+          "ogDesc": "Slovenská obchodní inspekce odhalila nebezpečné hračky. Zjistěte, kterých výrobků se upozornění týká a na co si dát pozor při prodeji.",
+          "published": "2026-12-23T10:44:06+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Prodáváte hračky na Slovensku? SOI odhalila nebezpečné výrobky"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n4 min. doba čtení\nProdáváte hračky na Slovensku? SOI odhalila nebezpečné výrobky\n\nPlyšové hračky, dřevěné skládačky či dětské kostýmy. I zdánlivě neškodný sortiment může představovat vážné bezpečnostní riziko. Slovenská obchodní inspekce odhalila nedostatky také u internetových prodejců. Pozornost by výsledkům měly věnovat i české e-shopy, které prodávají na Slovensku.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nProdáváte hračky na Slovensku? SOI odhalila nebezpečné výrobky\nZdroj: chatGPT\n\nSlovenská obchodní inspekce (SOI) zveřejnila 18. prosince 2026 výsledky celostátní kontroly bezpečnosti hraček. Inspektoři během roku prověřili více než 1 200 druhů výrobků v kamenných prodejnách i internetových obchodech.\n\nZaměřili se především na hračky pro děti do tří let, dětské karnevalové kostýmy a chemickou bezpečnost vybraných výrobků.\n\nZ výsledků vyplývá, že:\n\nSOI našla nedostatky v 31 z 88 kontrolovaných kamenných provozoven.\n\nAni jeden z pěti kontrolovaných internetových prodejců nesplňoval všechny prověřované požadavky.\n\nZ 1 215 kontrolovaných druhů hraček vykazovalo nedostatky 85.\n\nVzhledem k malému počtu kontrolovaných internetových prodejců však výsledky nelze považovat za reprezentativní pro celou slovenskou e-commerce.\n\nTřetina laboratorně testovaných vzorků byla nebezpečná\n\nSamostatnou součástí kontroly bylo testování skutečných vlastností výrobků. Ze 30 druhů hraček odebraných z nabídky pro spotřebitele:\n\n10 představovalo bezpečnostní riziko,\n\n2 nesplňovaly technické požadavky, ale nepředstavovaly přímé ohrožení zdraví,\n\n18 vyhovělo bezpečnostním požadavkům.\n\nSOI zároveň identifikovala na slovenském trhu 22 druhů nebezpečných hraček, na které již upozornily kontrolní orgány ostatních členských států prostřednictvím evropského systému Safety Gate.\n\nNOVINKY Z YOUTUBE KANÁLU\nEcommerce Bridge\n\nPŘIHLÁSIT SE K ODBĚRU\nKteré hračky by měli prodejci prověřit?\n\nVe dnech 18. až 21. prosince SOI zveřejnila upozornění na několik konkrétních výrobků.\n\nVýrobek\tIdentifikační číslo\tEAN\nPlyšový oslík DODO\t211005\t8586023246905\nKlíčenka – plyšová ovečka\tCX26606\t5881800266064\nDřevěná skládačka\t234998\t8584156234998\nKarnevalový set – mořská panna\tW026056\t85890331955190\nSEDOLA® SLIDEWAY TOYS\t8366-37A\t8588010424112\nMagnetické puzzle\tR36518-102\t9583651801024\n\nU plyšových hraček, skládaček a dalších výrobků představují problém především malé části, které mohou děti spolknout nebo vdechnout.\n\nU kostýmu mořské panny SOI uvádí v kategorii nebezpečnosti hořlavost. Podrobný popis upozornění však poukazuje také na riziko udušení, nevhodnou délku šňůr a další bezpečnostní nedostatky.\n\nUpozornění se vztahují na konkrétní identifikované výrobky, nikoli automaticky na všechny hračky podobného vzhledu.\n\nPOSLECHNĚTE SI NÁŠ OBSAH\nJako podcast\nSamotné označení CE bezpečnost nezaručuje\n\nPři kontrole dokumentace a označování hraček zaznamenala SOI následující nedostatky:\n\nchybějící nebo neúplné ES prohlášení o shodě – 55 druhů,\n\nchybějící údaje o výrobci a jeho adrese – 52 druhů,\n\nnesprávné nebo chybějící označení CE – 30 druhů,\n\nchybějící identifikační údaje výrobku – 29 druhů,\n\nnepředložení technické dokumentace – 29 druhů,\n\nchybějící údaje o dovozci a jeho adrese – 26 druhů.\n\nNěkteré výrobky vykazovaly několik nedostatků současně.\n\nOznačení CE mělo i několik hraček, které SOI následně označila za nebezpečné. Obchodníci by proto "
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/kyberutok-na-e-shop-jake-zakonne-povinnosti-musite-splnit-nez-uplyne-72-hodin/",
+      "datum": "2026-12-23",
+      "perex": "Jak postupovat při kyberútoku na e-shop? Zjistěte, kdy nahlásit únik osobních údajů, informovat zákazníky a jaké sankce vám hrozí.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Kyberútok na e-shop: Jaké zákonné povinnosti musíte splnit, než uplyne 72 hodin?",
+        "meta": {
+          "ogTitle": "Kyberútok na e-shop: Co musíte udělat do 72 hodin?",
+          "ogDesc": "Jak postupovat při kyberútoku na e-shop? Zjistěte, kdy nahlásit únik osobních údajů, informovat zákazníky a jaké sankce vám hrozí.",
+          "published": "2026-12-23T07:55:08+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Kyberútok na e-shop: Jaké zákonné povinnosti musíte splnit, než uplyne 72 hodin?"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n8 min. doba čtení\nKyberútok na e-shop: Jaké zákonné povinnosti musíte splnit, než uplyne 72 hodin?\n\nÚtoků na české firmy přibývá. Podle společnosti Check Point (červen 2026) musela průměrná česká firma odrazit 2 928 pokusů o útok za týden. To je o 35 % víc než před rokem. V roce 2023, kdy se generativní AI ještě běžně nepoužívala, šlo zhruba o 1 200 pokusů týdně. Za tři roky se tak jejich počet víc než zdvojnásobil.\n\nJan Rosenthaler\nChceš se přidat k e-commerce expertům jako Jan?\nPřidat se\nÚvod\n/\nČlánky\n/\nKyberútok na e-shop: Jaké zákonné povinnosti musíte splnit, než uplyne 72 hodin?\nZdroj: chatGPT\n\nPo internetu dnes bloudí AI boti a hledají jakoukoli slabinu, kterou jde zneužít. Nacházejí chyby, které léta nikdo neodhalil. Terčem může být i úplně malý e-shop, který teprve začíná. Co se útočníkům dřív nevyplatilo, dnes zvládnou bez námahy. A škody? Od poškozené pověsti přes pokuty od úřadů až po zneužité služby a tokeny ve vašich účtech, které pak zaplatíte vy. Anebo budou útočníci požadovat výkupné za to, že v útoku nebudou pokračovat, případně že nezveřejní data vašich zákazníků.\n\nProto přinášíme přehled, co v takové chvíli udělat z právního pohledu. Komu a kdy nahlásit únik osobních údajů, jak se liší role správce a zpracovatele, kdy informovat zákazníky a co vám za únik hrozí.\n\nPrvní hodiny rozhodují: co udělat okamžitě\n\nPrávní lhůty běží od chvíle, kdy se o útoku dozvíte. První kroky proto musí být technické i právní současně.\n\nZapište si přesný čas, kdy jste se o incidentu dozvěděli, a od koho. Od této chvíle vám běží 72 hodin na hlášení.\nZastavte škody. Odpojte napadené systémy, změňte hesla, zablokujte účty. Logy a zálohy ale nemažte. Poslouží při vyšetřování i jako důkaz.\nZjistěte, jestli unikly osobní údaje. Čí, jaké a kolika lidí. Pokud šlo o ransomware, počítejte s tím, že data mohla být nejen zašifrovaná, ale i zkopírovaná.\nSestavte malý krizový tým: technika, někoho z vedení a pověřence pro ochranu osobních údajů (DPO) nebo právníka. Určete jednoho člověka, který bude mluvit navenek.\nOzvěte se pojišťovně, pokud máte kyberpojištění. Pojistky mívají vlastní lhůty pro oznámení.\nZvažte trestní oznámení, pokud šlo o vydírání nebo průnik do systémů. Policie ČR to vyšetřuje jako trestný čin.\n\nPozor na výkupné. Nikomu neplaťte, dokud se neporadíte. Zaplacení nezaručuje, že data dostanete zpět, a může mít i právní následky.\n\nKdo hlásí a komu: správce, nebo zpracovatel\n\nÚřadu pro ochranu osobních údajů (ÚOOÚ) hlásí porušení správce. Musí tak udělat nejpozději do 72 hodin od chvíle, kdy se o něm dozvěděl. Hlášení si můžete odpustit jen tehdy, když je nepravděpodobné, že by porušení ohrozilo práva a svobody lidí. I v takovém případě ale musíte každý incident zdokumentovat interně.\n\nSprávce rozhoduje, proč a jak se údaje zpracovávají. Zpracovatel s nimi pracuje na jeho pokyn. E-shop bývá hlavně v roli správce u údajů svých zákazníků, odběratelů newsletteru, zaměstnanců, uchazečů o práci a návštěvníků webu. ÚOOÚ pak hlásíte sami.\n\nKdyž naopak útok zasáhne vašeho dodavatele, třeba e-shopovou platformu nebo e-mailingový nástroj, jedná z role zpracovatele a musí to jako e-shopu oznámit vám.\n\nHlídejte si dvě praktické věci. Podle pokynů Evropského sboru pro ochranu osobních údajů (EDPB) se správce o porušení „dozvídá“ ve chvíli, kdy mu ho zpracovatel oznámí. Jeho 72 hodin tedy začíná běžet až tehdy. Zpracovatel ale nesmí otálet a musí se ozvat co nejdřív. Ve smlouvě o zpracování ("
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/na-slovensku-pusobi-temer-34-tisic-e-shopu-vice-nez-5-600-provozuji-ceske-firmy/",
+      "datum": "2026-12-23",
+      "perex": "Na slovenském trhu působí téměř 34 tisíc e-shopů. Zjistěte, kolik z nich provozují české firmy a které segmenty dominují.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Na Slovensku působí téměř 34 tisíc e-shopů. Více než 5 600 provozují české firmy",
+        "meta": {
+          "ogTitle": "Slovenské e-shopy: Přes 5 600 provozují české firmy",
+          "ogDesc": "Na slovenském trhu působí téměř 34 tisíc e-shopů. Zjistěte, kolik z nich provozují české firmy a které segmenty dominují.",
+          "published": "2026-12-23T07:43:24+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Na Slovensku působí téměř 34 tisíc e-shopů. Více než 5 600 provozují české firmy"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n3 min. doba čtení\nNa Slovensku působí téměř 34 tisíc e-shopů. Více než 5 600 provozují české firmy\n\nPřibližně každý pátý e-shop na slovenském trhu má zahraničního provozovatele. Největší zastoupení mezi zahraničními obchody mají české e-shopy, které slovenské zákazníky oslovují v jejich vlastním jazyce.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nNa Slovensku působí téměř 34 tisíc e-shopů. Více než 5 600 provozují české firmy\nZdroj: chatGPT\n\nPodle aktuálních údajů projektu Slovak E-commerce Index působí k 23. prosinci 2026 na slovenském trhu 33 969 e-shopů. Z toho 27 232 má slovenského provozovatele a dalších 6 737 provozují zahraniční subjekty se slovenskou verzí webu.\n\nRozdělení evidovaných e-shopů podle země provozovatele:\n\nSlovensko: 27 232 (80,2 %),\n\nČesko: 5 656 (16,7 %),\n\nostatní země: 1 081 (3,2 %).\n\nČeské firmy provozují přibližně 84 % všech identifikovaných zahraničních e-shopů na slovenském trhu.\n\nZa 27 tisíci slovenských e-shopů stojí přibližně 13 tisíc podnikatelských subjektů\n\nPočet internetových obchodů nevypovídá o počtu podnikatelů, kteří se věnují online prodeji. Jeden podnikatelský subjekt může provozovat několik e-shopů s různým sortimentem či pod různými značkami.\n\nIndex aktuálně eviduje 13 186 slovenských firem a živnostníků s e-shopem. Na jeden podnikatelský subjekt tak v průměru připadají přibližně dva internetové obchody.\n\nNOVINKY Z YOUTUBE KANÁLU\nEcommerce Bridge\n\nPŘIHLÁSIT SE K ODBĚRU\nNejvíce slovenských e-shopů prodává sortiment pro dům a zahradu\n\nPřibližně pětina slovenských internetových obchodů se zaměřuje na sortiment pro dům a zahradu. Druhým nejpočetnějším segmentem je móda, jejíž podíl je však přibližně poloviční.\n\nPět nejpočetnějších segmentů podle hlavního sortimentu e-shopů:\n\nDům a zahrada: 20,8 %\n\nMóda: 10,3 %\n\nZdraví: 8 %\n\nPotraviny a nápoje: 7,4 %\n\nDílna a stavebniny: 7,3 %\n\nMedián počtu položek v produktovém katalogu činí 242. Polovina slovenských e-shopů tedy nabízí nejvýše 242 produktů.\n\nDobírku stále nabízí více než tři čtvrtiny obchodníků\n\nAktuální údaje indexu přibližují také možnosti platby a doručení ve slovenských e-shopech.\n\n77 % e-shopů nabízí platbu na dobírku.\n\n81,5 % umožňuje doručení prostřednictvím kurýra.\n\n17,5 % uvádí možnost dopravy zdarma, zpravidla při objednávce od 70 eur.\n\nMezi nejčastěji nabízené dopravce patří Packeta (29,3 %), Slovenská pošta (28,8 %) a GLS (17,3 %).\n\nTato čísla však nevypovídají o preferencích zákazníků. Index sleduje dostupnost jednotlivých možností v e-shopech, nikoli jejich využívání při objednávkách.\n\nPOSLECHNĚTE SI NÁŠ OBSAH\nJako podcast\nSkutečný rozsah konkurence se může lišit\n\nSlovak E-commerce Index není oficiálním registrem internetových obchodů. Využívá vlastní automatizovaný sběr dat, jehož výsledky ověřuje ruční kontrolou vzorků.\n\nPodle zveřejněné metodiky dosahuje přesnost zařazení e-shopů přibližně 93 až 95 %. U celkového počtu obchodů projekt připouští odchylku přibližně tisíce webů.\n\nDo výsledků nezahrnuje:\n\nobchodníky, kteří prodávají výhradně prostřednictvím online tržišť (marketplace),\n\ne-shopy, u nichž se nepodařilo identifikovat zemi provozovatele,\n\nčást velkých internetových obchodů, které blokují automatizované čtení webových stránek.\n\nPodíl zahraničních e-shopů zároveň nelze zaměňovat za jejich podíl na tržbách slovenské e-commerce. Při porovnávání konkurence by však slovenští obchodníc"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/retargeting-dosahuje-vysokeho-roas-kolik-konverzi-vsak-skutecne-prinasi/",
+      "datum": "2026-12-23",
+      "perex": "Vysoký ROAS ještě nezaručuje efektivní retargeting. Zjistěte, jak měřit skutečný přínos reklamy a jak Deep Learning ovlivňuje konverze.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Retargeting dosahuje vysokého ROAS. Kolik konverzí však skutečně přináší?",
+        "meta": {
+          "ogTitle": "Retargeting: Jak měřit jeho skutečnou efektivitu?",
+          "ogDesc": "Vysoký ROAS ještě nezaručuje efektivní retargeting. Zjistěte, jak měřit skutečný přínos reklamy a jak Deep Learning ovlivňuje konverze.",
+          "published": "2026-12-23T07:28:18+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Retargeting dosahuje vysokého ROAS. Kolik konverzí však skutečně přináší?"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\nvčera\n11 min. doba čtení\nRetargeting dosahuje vysokého ROAS. Kolik konverzí však skutečně přináší?\n\nVysoký konverzní poměr retargetingové kampaně ještě nemusí znamenat, že reklama zákazníka přesvědčila k nákupu. Jak odlišit její skutečný přínos od konverzí, které by nastaly i bez ní, a jakou roli v tom hraje Deep Learning?\n\nRichard Grom\nChceš se přidat k e-commerce expertům jako Richard?\nPřidat se\nÚvod\n/\nČlánky\n/\nRetargeting dosahuje vysokého ROAS. Kolik konverzí však skutečně přináší?\nZdroj: chatGPT\n\nRetargeting se často označuje za jednu z nejefektivnějších taktik digitálního marketingu. Lidé, kteří už navštívili váš web, znají vaši značku a projevili zájem o vaše produkty. Reklamy zacílené na tyto uživatele proto obvykle dosahují vyššího konverzního poměru než reklamy určené širšímu publiku. Podporují také objevování dalších produktů a umožňují rozšiřovat kampaně.\n\nNáročnější je však určit, do jaké míry jsou tyto výsledky zásluhou reklamy. V článku se podíváme na možnosti měření efektivity retargetingu a na to, co se mění, když kampaň využívá výhradně hluboké učení (Deep Learning) namísto tradičního strojového učení (Machine Learning).\n\nJak efektivní jsou retargetingové reklamy?\n\nRetargetingové reklamy oslovují lidi, kteří už přišli do kontaktu s vaší značkou. Mohli si prohlížet produkty, číst obsah nebo nechat zboží v nákupním košíku. Jelikož tito návštěvníci projevili zájem o nákup, retargetingové reklamy ve srovnání s akvizičními kampaněmi obvykle dosahují vyšší míry prokliku (CTR), vyššího konverzního poměru a nižších nákladů na akci (CPA).\n\nPokud s tímto formátem teprve začínáte, základní informace najdete v našem článku o tom, co je retargeting reklamy.\n\nRetargeting proto patří mezi klíčové marketingové taktiky v závěrečných fázích nákupního rozhodování. Jeho efektivita však závisí na tom, zda reklama ovlivňuje nákupní rozhodnutí zákazníků. Pokud osloví člověka, který by nakoupil i bez ní, v reportech přesto bude vypadat úspěšně.\n\nJedním ze způsobů, jak vedle standardní atribuce ověřit skutečný přínos reklamy, je testování inkrementality. Měří konverze, které by bez vlivu reklamy nenastaly.\n\nProč retargetingové reklamy dosahují v reportech tak dobrých výsledků?\n\nHodnota ROAS (návratnost výdajů na reklamu), kterou vykazují reklamní platformy, může u retargetingu nadhodnocovat skutečný přínos kampaně. Cílové publikum je totiž už blízko k nákupu. Mnohé konverze, které si kampaň připisuje, by proto nastaly i bez reklamy.\n\nŘada atribučních modelů, zejména atribuce po zobrazení reklamy (view-through), modely zohledňující více kontaktních bodů či atribuce po kliknutí s široce nastavenými pravidly, může připsat konverzi reklamě, která se zobrazila před nákupem, bez ohledu na to, zda ovlivnila rozhodnutí zákazníka.\n\nU atribuce po zobrazení reklamy je tento jev ještě výraznější. Kampaň, která pravidelným návštěvníkům zobrazuje velké množství reklam, zasáhne mnoho zákazníků před nákupem a připíše si jejich konverze.\n\nPoskytovatel retargetingu tak může zvýšit vykazovanou výkonnost zobrazováním většího množství reklam lidem, kteří se už chystají nakoupit. ROAS roste, ale tržby se výrazněji nezvyšují.\n\nRetargeting přesto dokáže podporovat reálný růst. Reporty reklamních platforem však zachycují souvislost mezi reklamou a nákupem. K prokázání příčinné souvislosti je zapotřebí jiná metoda měření.\n\nJak měřit skutečný přínos retargetingu?\n\nTransparentní atribuční modely, například atribuce po"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/prodavate-stejne-zbozi-jako-velci-konkurenti-studie-ukazuje-kde-maji-mensi-e-shopy-sanci-vyhrat/",
+      "datum": "2026-12-22",
+      "perex": "Kde mají menší e-shopy šanci uspět? Studie 246 značek ukazuje, u kterých zákaznických potřeb mohou získat konkurenční výhodu.",
+      "autor": "Terézia Papáneková",
+      "textKarty": null,
+      "detail": {
+        "h1": "Prodáváte stejné zboží jako velcí konkurenti? Studie ukazuje, kde mají menší e-shopy šanci vyhrát",
+        "meta": {
+          "ogTitle": "Konkurenční výhoda: Jak mohou malé e-shopy porazit velké?",
+          "ogDesc": "Kde mají menší e-shopy šanci uspět? Studie 246 značek ukazuje, u kterých zákaznických potřeb mohou získat konkurenční výhodu.",
+          "published": "2026-12-22T08:40:52+00:00",
+          "autor": "Terézia Papáneková",
+          "h1": "Prodáváte stejné zboží jako velcí konkurenti? Studie ukazuje, kde mají menší e-shopy šanci vyhrát"
+        },
+        "text": "NOW\nČlánky\nMultimédia\nKonference\nČasopis\nKontakt\nVíce\n22. prosince 2026\n8 min. doba čtení\nProdáváte stejné zboží jako velcí konkurenti? Studie ukazuje, kde mají menší e-shopy šanci vyhrát\n\nMenší prodejce elektroniky může v očích zákazníků překonat lídra trhu, přestože nabízí stejné produkty. Rozhodovat může například odborné poradenství či instalace zařízení. Výzkum Behavia ukazuje, u kterých zákaznických potřeb mají menší značky šanci prosadit se a kde naopak dominuje velikost konkurence.\n\nTerézia Papáneková\nŠéfredaktorka, Ecommerce Bridge\nChceš se přidat k e-commerce expertům jako Terézia?\nPřidat se\nÚvod\n/\nČlánky\n/\nProdáváte stejné zboží jako velcí konkurenti? Studie ukazuje, kde mají menší e-shopy šanci vyhrát\nZdroj: chatGPT\n\nMají značky investovat především do budování povědomí, nebo je pro jejich růst důležitější odlišení od konkurence? Jde o dlouholetý spor mezi marketingovými odborníky, mezi které patří také Byron Sharp a Mark Ritson.\n\nAutoři studie When David Beats Goliath, Vojtěch Prokeš a Jiří Boudal ze společnosti Behavio, analyzovali:\n\n246 značek,\n\n775 zákaznických potřeb,\n\n60 000 respondentů,\n\n8 kategorií produktů a služeb,\n\n5 trhů – Česko, Německo, Nizozemsko, Spojené království a USA.\n\nSběr dat probíhal od června do srpna 2026. Výzkum zahrnoval automobily, kolové nápoje, balenou kávu, krmivo pro psy, prodejce elektroniky, pojišťovnictví, streamovací služby a doplňky stravy.\n\nVýsledky studie a jejich praktické využití v e-commerce nám přiblížil Šimon Halamásek, Content & PR Manager společnosti Behavio.\n\nSamostatné výsledky za český trh plánuje společnost zveřejnit v roce 2027. Zatím jsou česká data součástí souhrnných výsledků výzkumu.\n\nCoca-Cola chutná 75 % zákazníků. Menší značka získala jen 6 %\n\nKdyž se výzkumníci amerických zákazníků zeptali, zda má Coca-Cola dobrou chuť, kladně odpovědělo 75 % respondentů. U značky Virgil’s Cola to bylo pouze 6 %. Takový rozdíl by mohl naznačovat výraznou konkurenční výhodu Coca-Coly. Výsledky obou značek však odpovídaly hodnotám, které výzkumníci očekávali vzhledem k jejich velikosti. Nešlo přitom o slepý test chuti, ale o to, jaké vlastnosti si lidé spojují s jednotlivými značkami.\n\nPřibližně 90 % rozdílů v zákaznických asociacích dokázali výzkumníci vysvětlit velikostí značky a tím, nakolik je zkoumaná potřeba typická pro danou kategorii.\n\nPo zohlednění těchto faktorů však většina značek vykazovala vlastní silné i slabé stránky. Právě ty mohou menším konkurentům poskytnout prostor pro růst.\n\nNOVINKY Z YOUTUBE KANÁLU\nEcommerce Bridge\n\nPŘIHLÁSIT SE K ODBĚRU\nU některých potřeb získávají menší značky silnou pozici 2,5krát častěji\n\nBehavio zavádí pojem movability, který vyjadřuje, do jaké míry se pozice značek u konkrétní zákaznické potřeby odchylují od toho, co lze očekávat vzhledem k jejich velikosti. Některé potřeby jsou úzce spojené s postavením lídrů trhu. U jiných zákazníci připisují určitou vlastnost menší značce častěji, než by odpovídalo její velikosti.\n\nVe společném hodnocení malých a středně velkých značek dosáhl podíl výrazně nadprůměrných pozic:\n\n20 % u potřeb s vysokou movability,\n\n8,2 % u potřeb s nízkou movability.\n\nMalé a středně velké značky tak získávaly silnou pozici u potřeb s vysokou movability přibližně 2,5krát častěji. Při samostatném hodnocení středně velkých značek byl tento rozdíl ještě výraznější – 2,8násobný.\n\nZajímavé je také zjištění na opačné straně trhu. Velké značky u potřeb s vysokou movability vykazovaly výraznou slabinu 2,6krát častěji než výraznou s"
+      }
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/kde-je-moje-objednavka-jak-notifikace-ulevi-zakaznicke-podpore/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/az-822-firem-prekrocilo-rozpocet-it-transformace-co-by-si-mely-e-shopy-pohlidat/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/jak-se-meni-slovenska-e-commerce-a-na-co-se-musi-e-shopy-pripravit-v-roce-2027-maria-auxtova-shoptet/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/kampan-s-influencery-za-18-milionu-kc-prinesla-trzby-temer-48-milionu-co-rozhodlo-o-navratnosti/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/novinky-z-e-commerce-51-2026-video-seo-vypnuta-reklama-a-nakupy-bez-navstevy-e-shopu/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Prečítať článok",
+      "url": "https://www.ecommercebridge.cz/milionovy-obrat-jeste-neznamena-zdravy-byznys-jak-ridi-finance-ve-slowlandii-michal-repik-slowlandia/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": null,
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Affiliate marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/affiliate-marketing/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Affiliate marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Automatizace a AI",
+      "url": "https://www.ecommercebridge.cz/clanky/automatizace-a-ai/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Automatizace a AI",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "B2B marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/b2b-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "B2B marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Brand a Brandbuilding",
+      "url": "https://www.ecommercebridge.cz/clanky/brand-a-brandbuilding-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Brand a Brandbuilding",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Content marketing a copywriting",
+      "url": "https://www.ecommercebridge.cz/clanky/content-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Content marketing a copywriting",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Digital & Online marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/digital-online-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Digital & Online marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "E-commerce marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/e-commerce-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "E-commerce marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Email marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/email-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Email marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Expanze e-shopu",
+      "url": "https://www.ecommercebridge.cz/clanky/expanze-e-shopu/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Expanze e-shopu",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Influencer marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/influencer-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Influencer marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Lead Generation",
+      "url": "https://www.ecommercebridge.cz/clanky/lead-generation-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Lead Generation",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Linkbuilding",
+      "url": "https://www.ecommercebridge.cz/clanky/linkbuilding-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Linkbuilding",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Logistika a sklady",
+      "url": "https://www.ecommercebridge.cz/clanky/logistika-a-sklady-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Logistika a sklady",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Marketingová strategie",
+      "url": "https://www.ecommercebridge.cz/clanky/marketingova-strategie/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Marketingová strategie",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Mobile marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/mobile-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Mobile marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Online marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/online-marketing/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Online marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Performance marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/performance-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Performance marketing",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Platební brány",
+      "url": "https://www.ecommercebridge.cz/clanky/platebni-brany/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Platební brány",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Sociální sítě",
+      "url": "https://www.ecommercebridge.cz/clanky/socialni-site-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Sociální sítě",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Srovnávače zboží",
+      "url": "https://www.ecommercebridge.cz/clanky/srovnavace-zbozi/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Srovnávače zboží",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Tvorba webu a e-shopu",
+      "url": "https://www.ecommercebridge.cz/clanky/tvorba-webu-a-e-shopu-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Tvorba webu a e-shopu",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "UX, UI, design",
+      "url": "https://www.ecommercebridge.cz/clanky/ux-ui-design-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "UX, UI, design",
+      "detail": null
+    },
+    {
+      "zdroj": "ecommercebridge",
+      "titul": "Video marketing",
+      "url": "https://www.ecommercebridge.cz/clanky/video-marketing-cs/",
+      "datum": null,
+      "perex": null,
+      "autor": null,
+      "textKarty": "Video marketing",
+      "detail": null
+    }
+  ],
   "tydenniUpdate": [],
   "poznamky": [
-    "ecommercebridge: výpis se nepodařilo otevřít (TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ecommercebridge.cz/\", waiting until \"domcontentloaded\"\n). Pokud je blokovano:true i podruhé, zdroj vypnout a nehlásit to znovu jako vadu.",
-    "ecommercebridge: týdenní UPDATE nenalezen. Zkoušeno: https://www.ecommercebridge.cz/ecommerce-bridge-update-51-2026/ → chyba | https://www.ecommercebridge.cz/ecommerce-bridge-update-50-2026/ → chyba | https://www.ecommercebridge.cz/ecommerce-bridge-update-52-2026/ → chyba. Buď ještě nevyšel, nebo se změnil vzor adresy — zkontrolovat ručně a upravit tydenniVzor."
+    "ecommercebridge: týdenní UPDATE nenalezen. Zkoušeno: https://www.ecommercebridge.cz/ecommerce-bridge-update-51-2026/ → 404 | https://www.ecommercebridge.cz/ecommerce-bridge-update-50-2026/ → 404 | https://www.ecommercebridge.cz/ecommerce-bridge-update-52-2026/ → 404. Buď ještě nevyšel, nebo se změnil vzor adresy — zkontrolovat ručně a upravit tydenniVzor."
   ]
 }
