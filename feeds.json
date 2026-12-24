@@ -1,12 +1,52 @@
 {
-  "generatedAt": "2026-12-23T04:42:52.492Z",
+  "generatedAt": "2026-12-24T04:42:01.332Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 22,
+      "count": 16,
       "items": [
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Svaz měst a obcí nesouhlasí s návrhem financování ČT a ČRo, má ho za populismus",
+          "url": "https://www.mediaguru.cz/svaz-mest-a-obci-nesouhlasi-s-navrhem-financovani-ct-a-cro-ma-ho-za-populismus",
+          "date": "Wed, 23 Dec 2026 16:20:00 +0100",
+          "ts": 1798039200000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "ČT sport odvysílá všechny zápasy českých juniorů na MS, zařadí pořad Jakuba Voráčka",
+          "url": "https://www.mediaguru.cz/ct-sport-odvysila-zapasy-ceskych-junioru-na-ms-turnaj-doplni-porad-jakuba-voracka",
+          "date": "Wed, 23 Dec 2026 10:40:00 +0100",
+          "ts": 1798018800000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Pohádka Krakonošovo tajemství jasně ovládla úterní den",
+          "url": "https://www.mediaguru.cz/pohadka-krakonosovo-tajemstvi-jasne-ovladla-uterni-den",
+          "date": "Wed, 23 Dec 2026 09:50:00 +0100",
+          "ts": 1798015800000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Zákazníci už nepotřebují nakupovat více. Retail musí nabídnout novou přidanou hodnotu",
+          "url": "https://www.mediaguru.cz/zakaznici-uz-nepotrebuji-nakupovat-vice-retail-musi-nabidnout-novou-pridanou-hodnotu",
+          "date": "Wed, 23 Dec 2026 07:35:00 +0100",
+          "ts": 1798007700000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "YouTube poráží tradiční televizi na pěti velkých evropských trzích",
+          "url": "https://www.mediaguru.cz/youtube-porazi-tradicni-televizi-na-peti-velkych-evropskych-trzich",
+          "date": "Wed, 23 Dec 2026 07:30:00 +0100",
+          "ts": 1798007400000
+        },
         {
           "source": "mediaguru",
           "name": "MediaGuru",
@@ -88,100 +128,12 @@
           "ts": 1797924600000
         },
         {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Češi sledují filmy především kvůli zábavě, ukázala studie",
-          "url": "https://www.mediaguru.cz/cesi-sleduji-filmy-predevsim-kvuli-zabave-ukazala-studie",
-          "date": "Tue, 22 Dec 2026 08:20:00 +0100",
-          "ts": 1797924000000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Boomerang zajistí PR komunikaci značky Vaseline",
-          "url": "https://www.mediaguru.cz/boomerang-zajisti-pr-komunikaci-znacky-vaseline",
-          "date": "Tue, 22 Dec 2026 08:15:00 +0100",
-          "ts": 1797923700000
-        },
-        {
           "source": "mediar",
           "name": "Médiář",
           "title": "Mínus půl miliardy: ČT a&#160;rozhlasu končí výjimka na DPH, poslanci ji neprodloužili",
           "url": "https://www.mediar.cz/minus-pul-miliardy-ct-a-rozhlasu-konci-vyjimka-na-dph-poslanci-ji-neprodlouzili/",
           "date": "Tue, 22 Dec 2026 04:55:17 +0000",
           "ts": 1797915317000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Obrovská míra neodbornosti, hodnotí návrhy na změnu financování ředitel ČRo",
-          "url": "https://www.mediaguru.cz/obrovska-mira-neodbornosti-hodnoti-navrhy-na-zmenu-financovani-reditel-cro",
-          "date": "Mon, 21 Dec 2026 20:30:00 +0100",
-          "ts": 1797881400000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Babiš vezme peníze pro ČT a&#160;rozhlas z&#160;daní firem a&#160;obcí. Částka se zvýší při inflaci nad 6 %",
-          "url": "https://www.mediar.cz/babis-ct-a-rozhlas-dostanou-pevnou-rocni-castku-ta-se-zvysi-pri-inflaci-nad-6-pct/",
-          "date": "Mon, 21 Dec 2026 15:10:29 +0000",
-          "ts": 1797865829000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Babiš: ČT a ČRo budou financované částí výnosu daně z příjmu právnických osob",
-          "url": "https://www.mediaguru.cz/babis-ct-a-cro-budou-financovane-pevnou-castkou-upravovanou-o-inflaci",
-          "date": "Mon, 21 Dec 2026 16:05:00 +0100",
-          "ts": 1797865500000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Rada ČTK mezi svátky mimořádně zasedne, kvůli zásahu ředitele do záznamu z&#160;jednání",
-          "url": "https://www.mediar.cz/rada-ctk-mezi-svatky-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani/",
-          "date": "Mon, 21 Dec 2026 15:00:15 +0000",
-          "ts": 1797865215000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Rada ČTK mimořádně zasedne kvůli zásahu ředitele do záznamu z jednání",
-          "url": "https://www.mediaguru.cz/rada-ctk-mimoradne-zasedne-kvuli-zasahu-reditele-do-zaznamu-z-jednani",
-          "date": "Mon, 21 Dec 2026 14:25:00 +0100",
-          "ts": 1797859500000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Zemřel radní ČT Vladimír Karmazín, dřívější ředitel brněnského studia",
-          "url": "https://www.mediar.cz/zemrel-radni-ct-vladimir-karmazin-drivejsi-reditel-brnenskeho-studia/",
-          "date": "Mon, 21 Dec 2026 13:00:01 +0000",
-          "ts": 1797858001000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Nezávislost ČT chci zakotvit v&#160;právním systému, slíbil Chudárek. Rada ČT ho podpořila",
-          "url": "https://www.mediar.cz/nezavislost-ct-chci-zakotvit-v-pravnim-systemu-slibil-chudarek-rada-ct-ho-podporila/",
-          "date": "Mon, 21 Dec 2026 12:30:28 +0000",
-          "ts": 1797856228000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Triad Prague má z&#160;evropské Effie stříbro, VML, OAK Prague a&#160;Good Game bronz",
-          "url": "https://www.mediar.cz/triad-prague-ma-z-evropske-effie-stribro-vml-oak-prague-a-good-game-bronz/",
-          "date": "Mon, 21 Dec 2026 04:55:59 +0000",
-          "ts": 1797828959000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Na Chodově funguje vánoční zóna Harryho Pottera, pro HBO ji připravila Acomware",
-          "url": "https://www.mediar.cz/galerie-reklamy/na-chodove-funguje-vanocni-zona-harryho-pottera-pro-hbo-ji-pripravila-acomware/",
-          "date": "Mon, 21 Dec 2026 04:55:54 +0000",
-          "ts": 1797828954000
         }
       ]
     },
@@ -194,15 +146,15 @@
     "obor": {
       "label": "Oborový tisk",
       "oknoHodin": 48,
-      "count": 8,
+      "count": 3,
       "items": [
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "4 shifts social-savvy brands are making in their marketing",
-          "url": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/",
-          "date": "Tue, 22 Dec 2026 08:00:00 -0500",
-          "ts": 1797944400000
+          "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
+          "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
+          "date": "Wed, 23 Dec 2026 08:00:00 -0500",
+          "ts": 1798030800000
         },
         {
           "source": "marketingdive",
@@ -215,58 +167,58 @@
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "Sam’s Club rolls out new ad options as e-commerce surges",
-          "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
-          "date": "Mon, 21 Dec 2026 14:48:00 -0500",
-          "ts": 1797882480000
-        },
-        {
-          "source": "marketingdive",
-          "name": "Marketing Dive",
-          "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
-          "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
-          "date": "Mon, 21 Dec 2026 11:28:00 -0500",
-          "ts": 1797870480000
-        },
-        {
-          "source": "marketingdive",
-          "name": "Marketing Dive",
-          "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
-          "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
-          "date": "Mon, 21 Dec 2026 10:04:00 -0500",
-          "ts": 1797865440000
-        },
-        {
-          "source": "marketingdive",
-          "name": "Marketing Dive",
-          "title": "Nike slashes brand marketing investment, shifts spend to local level",
-          "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
-          "date": "Mon, 21 Dec 2026 09:21:57 -0500",
-          "ts": 1797862917000
-        },
-        {
-          "source": "marketingdive",
-          "name": "Marketing Dive",
-          "title": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
-          "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
-          "date": "Mon, 21 Dec 2026 08:29:49 -0500",
-          "ts": 1797859789000
-        },
-        {
-          "source": "marketingdive",
-          "name": "Marketing Dive",
-          "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
-          "url": "https://www.marketingdive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/876888/",
-          "date": "Mon, 21 Dec 2026 08:00:00 -0500",
-          "ts": 1797858000000
+          "title": "4 shifts social-savvy brands are making in their marketing",
+          "url": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/",
+          "date": "Tue, 22 Dec 2026 08:00:00 -0500",
+          "ts": 1797944400000
         }
       ]
     },
     "konkurence": {
       "label": "Blogy a newsroomy konkurence",
       "oknoHodin": 48,
-      "count": 11,
+      "count": 7,
       "items": [
+        {
+          "source": "aweber",
+          "name": "AWeber",
+          "title": "Build and publish a landing page from one conversation in ChatGPT or Claude",
+          "url": "https://blog.aweber.com/updates/aweber-mcp-landing-page-builder.htm",
+          "date": "Wed, 23 Dec 2026 21:22:29 +0000",
+          "ts": 1798060949000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "Shopify Email vs. Klaviyo: Costs and features tested (2027)",
+          "url": "https://www.omnisend.com/blog/shopify-email-vs-klaviyo/",
+          "date": "Wed, 23 Dec 2026 13:16:13 +0000",
+          "ts": 1798031773000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "AI marketing automation: Use cases, tools and benefits",
+          "url": "https://www.omnisend.com/blog/ai-marketing-automation/",
+          "date": "Wed, 23 Dec 2026 13:07:37 +0000",
+          "ts": 1798031257000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "Best email marketing apps for Shopify: 9 we tested",
+          "url": "https://www.omnisend.com/blog/best-email-marketing-for-shopify/",
+          "date": "Wed, 23 Dec 2026 12:55:34 +0000",
+          "ts": 1798030534000
+        },
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "What is email automation? How it works, examples &#038; setup",
+          "url": "https://www.omnisend.com/blog/email-automation/",
+          "date": "Tue, 22 Dec 2026 20:56:32 +0000",
+          "ts": 1797972992000
+        },
         {
           "source": "omnisend",
           "name": "Omnisend",
@@ -282,86 +234,86 @@
           "url": "https://www.omnisend.com/blog/abandoned-cart-email-subject-lines/",
           "date": "Tue, 22 Dec 2026 11:32:41 +0000",
           "ts": 1797939161000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Klaviyo vs. GetResponse: We tested both on Shopify (2027)",
-          "url": "https://www.omnisend.com/blog/klaviyo-vs-getresponse/",
-          "date": "Mon, 21 Dec 2026 20:42:39 +0000",
-          "ts": 1797885759000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Email branding: Elements, brand guidelines and examples",
-          "url": "https://www.omnisend.com/blog/email-branding/",
-          "date": "Mon, 21 Dec 2026 20:34:03 +0000",
-          "ts": 1797885243000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Parts of an email: 11 elements and what each one does",
-          "url": "https://www.omnisend.com/blog/parts-of-an-email/",
-          "date": "Mon, 21 Dec 2026 20:15:52 +0000",
-          "ts": 1797884152000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "10 body care email examples to inspire your campaigns",
-          "url": "https://www.omnisend.com/blog/body-care-email-examples/",
-          "date": "Mon, 21 Dec 2026 20:00:08 +0000",
-          "ts": 1797883208000
-        },
-        {
-          "source": "getresponse",
-          "name": "GetResponse",
-          "title": "5 customer anniversary email examples (+ workflow templates)",
-          "url": "https://www.getresponse.com/blog/anniversary-email",
-          "date": "2026-12-21 15:41:22",
-          "ts": 1797867682000
-        },
-        {
-          "source": "getresponse",
-          "name": "GetResponse",
-          "title": "How the ecommerce sales funnel works (with 3 funnel examples)",
-          "url": "https://www.getresponse.com/blog/ecommerce-sales-funnel",
-          "date": "2026-12-21 15:07:31",
-          "ts": 1797865651000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Types of email: 15 marketing and transactional emails",
-          "url": "https://www.omnisend.com/blog/types-of-email/",
-          "date": "Mon, 21 Dec 2026 14:52:24 +0000",
-          "ts": 1797864744000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Email disclaimer: 12 free templates and examples",
-          "url": "https://www.omnisend.com/blog/email-disclaimer/",
-          "date": "Mon, 21 Dec 2026 13:25:39 +0000",
-          "ts": 1797859539000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Email marketing content: Strategy, ideas and examples",
-          "url": "https://www.omnisend.com/blog/email-content/",
-          "date": "Mon, 21 Dec 2026 12:59:07 +0000",
-          "ts": 1797857947000
         }
       ]
     },
     "cz-design": {
       "label": "Český design a byznys",
       "oknoHodin": 48,
-      "count": 23,
+      "count": 22,
       "items": [
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Kanadská vesmírná firma se brání převzetí jedovou pilulkou. Největším akcionářem je CSG, podíl má i PPF",
+          "url": "https://cc.cz/kanadska-vesmirna-firma-se-brani-prevzeti-jedovou-pilulkou-nejvetsim-akcionarem-je-csg-podil-ma-i-ppf/",
+          "date": "Wed, 23 Dec 2026 15:39:04 +0000",
+          "ts": 1798040344000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Skvěle natočený, ale taky opravdu odporný a nesmírně nepříjemný. Do českých kin míří temný Vlkodlak",
+          "url": "https://cc.cz/zlo-zmar-zoufalstvi-do-ceskych-kin-miri-nechutny-a-beznadejny-film-od-rezisera-skveleho-nosferatu/",
+          "date": "Wed, 23 Dec 2026 15:00:33 +0000",
+          "ts": 1798038033000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Co dělá Obama po prezidentství? Točí filmy i podcasty. A opouští Netflix, aby mohl dělat s více studii",
+          "url": "https://cc.cz/co-dela-obama-po-prezidentstvi-toci-filmy-i-podcasty-a-opousti-netflix-aby-mohl-delat-s-vice-studii/",
+          "date": "Wed, 23 Dec 2026 13:02:30 +0000",
+          "ts": 1798030950000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "V Anglii pohořel, teď má 10 tisíc žáků a znovu se chystá za hranice. Byl to fail za pár desítek milionů, říká",
+          "url": "https://cc.cz/v-anglii-pohorel-ted-ma-10-tisic-zaku-a-znovu-se-chysta-za-hranice-byl-to-fail-za-par-desitek-milionu-rika/",
+          "date": "Wed, 23 Dec 2026 11:47:20 +0000",
+          "ts": 1798026440000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Nepropadejte panice, zachrání vás dárky na poslední chvíli. Darujte lístky na Blunta, tablet nebo gorilu",
+          "url": "https://cc.cz/nepropadejte-panice-zachrani-vas-darky-na-posledni-chvili-darujte-listky-na-blunta-tablet-nebo-gorilu/",
+          "date": "Wed, 23 Dec 2026 10:10:51 +0000",
+          "ts": 1798020651000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Z vesnického fotbalu udělal hit. Teď youtuber dělá hru o čepování piva a uzení klobás, která má stát pakatel",
+          "url": "https://cc.cz/z-vesnickeho-fotbalu-udelal-hit-ted-youtuber-dela-hru-o-cepovani-piva-a-uzeni-klobas-ktera-ma-stat-pakatel/",
+          "date": "Wed, 23 Dec 2026 09:03:54 +0000",
+          "ts": 1798016634000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Stál u největšího realitního dealu v Česku, teď se chystá nakupovat pro J&#038;T. A rovnou za miliardy",
+          "url": "https://cc.cz/stal-u-nejvetsiho-realitniho-dealu-v-cesku-ted-se-chysta-nakupovat-pro-jt-a-rovnou-za-miliardy/",
+          "date": "Wed, 23 Dec 2026 05:36:28 +0000",
+          "ts": 1798004188000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Válka mladých miliardářů o Tatru nabírá na obrátkách. Třicátníci Strnad a Materová nasadili úvěry i žaloby",
+          "url": "https://cc.cz/valka-miliardaru-tricatniku-nabira-na-obratkach-spor-strnada-a-materove-o-tatru-se-vyostril/",
+          "date": "Wed, 23 Dec 2026 05:35:16 +0000",
+          "ts": 1798004116000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Hrst pilulek ke snídani zdraví nedělá. Chirurg Tomáš Šebek staví longevity na půlhodině ostré chůze",
+          "url": "https://cc.cz/hrst-pilulek-ke-snidani-zdravi-neprida-chirurg-tomas-sebek-stavi-longevity-na-pulhodine-ostre-chuze/",
+          "date": "Wed, 23 Dec 2026 05:34:02 +0000",
+          "ts": 1798004042000
+        },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
@@ -369,86 +321,6 @@
           "url": "https://cc.cz/google-za-tyden-uz-podruhe-vynechal-evropu-aplikaci-ktera-ridi-ai-agenty-z-mobilu-si-cesi-nestahnou/",
           "date": "Tue, 22 Dec 2026 19:00:31 +0000",
           "ts": 1797966031000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Plánovali, že do devíti let přestaneme jíst maso. Místo toho šéf firmy s hrachovou náhražkou končí",
-          "url": "https://cc.cz/planovali-ze-do-deviti-let-prestaneme-jist-maso-misto-toho-sef-firmy-s-hrachovou-nahrazkou-konci/",
-          "date": "Tue, 22 Dec 2026 15:29:45 +0000",
-          "ts": 1797953385000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Pracoval pro Google, teď díky němu dostanete fotbalovou Spartu z krize. Dokonce úplně zadarmo",
-          "url": "https://cc.cz/pracoval-pro-google-ted-diky-nemu-dostanete-fotbalovou-spartu-z-krize-dokonce-uplne-zadarmo/",
-          "date": "Tue, 22 Dec 2026 13:43:18 +0000",
-          "ts": 1797946998000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Evropské automobilky trpí a padají. Jedna výjimka tu ale je – a na jaře se jí všichni smáli",
-          "url": "https://cc.cz/evropske-automobilky-trpi-a-padaji-jedna-vyjimka-tu-ale-je-a-na-jare-se-ji-vsichni-smali/",
-          "date": "Tue, 22 Dec 2026 12:24:45 +0000",
-          "ts": 1797942285000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Ve stánku v Třinci tvoří croissantovou i preclíkovou zmrzlinu. A o Vánocích lákají na nanukové cukroví",
-          "url": "https://cc.cz/ve-stanku-v-trinci-tvori-croissantovou-i-sunkovou-zmrzlinu-a-o-vanocich-lakaji-na-nanukove-cukrovi/",
-          "date": "Tue, 22 Dec 2026 10:37:24 +0000",
-          "ts": 1797935844000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Místo multisportky Ironman. Česká technologická firma pomáhá zaměstnancům plnit si jejich sportovní sny",
-          "url": "https://cc.cz/misto-multisportky-ironman-ceska-technologicka-firma-pomaha-zamestnancum-plnit-si-jejich-sportovni-sny/",
-          "date": "Tue, 22 Dec 2026 09:00:17 +0000",
-          "ts": 1797930017000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Elon Musk plní slib a začal rozdávat akcie SpaceX. Miliony amerických dětí dostaly přes 60 miliard korun",
-          "url": "https://cc.cz/elon-musk-plni-slib-a-zacal-rozdavat-akcie-spacex-miliony-americkych-deti-dostaly-pres-60-miliard-korun/",
-          "date": "Tue, 22 Dec 2026 07:44:15 +0000",
-          "ts": 1797925455000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Měli vyvíjet čipy, ale zplodili „dceru“ a vystrojili si svatbu. OpenAI musela své agenty vypnout",
-          "url": "https://cc.cz/misto-cipu-psali-basne-vystrojili-svatbu-a-zplodili-dceru-openai-musela-sve-agenty-vypnout/",
-          "date": "Tue, 22 Dec 2026 05:36:45 +0000",
-          "ts": 1797917805000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Sázka Barty a Šenkypla vyšla. Na autobazaru Cars.com můžou vydělat půl až tři čtvrtě miliardy korun",
-          "url": "https://cc.cz/sazka-barty-a-senkypla-vysla-na-autobazaru-cars-com-muzou-vydelat-pul-az-tri-ctvrte-miliardy-korun/",
-          "date": "Tue, 22 Dec 2026 05:36:04 +0000",
-          "ts": 1797917764000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Brněnský advokát chce nahradit karty v obchodech. Banky už donutil ke změnám, teď vyzývá Visu a Mastercard",
-          "url": "https://cc.cz/brnensky-advokat-chce-nahradit-karty-v-obchodech-banky-uz-donutil-ke-zmenam-ted-vyzyva-visu-a-mastercard/",
-          "date": "Tue, 22 Dec 2026 05:34:24 +0000",
-          "ts": 1797917664000
-        },
-        {
-          "source": "fontsinuse",
-          "name": "Fonts In Use — staff picks",
-          "title": "Comédie-Française 2026–2027",
-          "url": "https://fontsinuse.com/uses/81916/comedie-francaise-2026-2027",
-          "date": "Mon, 21 Dec 2026 05:23:38 +0000",
-          "ts": 1797830618000
         },
         {
           "source": "font-cz",
@@ -481,6 +353,14 @@
           "url": "http://www.font.cz/ostatni/font-210-se-jiz-tiskne.html",
           "date": "",
           "ts": null
+        },
+        {
+          "source": "font-cz",
+          "name": "Font.cz",
+          "title": "Dárky z Fontshopu",
+          "url": "http://www.font.cz/ostatni/darky-z-fontshopu.html",
+          "date": "",
+          "ts": null
         }
       ]
     },
@@ -489,6 +369,22 @@
       "oknoHodin": 336,
       "count": 24,
       "items": [
+        {
+          "source": "chl-kit",
+          "name": "Kit changelog",
+          "title": "Text your subscribers with the Roezan app",
+          "url": "https://kit.updates.page/changelog/EZaCAY-text-your-subscribers-with-the-roezan-app",
+          "date": "Wed, 23 Dec 2026 11:33:00 +0000",
+          "ts": 1798025580000
+        },
+        {
+          "source": "chl-netcore",
+          "name": "Netcore changelog",
+          "title": "Test What Wins: A/B and Split Campaigns Come to SMS",
+          "url": "https://updates.netcorecloud.com/changelog/test-what-wins-ab-and-split-campaigns-come-to-sms",
+          "date": "Wed, 23 Dec 2026 07:59:40 GMT",
+          "ts": 1798012780000
+        },
         {
           "source": "chl-kit",
           "name": "Kit changelog",
@@ -664,22 +560,6 @@
           "url": "https://ecomail.cz/changelog/multijazycne-sablony-api-automatizace-atribuce/",
           "date": "Fri, 11 Dec 2026 09:00:00 GMT",
           "ts": 1796979600000
-        },
-        {
-          "source": "chl-brevo",
-          "name": "Brevo dev changelog",
-          "title": "December 10, 2026",
-          "url": "https://developers.brevo.com/changelog/2026/12/10",
-          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-          "ts": 1796860800000
-        },
-        {
-          "source": "chl-kit",
-          "name": "Kit changelog",
-          "title": "Kit is in the ChatGPT plugin directory",
-          "url": "https://kit.updates.page/changelog/VlGCwn-kit-is-in-the-chatgpt-plugin-directory",
-          "date": "Wed, 09 Dec 2026 20:06:49 +0000",
-          "ts": 1796846809000
         }
       ]
     }
@@ -692,43 +572,38 @@
     {
       "key": "mam",
       "name": "Marketing & Media",
-      "status": 429,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 429
     },
     {
       "key": "designweek",
       "name": "Design Week",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "creativereview",
       "name": "Creative Review",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "logodesigner",
       "name": "Logo Designer",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-26"
     },
     {
       "key": "martech",
       "name": "MarTech",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "mailerlite",
       "name": "MailerLite",
-      "status": 429,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 429
     },
     {
       "key": "constantcontact",
       "name": "Constant Contact",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "kit",
@@ -739,26 +614,22 @@
     {
       "key": "dotdigital",
       "name": "Dotdigital",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "netcore",
       "name": "Netcore",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "czechdesign-graficky",
       "name": "CzechDesign — grafický design",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "czechdesign-sklizen",
       "name": "CzechDesign — grafická sklizeň",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-24"
+      "status": 403
     },
     {
       "key": "printmag",
@@ -771,87 +642,82 @@
     {
       "key": "tyinternety",
       "name": "Tyinternety",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "itsnicethat",
       "name": "It's Nice That",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "thebrandingjournal",
       "name": "The Branding Journal",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "emailonacid",
       "name": "Email on Acid",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "mailchimp",
       "name": "Mailchimp",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "klaviyo",
       "name": "Klaviyo",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "brevo",
       "name": "Brevo",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "activecampaign",
       "name": "ActiveCampaign",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "beehiiv",
       "name": "beehiiv",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "loops",
       "name": "Loops",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "customerio",
       "name": "Customer.io",
-      "reason": "feed nenalezen ani přes prohlížeč"
-    },
-    {
-      "key": "cleverreach",
-      "name": "CleverReach",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "rapidmail",
       "name": "rapidmail",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "klaviyo-news",
       "name": "Klaviyo newsroom",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "leadhub",
       "name": "Leadhub",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "emailkampane",
       "name": "Emailkampane.cz",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     },
     {
       "key": "quanda",
       "name": "Quanda",
-      "reason": "feed nenalezen ani přes prohlížeč"
+      "reason": "feed se nenašel, další hledání až po 2027-01-06"
     }
   ]
 }

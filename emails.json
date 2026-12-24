@@ -1,61 +1,48 @@
 {
-  "generatedAt": "2026-12-23T04:58:02.347Z",
+  "generatedAt": "2026-12-24T04:48:44.695Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/microsoft-surface-lineup-launch",
-      "title": "Three new ways to work, create, and connect with the new Surface lineup. from Microsoft - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-23/inspirace--rge-announcement-1.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/cosmos-welcome-app-download",
+      "title": "Welcome to Cosmos from Cosmos - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-24/inspirace--rge-welcome-1.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/brooklyn-museum-common-sense-exhibition",
-      "title": "Visiting the Brooklyn Museum? That’s common sense. from Brooklyn Museum - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-23/inspirace--rge-announcement-2.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/cleo-50-percent-off-subscription",
+      "title": "50% off just for you from Cleo - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-24/inspirace--rge-promo-2.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/wasted-shipping-nationwide-across-us",
-      "title": "Wasted is now shipping nationwide across the US. from Wasted - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-23/inspirace--rge-announcement-3.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/aopa-aviat-husky-sweepstakes",
+      "title": "[Test]:Douglas, Your next great adventure could start in a Husky from AOPA - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-24/inspirace--rge-promo-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 50
     },
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 50
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 50
     }
   ],
-  "archivy": [
-    {
-      "znacka": "Mailchimp",
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/blog/newsletter",
-      "title": "Marketing Resources | Mailchimp",
-      "shot": "emails/2026-12-23/mailchimp--archiv.jpg"
-    },
-    {
-      "znacka": "ActiveCampaign",
-      "key": "activecampaign",
-      "url": "https://www.activecampaign.com/newsletter",
-      "title": "Blog | ActiveCampaign",
-      "shot": "emails/2026-12-23/activecampaign--archiv.jpg"
-    }
-  ],
-  "poznamky": []
+  "archivy": [],
+  "poznamky": [
+    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
+  ]
 }
