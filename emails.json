@@ -1,48 +1,68 @@
 {
-  "generatedAt": "2026-12-24T04:48:44.695Z",
+  "generatedAt": "2026-12-25T04:43:41.331Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-welcome",
-      "url": "https://reallygoodemails.com/emails/cosmos-welcome-app-download",
-      "title": "Welcome to Cosmos from Cosmos - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-24/inspirace--rge-welcome-1.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/changes-were-made-to-your-chipotle-account",
+      "title": "Changes were made to your Chipotle account from Chipotle - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-25/inspirace--rge-transactional-1.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/cleo-50-percent-off-subscription",
-      "title": "50% off just for you from Cleo - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-24/inspirace--rge-promo-2.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/your-loom-and-atlassian-profiles-merged",
+      "title": "Your Loom and Atlassian profiles merged! from Loom - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-25/inspirace--rge-transactional-2.jpg"
     },
     {
-      "katalog": "rge-promo",
-      "url": "https://reallygoodemails.com/emails/aopa-aviat-husky-sweepstakes",
-      "title": "[Test]:Douglas, Your next great adventure could start in a Husky from AOPA - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-24/inspirace--rge-promo-3.jpg"
+      "katalog": "rge-transactional",
+      "url": "https://reallygoodemails.com/emails/did-you-go-to-new-york-city",
+      "title": "Did you go to New York City? from TripAdvisor - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-25/inspirace--rge-transactional-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
       "odkazu": 50
     },
     {
-      "key": "rge-promo",
-      "name": "Really Good Emails — promo",
-      "url": "https://reallygoodemails.com/categories/promotion",
+      "key": "rge-announcement",
+      "name": "Really Good Emails — oznámení",
+      "url": "https://reallygoodemails.com/categories/announcement",
       "odkazu": 50
     },
     {
-      "key": "rge-cart",
-      "name": "Really Good Emails — opuštěný košík",
-      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "key": "rge-onboarding",
+      "name": "Really Good Emails — onboarding",
+      "url": "https://reallygoodemails.com/categories/onboarding",
       "odkazu": 50
     }
   ],
-  "archivy": [],
-  "poznamky": [
-    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
-  ]
+  "archivy": [
+    {
+      "znacka": "Flodesk",
+      "key": "flodesk",
+      "url": "https://flodesk.com/emails",
+      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
+      "shot": "emails/2026-12-25/flodesk--archiv.jpg"
+    },
+    {
+      "znacka": "Customer.io",
+      "key": "customerio",
+      "url": "https://customer.io/blog/newsletter",
+      "title": "Learn with Customer.io",
+      "shot": "emails/2026-12-25/customerio--archiv.jpg"
+    },
+    {
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-25/smartemailing--archiv.jpg"
+    }
+  ],
+  "poznamky": []
 }

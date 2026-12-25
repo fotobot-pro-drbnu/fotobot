@@ -1,169 +1,149 @@
 {
-  "generatedAt": "2026-12-24T04:47:31.453Z",
+  "generatedAt": "2026-12-25T04:42:41.925Z",
   "checked": [
     {
-      "key": "mailkit",
-      "url": "https://www.mailkit.com/cz/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-24/mailkit.jpg"
-    },
-    {
-      "key": "clipsan",
-      "url": "https://www.clipsan.com/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-24/clipsan.jpg"
-    },
-    {
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/pricing/marketing/",
+      "key": "sender",
+      "url": "https://www.sender.net/pricing/",
       "own": false,
       "cz": false,
       "prices": [
-        "$20",
-        "$ 297 50",
-        "$297.50",
-        "$350",
-        "$13",
-        "$299"
-      ],
-      "shot": "pricing-shots/2026-12-24/mailchimp.jpg"
-    },
-    {
-      "key": "klaviyo",
-      "url": "https://www.klaviyo.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [
+        "$6.30",
+        "$108",
+        "$75.60",
+        "$15",
+        "$10.50",
+        "$180",
+        "$126",
         "$10",
-        "$20",
-        "$25",
-        "$10.88",
-        "$0.011",
-        "$15.00",
-        "$50",
-        "$20 2",
-        "$100 10",
-        "$1,000 100",
-        "$40",
-        "$100",
-        "$500",
-        "$1,800"
+        "$0.015",
+        "$29",
+        "$5.80"
       ],
-      "shot": "pricing-shots/2026-12-24/klaviyo.jpg"
+      "shot": "pricing-shots/2026-12-25/sender.jpg"
     },
     {
-      "key": "brevo",
-      "url": "https://www.brevo.com/pricing/",
+      "key": "emailoctopus",
+      "url": "https://emailoctopus.com/pricing",
       "own": false,
       "cz": false,
       "prices": [
-        "$8 .08",
-        "$10.80",
-        "$27.92",
-        "$18",
-        "$16 .17",
-        "$499",
-        "$449 .08",
-        "$58.50",
-        "$2,499",
-        "$0.00",
-        "$8.08",
-        "$9.00"
+        "$12"
       ],
-      "shot": "pricing-shots/2026-12-24/brevo.jpg"
+      "shot": "pricing-shots/2026-12-25/emailoctopus.jpg"
     },
     {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-24/mailerlite.jpg"
-    },
-    {
-      "key": "omnisend",
-      "url": "https://www.omnisend.com/pricing/",
+      "key": "mailjet",
+      "url": "https://www.mailjet.com/pricing/",
       "own": false,
       "cz": false,
       "prices": [
-        "$0.007",
-        "$11.20",
-        "$48.00",
-        "$33.60",
-        "$41.30",
-        "$177.00",
-        "$123.90",
-        "$50",
-        "$0.0085",
-        "$400",
-        "$79"
+        "$8.10",
+        "$17.10",
+        "$26.10"
       ],
-      "shot": "pricing-shots/2026-12-24/omnisend.jpg"
+      "shot": "pricing-shots/2026-12-25/mailjet.jpg"
     },
     {
-      "key": "activecampaign",
-      "url": "https://www.activecampaign.com/pricing",
+      "key": "flodesk",
+      "url": "https://flodesk.com/pricing",
       "own": false,
       "cz": false,
       "prices": [
-        "$145",
+        "$ 46 38",
+        "$ 99 79",
+        "$183",
+        "$38",
+        "$221",
         "$79",
+        "$327",
+        "$28",
+        "$36",
+        "$26",
+        "$87",
+        "$32",
+        "$30",
+        "$55",
+        "$15",
+        "$18"
+      ],
+      "shot": "pricing-shots/2026-12-25/flodesk.jpg"
+    },
+    {
+      "key": "loops",
+      "url": "https://loops.so/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$49"
+      ],
+      "shot": "pricing-shots/2026-12-25/loops.jpg"
+    },
+    {
+      "key": "beehiiv",
+      "url": "https://www.beehiiv.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
         "$49",
-        "$15"
+        "$39",
+        "$95"
       ],
-      "shot": "pricing-shots/2026-12-24/activecampaign.jpg"
+      "shot": "pricing-shots/2026-12-25/beehiiv.jpg"
     },
     {
-      "key": "getresponse",
-      "url": "https://www.getresponse.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$19",
-        "$15.58",
-        "$41",
-        "$59",
-        "$48.38",
-        "$127",
-        "$69",
-        "$56.58",
-        "$149",
-        "$13"
-      ],
-      "shot": "pricing-shots/2026-12-24/getresponse.jpg"
-    },
-    {
-      "key": "constantcontact",
-      "url": "https://www.constantcontact.com/pricing",
+      "key": "kit",
+      "url": "https://kit.com/pricing",
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-24/constantcontact.jpg"
+      "shot": "pricing-shots/2026-12-25/kit.jpg"
     },
     {
-      "key": "aweber",
-      "url": "https://www.aweber.com/pricing.htm",
+      "key": "resend",
+      "url": "https://resend.com/pricing",
       "own": false,
       "cz": false,
       "prices": [
-        "$599",
-        "$79",
-        "$20.00",
-        "$12.50"
+        "$20",
+        "$0.90",
+        "$90",
+        "$0.0015",
+        "$30",
+        "$150"
       ],
-      "shot": "pricing-shots/2026-12-24/aweber.jpg"
+      "shot": "pricing-shots/2026-12-25/resend.jpg"
     },
     {
-      "key": "moosend",
-      "url": "https://moosend.com/pricing/",
+      "key": "cleverreach",
+      "url": "https://www.cleverreach.com/en/prices/",
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-24/moosend.jpg"
+      "shot": "pricing-shots/2026-12-25/cleverreach.jpg"
+    },
+    {
+      "key": "rapidmail",
+      "url": "https://www.rapidmail.de/preise",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-25/rapidmail.jpg"
+    },
+    {
+      "key": "expertsender",
+      "url": "https://www.expertsender.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-25/expertsender.jpg"
+    },
+    {
+      "key": "sessy",
+      "url": "https://sessy.do/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-25/sessy.jpg"
     },
     {
       "key": "nas-web",
@@ -207,40 +187,40 @@
         "3,00 Kč",
         "5,40 Kč"
       ],
-      "shot": "pricing-shots/2026-12-24/nas-web.jpg"
+      "shot": "pricing-shots/2026-12-25/nas-web.jpg"
     }
   ],
   "changes": [],
   "nenacteno": [
     {
-      "key": "mailkit",
-      "url": "https://www.mailkit.com/cz/cenik",
-      "shot": "pricing-shots/2026-12-24/mailkit.jpg",
+      "key": "kit",
+      "url": "https://kit.com/pricing",
+      "shot": "pricing-shots/2026-12-25/kit.jpg",
+      "drzeloPredtim": 3
+    },
+    {
+      "key": "cleverreach",
+      "url": "https://www.cleverreach.com/en/prices/",
+      "shot": "pricing-shots/2026-12-25/cleverreach.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "clipsan",
-      "url": "https://www.clipsan.com/cenik",
-      "shot": "pricing-shots/2026-12-24/clipsan.jpg",
+      "key": "rapidmail",
+      "url": "https://www.rapidmail.de/preise",
+      "shot": "pricing-shots/2026-12-25/rapidmail.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/pricing",
-      "shot": "pricing-shots/2026-12-24/mailerlite.jpg",
-      "drzeloPredtim": 6
-    },
-    {
-      "key": "constantcontact",
-      "url": "https://www.constantcontact.com/pricing",
-      "shot": "pricing-shots/2026-12-24/constantcontact.jpg",
+      "key": "expertsender",
+      "url": "https://www.expertsender.com/pricing/",
+      "shot": "pricing-shots/2026-12-25/expertsender.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "moosend",
-      "url": "https://moosend.com/pricing/",
-      "shot": "pricing-shots/2026-12-24/moosend.jpg",
-      "drzeloPredtim": 1
+      "key": "sessy",
+      "url": "https://sessy.do/pricing",
+      "shot": "pricing-shots/2026-12-25/sessy.jpg",
+      "drzeloPredtim": 0
     }
   ],
   "errors": []
