@@ -1,48 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:42:41.925Z",
+  "generatedAt": "2026-12-28T04:46:31.049Z",
   "checked": [
-    {
-      "key": "sender",
-      "url": "https://www.sender.net/pricing/",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$6.30",
-        "$108",
-        "$75.60",
-        "$15",
-        "$10.50",
-        "$180",
-        "$126",
-        "$10",
-        "$0.015",
-        "$29",
-        "$5.80"
-      ],
-      "shot": "pricing-shots/2026-12-25/sender.jpg"
-    },
-    {
-      "key": "emailoctopus",
-      "url": "https://emailoctopus.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$12"
-      ],
-      "shot": "pricing-shots/2026-12-25/emailoctopus.jpg"
-    },
-    {
-      "key": "mailjet",
-      "url": "https://www.mailjet.com/pricing/",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$8.10",
-        "$17.10",
-        "$26.10"
-      ],
-      "shot": "pricing-shots/2026-12-25/mailjet.jpg"
-    },
     {
       "key": "flodesk",
       "url": "https://flodesk.com/pricing",
@@ -66,7 +24,7 @@
         "$15",
         "$18"
       ],
-      "shot": "pricing-shots/2026-12-25/flodesk.jpg"
+      "shot": "pricing-shots/2026-12-28/flodesk.jpg"
     },
     {
       "key": "loops",
@@ -76,7 +34,7 @@
       "prices": [
         "$49"
       ],
-      "shot": "pricing-shots/2026-12-25/loops.jpg"
+      "shot": "pricing-shots/2026-12-28/loops.jpg"
     },
     {
       "key": "beehiiv",
@@ -88,7 +46,7 @@
         "$39",
         "$95"
       ],
-      "shot": "pricing-shots/2026-12-25/beehiiv.jpg"
+      "shot": "pricing-shots/2026-12-28/beehiiv.jpg"
     },
     {
       "key": "kit",
@@ -96,7 +54,7 @@
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-25/kit.jpg"
+      "shot": "pricing-shots/2026-12-28/kit.jpg"
     },
     {
       "key": "resend",
@@ -111,7 +69,7 @@
         "$30",
         "$150"
       ],
-      "shot": "pricing-shots/2026-12-25/resend.jpg"
+      "shot": "pricing-shots/2026-12-28/resend.jpg"
     },
     {
       "key": "cleverreach",
@@ -119,7 +77,7 @@
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-25/cleverreach.jpg"
+      "shot": "pricing-shots/2026-12-28/cleverreach.jpg"
     },
     {
       "key": "rapidmail",
@@ -127,7 +85,7 @@
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-25/rapidmail.jpg"
+      "shot": "pricing-shots/2026-12-28/rapidmail.jpg"
     },
     {
       "key": "expertsender",
@@ -135,7 +93,7 @@
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-25/expertsender.jpg"
+      "shot": "pricing-shots/2026-12-28/expertsender.jpg"
     },
     {
       "key": "sessy",
@@ -143,7 +101,35 @@
       "own": false,
       "cz": false,
       "prices": [],
-      "shot": "pricing-shots/2026-12-25/sessy.jpg"
+      "shot": "pricing-shots/2026-12-28/sessy.jpg"
+    },
+    {
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/cenik/",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-28/smartemailing.jpg"
+    },
+    {
+      "key": "boldem",
+      "url": "https://www.boldem.cz/cenik/",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-28/boldem.jpg"
+    },
+    {
+      "key": "leadhub",
+      "url": "https://www.leadhub.co/cenik",
+      "own": false,
+      "cz": true,
+      "prices": [
+        "216 Kč",
+        "0,80 Kč",
+        "1,10 Kč"
+      ],
+      "shot": "pricing-shots/2026-12-28/leadhub.jpg"
     },
     {
       "key": "nas-web",
@@ -187,7 +173,7 @@
         "3,00 Kč",
         "5,40 Kč"
       ],
-      "shot": "pricing-shots/2026-12-25/nas-web.jpg"
+      "shot": "pricing-shots/2026-12-28/nas-web.jpg"
     }
   ],
   "changes": [],
@@ -195,31 +181,43 @@
     {
       "key": "kit",
       "url": "https://kit.com/pricing",
-      "shot": "pricing-shots/2026-12-25/kit.jpg",
+      "shot": "pricing-shots/2026-12-28/kit.jpg",
       "drzeloPredtim": 3
     },
     {
       "key": "cleverreach",
       "url": "https://www.cleverreach.com/en/prices/",
-      "shot": "pricing-shots/2026-12-25/cleverreach.jpg",
+      "shot": "pricing-shots/2026-12-28/cleverreach.jpg",
       "drzeloPredtim": 0
     },
     {
       "key": "rapidmail",
       "url": "https://www.rapidmail.de/preise",
-      "shot": "pricing-shots/2026-12-25/rapidmail.jpg",
+      "shot": "pricing-shots/2026-12-28/rapidmail.jpg",
       "drzeloPredtim": 0
     },
     {
       "key": "expertsender",
       "url": "https://www.expertsender.com/pricing/",
-      "shot": "pricing-shots/2026-12-25/expertsender.jpg",
+      "shot": "pricing-shots/2026-12-28/expertsender.jpg",
       "drzeloPredtim": 0
     },
     {
       "key": "sessy",
       "url": "https://sessy.do/pricing",
-      "shot": "pricing-shots/2026-12-25/sessy.jpg",
+      "shot": "pricing-shots/2026-12-28/sessy.jpg",
+      "drzeloPredtim": 0
+    },
+    {
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/cenik/",
+      "shot": "pricing-shots/2026-12-28/smartemailing.jpg",
+      "drzeloPredtim": 0
+    },
+    {
+      "key": "boldem",
+      "url": "https://www.boldem.cz/cenik/",
+      "shot": "pricing-shots/2026-12-28/boldem.jpg",
       "drzeloPredtim": 0
     }
   ],
