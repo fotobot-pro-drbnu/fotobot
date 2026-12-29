@@ -382,13 +382,16 @@
     "https://reallygoodemails.com/emails/did-you-go-to-new-york-city",
     "https://reallygoodemails.com/emails/workclaw-ai-team-waitlist-onboarding",
     "https://reallygoodemails.com/emails/jo-malone-london-welcome-first-order",
-    "https://reallygoodemails.com/emails/replit-first-task-onboarding"
+    "https://reallygoodemails.com/emails/replit-first-task-onboarding",
+    "https://reallygoodemails.com/emails/joni-giving-tuesday-advocacy-sale",
+    "https://reallygoodemails.com/emails/marriott-bonvoy-fall-road-trip",
+    "https://reallygoodemails.com/emails/goodrx-gold-membership-savings"
   ],
   "catalogs": {
     "rge-cart": {
       "fails": 0,
-      "date": "2026-12-24",
-      "odkazu": 50
+      "date": "2026-12-29",
+      "odkazu": 150
     },
     "emaillove-newsletter": {
       "fails": 1,
@@ -400,8 +403,8 @@
     },
     "rge-transactional": {
       "fails": 0,
-      "date": "2026-12-25",
-      "odkazu": 50
+      "date": "2026-12-29",
+      "odkazu": 100
     },
     "rge-announcement": {
       "fails": 0,
@@ -425,8 +428,8 @@
     },
     "rge-promo": {
       "fails": 0,
-      "date": "2026-12-24",
-      "odkazu": 50
+      "date": "2026-12-29",
+      "odkazu": 100
     }
   },
   "archives": {
@@ -633,14 +636,14 @@
     "boldem": {
       "working": "https://www.boldem.cz/resources/newsletter",
       "fails": {
-        "https://www.boldem.cz/newsletter": 2,
-        "https://www.boldem.cz/newsletter-archive": 2,
-        "https://www.boldem.cz/emails": 2,
-        "https://www.boldem.cz/email-archive": 2,
-        "https://www.boldem.cz/resources/newsletter": 1,
-        "https://www.boldem.cz/blog/newsletter": 1,
-        "https://boldem.beehiiv.com/archive": 1,
-        "https://boldem.substack.com/archive": 1
+        "https://www.boldem.cz/newsletter": 3,
+        "https://www.boldem.cz/newsletter-archive": 3,
+        "https://www.boldem.cz/emails": 3,
+        "https://www.boldem.cz/email-archive": 3,
+        "https://www.boldem.cz/resources/newsletter": 2,
+        "https://www.boldem.cz/blog/newsletter": 2,
+        "https://boldem.beehiiv.com/archive": 2,
+        "https://boldem.substack.com/archive": 2
       }
     },
     "mailchimp": {

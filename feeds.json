@@ -1,12 +1,92 @@
 {
-  "generatedAt": "2026-12-28T04:40:47.749Z",
+  "generatedAt": "2026-12-29T04:42:29.838Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 6,
+      "count": 12,
       "items": [
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Nová vánoční pohádka ČT o&#160;Krakonošovi dodatečně nabrala 650.000 diváků",
+          "url": "https://www.mediar.cz/nova-vanocni-pohadka-ct-o-krakonosovi-dodatecne-nabrala-650-000-divaku/",
+          "date": "Mon, 28 Dec 2026 20:00:14 +0000",
+          "ts": 1798488014000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Rada ČTK vyzvala ředitele Kábeleho, aby bez souhlasu nezasahoval do záznamu z jednání",
+          "url": "https://www.mediaguru.cz/rada-ctk-vyzvala-reditele-kabeleho-aby-bez-souhlasu-nezasahoval-do-zaznamu-z-jednani",
+          "date": "Mon, 28 Dec 2026 16:50:00 +0100",
+          "ts": 1798473000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Vánoční vysílání ovládla ČT, kanál ČT1 měl na Štědrý den svůj rekordní podíl",
+          "url": "https://www.mediaguru.cz/vanocni-vysilani-ovladla-ct-kanal-ct1-mel-na-stedry-den-rekordni-podil",
+          "date": "Mon, 28 Dec 2026 15:10:00 +0100",
+          "ts": 1798467000000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "ČT uvede minisérii Svoboda o&#160;propuštěném vrahovi a&#160;odpovědnosti médií",
+          "url": "https://www.mediar.cz/ct-uvede-miniserii-svoboda-o-propustenem-vrahovi-a-odpovednosti-medii/",
+          "date": "Mon, 28 Dec 2026 13:25:27 +0000",
+          "ts": 1798464327000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Česká televize uvede v novém roce minisérii Svoboda",
+          "url": "https://www.mediaguru.cz/ceska-televize-uvede-v-novem-roce-miniserii-svoboda",
+          "date": "Mon, 28 Dec 2026 10:40:00 +0100",
+          "ts": 1798450800000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Oneplay od února zdraží až o&#160;80 Kč měsíčně a&#160;přidá nový tarif s&#160;reklamou",
+          "url": "https://www.mediar.cz/oneplay-od-unora-zdrazi-az-o-80-kc-mesicne-a-prida-novy-tarif-s-reklamou/",
+          "date": "Mon, 28 Dec 2026 09:20:58 +0000",
+          "ts": 1798449658000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Nedělní povánoční den vyzněl nejlépe pro Tajemství staré bambitky",
+          "url": "https://www.mediaguru.cz/nedelni-povanocni-den-vyznel-nejlepe-pro-tajemstvi-stare-bambitky",
+          "date": "Mon, 28 Dec 2026 10:20:00 +0100",
+          "ts": 1798449600000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Majitel stanic skupiny Prima obměnil vlastníka majoritního podílu",
+          "url": "https://www.mediaguru.cz/majitel-stanic-skupiny-prima-obmenil-vlastnika-majoritniho-podilu",
+          "date": "Mon, 28 Dec 2026 09:35:00 +0100",
+          "ts": 1798446900000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Oneplay od února zdraží předplatné. Zavede také nový tarif s reklamou",
+          "url": "https://www.mediaguru.cz/oneplay-od-unora-zdrazi-predplatne-zavede-take-novy-tarif-s-reklamou",
+          "date": "Mon, 28 Dec 2026 09:10:00 +0100",
+          "ts": 1798445400000
+        },
+        {
+          "source": "mediar",
+          "name": "Médiář",
+          "title": "Oktagon plánuje na rok 2027 až dvacet turnajů, všechny půjdou na Prima+",
+          "url": "https://www.mediar.cz/oktagon-planuje-na-rok-2027-az-dvacet-turnaju-vsechny-pujdou-na-prima-plus/",
+          "date": "Mon, 28 Dec 2026 04:55:38 +0000",
+          "ts": 1798433738000
+        },
         {
           "source": "mediaguru",
           "name": "MediaGuru",
@@ -22,38 +102,6 @@
           "url": "https://www.mediaguru.cz/na-stepana-zvitezila-filmova-komedie-jak-dostat-tatinka-do-polepsovny",
           "date": "Sun, 27 Dec 2026 10:05:00 +0100",
           "ts": 1798362300000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Začíná juniorské mistrovství světa v&#160;hokeji. Obhajobu českého stříbra vysílá ČT Sport",
-          "url": "https://www.mediar.cz/zacina-juniorske-mistrovstvi-sveta-v-hokeji-obhajobu-ceskeho-stribra-vysila-ct-sport/",
-          "date": "Sat, 26 Dec 2026 17:15:27 +0000",
-          "ts": 1798305327000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Sesterská stanice Novy skoupila v&#160;Chorvatsku kompletní Evropskou a&#160;Konferenční ligu UEFA",
-          "url": "https://www.mediar.cz/sesterska-stanice-novy-skoupila-v-chorvatsku-kompletni-evropskou-a-konferencni-ligu-uefa/",
-          "date": "Sat, 26 Dec 2026 15:21:55 +0000",
-          "ts": 1798298515000
-        },
-        {
-          "source": "mediar",
-          "name": "Médiář",
-          "title": "Pohádku Anděl Páně 2 na Boží hod sledovalo jeden a&#160;půl milionu diváků",
-          "url": "https://www.mediar.cz/pohadku-andel-pane-2-na-bozi-hod-sledovalo-jeden-a-pul-milionu-divaku/",
-          "date": "Sat, 26 Dec 2026 10:20:27 +0000",
-          "ts": 1798280427000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Pořadem na první svátek vánoční se stala pohádka Anděl Páně 2",
-          "url": "https://www.mediaguru.cz/poradem-na-prvni-svatek-vanocni-se-stala-pohadka-andel-pane-2",
-          "date": "Sat, 26 Dec 2026 10:05:00 +0100",
-          "ts": 1798275900000
         }
       ]
     },
@@ -78,8 +126,72 @@
     "cz-design": {
       "label": "Český design a byznys",
       "oknoHodin": 48,
-      "count": 23,
+      "count": 22,
       "items": [
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Hru o zanedbané poliklinice mu pomáhala dělat AI. I tak v Praze získala cenu a hrálo ji už přes sto tisíc lidí",
+          "url": "https://cc.cz/hru-o-zanedbane-poliklinice-mu-pomahala-delat-ai-i-tak-v-praze-ziskala-cenu-a-hralo-ji-uz-pres-sto-tisic-lidi/",
+          "date": "Mon, 28 Dec 2026 15:23:27 +0000",
+          "ts": 1798471407000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Na Žižkově se chystá nový Lokál. Ambiente potvrdilo, že bude na místě známé pivnice U Sadu",
+          "url": "https://cc.cz/na-zizkove-se-chysta-novy-lokal-ambiente-potvrdilo-ze-bude-na-miste-zname-pivnice-u-sadu/",
+          "date": "Mon, 28 Dec 2026 13:49:27 +0000",
+          "ts": 1798465767000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Restaurace byly u EET první už před deseti lety. Teď se evidence vrací, tentokrát bez účtenek a s kartami",
+          "url": "https://cc.cz/restaurace-byly-u-eet-prvni-uz-pred-deseti-lety-ted-se-evidence-vraci-tentokrat-bez-uctenek-a-s-kartami/",
+          "date": "Mon, 28 Dec 2026 13:00:28 +0000",
+          "ts": 1798462828000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Za deset let vyrostli z 50 milionů na 1,8 miliardy. Českou firmu teď za stamiliony kupují Izraelci",
+          "url": "https://cc.cz/za-deset-let-vyrostli-z-50-milionu-na-18-miliardy-ceskou-firmu-ted-za-stamiliony-kupuji-izraelci/",
+          "date": "Mon, 28 Dec 2026 11:30:45 +0000",
+          "ts": 1798457445000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Dobyli v nich severní pól, dnes udělají parádu i vám. Jak z obyčejných sněhulí vznikl miliardový byznys",
+          "url": "https://cc.cz/dobyli-v-nich-severni-pol-dnes-udelaji-paradu-i-vam-jak-z-obycejnych-snehuli-vznikl-miliardovy-byznys/",
+          "date": "Mon, 28 Dec 2026 10:02:23 +0000",
+          "ts": 1798452143000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "280 dní práce v jednom půllitru. Plzeňský Prazdroj vysílal tři čtvrtě roku přímý přenos z polí i z varny",
+          "url": "https://cc.cz/280-dni-prace-v-jednom-pullitru-plzensky-prazdroj-vysilal-tri-ctvrte-roku-primy-prenos-z-poli-i-z-varny/",
+          "date": "Mon, 28 Dec 2026 08:36:55 +0000",
+          "ts": 1798447015000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Obří sázka Primy na sport. Oktagon má přivést desítky tisíc lidí, pak přijde souboj s Oneplay o hokej",
+          "url": "https://cc.cz/obri-sazka-primy-na-sport-oktagon-ma-privest-desitky-tisic-lidi-pak-prijde-souboj-s-oneplay-o-hokej/",
+          "date": "Mon, 28 Dec 2026 05:14:46 +0000",
+          "ts": 1798434886000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Studovala teologii a dělala pro TOP 09, před čtyřicítkou přešla do IT. Teď řídí tržiště se 115 tisíci agentů",
+          "url": "https://cc.cz/studovala-teologii-a-delala-pro-top-09-pred-ctyricitkou-presla-do-it-ted-ridi-trziste-se-115-tisici-agentu/",
+          "date": "Mon, 28 Dec 2026 05:12:34 +0000",
+          "ts": 1798434754000
+        },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
@@ -95,78 +207,6 @@
           "url": "https://cc.cz/spoluzakladal-signal-festival-dnes-miri-k-zakazkam-za-ctvrt-miliardy-a-promenuje-ceska-i-svetova-muzea/",
           "date": "Sun, 27 Dec 2026 15:05:55 +0000",
           "ts": 1798383955000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Odešli ze školy a zbohatli díky AI. Kdo jsou nejmladší miliardáři, kterým není ani třicet let?",
-          "url": "https://cc.cz/odesli-ze-skoly-a-zbohatli-diky-ai-kdo-jsou-nejmladsi-miliardari-kterym-neni-ani-tricet-let/",
-          "date": "Sun, 27 Dec 2026 12:35:08 +0000",
-          "ts": 1798374908000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "O jejich víno byl zájem i v Japonsku, radši ale ubrali. Manželé teď na Moravě chystají vlastní mlékárnu",
-          "url": "https://cc.cz/o-jejich-vino-byl-zajem-i-v-japonsku-radsi-ale-ubrali-manzele-ted-na-morave-chystaji-vlastni-mlekarnu/",
-          "date": "Sun, 27 Dec 2026 09:34:24 +0000",
-          "ts": 1798364064000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "AI hvězdě, která předběhla i ChatGPT, se svěřovaly miliony lidí. Jejich intimní chaty skončily v dražbě",
-          "url": "https://cc.cz/ai-hvezde-ktera-predbehla-i-chatgpt-se-sverovaly-miliony-lidi-jejich-intimni-chaty-skoncily-v-drazbe/",
-          "date": "Sun, 27 Dec 2026 06:10:36 +0000",
-          "ts": 1798351836000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Víte co? Průměrnému Čechovi je jeho zdraví ukradené. Své tělo neřeší, dokud neselže, říká Tomáš Šebek",
-          "url": "https://cc.cz/vite-co-prumernemu-cechovi-je-zdravi-ukradene-sve-telo-neresi-dokud-neselze-rika-sebek/",
-          "date": "Sun, 27 Dec 2026 06:08:19 +0000",
-          "ts": 1798351699000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Mezi nejlepší hry roku 2026 se probojovalo i jedno české překvapení. Pocta fantasy legendám našeho mládí",
-          "url": "https://cc.cz/tohle-jsou-nejlepsi-hry-roku-2026-do-nasi-top-5-se-dostala-i-ceska-pocta-starym-legendam/",
-          "date": "Sat, 26 Dec 2026 16:46:11 +0000",
-          "ts": 1798303571000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Začínal jako samouk na Discordu, parťák prodal firmu Snapu. Společně vybudovali startup s hodnotou 350 miliard",
-          "url": "https://cc.cz/zacinal-jako-samouk-na-discordu-partak-prodal-firmu-snapu-spolecne-vybudovali-startup-s-hodnotou-350-miliard/",
-          "date": "Sat, 26 Dec 2026 14:57:53 +0000",
-          "ts": 1798297073000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Dům široký čtyři metry už rodině nestačil. Tak jí česko-vietnamské studio navrhlo ještě užší přístavbu",
-          "url": "https://cc.cz/dum-siroky-ctyri-metry-uz-rodine-nestacil-tak-ji-cesko-vietnamske-studio-navrhlo-jeste-uzsi-pristavbu/",
-          "date": "Sat, 26 Dec 2026 12:46:20 +0000",
-          "ts": 1798289180000
-        },
-        {
-          "source": "fontsinuse",
-          "name": "Fonts In Use — staff picks",
-          "title": "“Das Problem” card",
-          "url": "https://fontsinuse.com/uses/82380/das-problem-card",
-          "date": "Sat, 26 Dec 2026 12:01:28 +0000",
-          "ts": 1798286488000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Můžou mít výhled na louku i v podzemí. Jak to vypadá, když se miliardáři chystají schovat před apokalypsou",
-          "url": "https://cc.cz/muzou-mit-vyhled-na-louku-i-v-podzemi-jak-to-vypada-kdyz-se-miliardari-chystaji-schovat-pred-apokalypsou/",
-          "date": "Sat, 26 Dec 2026 10:15:58 +0000",
-          "ts": 1798280158000
         },
         {
           "source": "font-cz",
@@ -199,14 +239,30 @@
           "url": "http://www.font.cz/ostatni/font-210-se-jiz-tiskne.html",
           "date": "",
           "ts": null
+        },
+        {
+          "source": "font-cz",
+          "name": "Font.cz",
+          "title": "Dárky z Fontshopu",
+          "url": "http://www.font.cz/ostatni/darky-z-fontshopu.html",
+          "date": "",
+          "ts": null
         }
       ]
     },
     "changelogy": {
       "label": "Veřejné changelogy (ověřený RSS)",
       "oknoHodin": 336,
-      "count": 21,
+      "count": 19,
       "items": [
+        {
+          "source": "chl-ecomail",
+          "name": "Ecomail changelog (náš)",
+          "title": "[Vylepšení] Tento týden bez změn viditelných pro klienty",
+          "url": "https://ecomail.cz/changelog/tydenni-vydani-bez-zmen/",
+          "date": "Mon, 28 Dec 2026 09:00:00 GMT",
+          "ts": 1798448400000
+        },
         {
           "source": "chl-kit",
           "name": "Kit changelog",
@@ -350,30 +406,6 @@
           "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
           "date": "Tue, 15 Dec 2026 09:00:00 GMT",
           "ts": 1797325200000
-        },
-        {
-          "source": "chl-kit",
-          "name": "Kit changelog",
-          "title": "Build your landing pages mobile-first",
-          "url": "https://kit.updates.page/changelog/EQKCyN-build-your-landing-pages-mobile-first",
-          "date": "Mon, 14 Dec 2026 19:24:46 +0000",
-          "ts": 1797276286000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Shopify: tracking funguje i u vlastní domény",
-          "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
-          "date": "Mon, 14 Dec 2026 09:00:00 GMT",
-          "ts": 1797238800000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Novinka] API: založení a nahrazení automatizace",
-          "url": "https://ecomail.cz/changelog/multijazycne-sablony-api-automatizace-atribuce/",
-          "date": "Mon, 14 Dec 2026 09:00:00 GMT",
-          "ts": 1797238800000
         }
       ]
     }
@@ -386,63 +418,73 @@
     {
       "key": "mam",
       "name": "Marketing & Media",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "designweek",
       "name": "Design Week",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "creativereview",
       "name": "Creative Review",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "martech",
       "name": "MarTech",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "mailerlite",
       "name": "MailerLite",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "constantcontact",
       "name": "Constant Contact",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "kit",
       "name": "Kit",
-      "status": 403,
-      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-28"
+      "status": 403
     },
     {
       "key": "dotdigital",
       "name": "Dotdigital",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "netcore",
       "name": "Netcore",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "czechdesign-graficky",
       "name": "CzechDesign — grafický design",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "czechdesign-sklizen",
       "name": "CzechDesign — grafická sklizeň",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     },
     {
       "key": "printmag",
       "name": "PRINT Magazine",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2026-12-31"
     }
   ],
   "failed": [

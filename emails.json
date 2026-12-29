@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-28T04:47:50.501Z",
+  "generatedAt": "2026-12-29T04:45:39.986Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/workclaw-ai-team-waitlist-onboarding",
-      "title": "You have an AI team... for your team! from Workclaw - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-28/inspirace--rge-onboarding-1.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/joni-giving-tuesday-advocacy-sale",
+      "title": "2 minutes. One email. Real change. from joni - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-29/inspirace--rge-promo-1.jpg"
     },
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/jo-malone-london-welcome-first-order",
-      "title": "Open the door to a warm welcome from Jo Malone - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-28/inspirace--rge-onboarding-2.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/marriott-bonvoy-fall-road-trip",
+      "title": "Matt, Good Company Makes for a Great Road Trip from Marriott - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-29/inspirace--rge-promo-2.jpg"
     },
     {
-      "katalog": "rge-onboarding",
-      "url": "https://reallygoodemails.com/emails/replit-first-task-onboarding",
-      "title": "Make one everyday task easier from Replit - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-28/inspirace--rge-onboarding-3.jpg"
+      "katalog": "rge-promo",
+      "url": "https://reallygoodemails.com/emails/goodrx-gold-membership-savings",
+      "title": "Affordable, convenient healthcare on your schedule from GoodRx - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-29/inspirace--rge-promo-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
-      "odkazu": 50
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
+      "odkazu": 100
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
-      "odkazu": 50
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
+      "odkazu": 150
     },
     {
-      "key": "rge-welcome",
-      "name": "Really Good Emails — welcome",
-      "url": "https://reallygoodemails.com/categories/welcome",
-      "odkazu": 50
+      "key": "rge-transactional",
+      "name": "Really Good Emails — transakční",
+      "url": "https://reallygoodemails.com/categories/transactional",
+      "odkazu": 100
     }
   ],
   "archivy": [
     {
-      "znacka": "Flodesk",
-      "key": "flodesk",
-      "url": "https://flodesk.com/emails",
-      "title": "Flodesk Email Marketing | Templates, Automations & Analytics",
-      "shot": "emails/2026-12-28/flodesk--archiv.jpg"
+      "znacka": "SmartEmailing",
+      "key": "smartemailing",
+      "url": "https://www.smartemailing.cz/newsletter",
+      "title": "E-mail marketing pro firmy | SmartEmailing",
+      "shot": "emails/2026-12-29/smartemailing--archiv.jpg"
     },
     {
-      "znacka": "Customer.io",
-      "key": "customerio",
-      "url": "https://customer.io/blog/newsletter",
-      "title": "Learn with Customer.io",
-      "shot": "emails/2026-12-28/customerio--archiv.jpg"
+      "znacka": "Targito",
+      "key": "targito",
+      "url": "https://www.targito.com/newsletter",
+      "title": "Newsletter - Targito",
+      "shot": "emails/2026-12-29/targito--archiv.jpg"
     }
   ],
   "poznamky": []

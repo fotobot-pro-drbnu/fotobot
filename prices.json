@@ -1,135 +1,151 @@
 {
-  "generatedAt": "2026-12-28T04:46:31.049Z",
+  "generatedAt": "2026-12-29T04:43:43.374Z",
   "checked": [
     {
-      "key": "flodesk",
-      "url": "https://flodesk.com/pricing",
+      "key": "targito",
+      "url": "https://www.targito.com/cenik/",
       "own": false,
-      "cz": false,
+      "cz": true,
       "prices": [
-        "$ 46 38",
-        "$ 99 79",
-        "$183",
-        "$38",
-        "$221",
-        "$79",
-        "$327",
-        "$28",
-        "$36",
-        "$26",
-        "$87",
-        "$32",
-        "$30",
-        "$55",
-        "$15",
-        "$18"
+        "1 600 Kč",
+        "1 500 Kč",
+        "6 900 Kč"
       ],
-      "shot": "pricing-shots/2026-12-28/flodesk.jpg"
+      "shot": "pricing-shots/2026-12-29/targito.jpg"
     },
     {
-      "key": "loops",
-      "url": "https://loops.so/pricing",
+      "key": "emailkampane",
+      "url": "https://www.emailkampane.cz/cenik/",
       "own": false,
-      "cz": false,
+      "cz": true,
       "prices": [
-        "$49"
+        "2 376 Kč",
+        "790 Kč",
+        "956 Kč"
       ],
-      "shot": "pricing-shots/2026-12-28/loops.jpg"
+      "shot": "pricing-shots/2026-12-29/emailkampane.jpg"
     },
     {
-      "key": "beehiiv",
-      "url": "https://www.beehiiv.com/pricing",
+      "key": "emailmachine",
+      "url": "https://www.emailmachine.cz/cenik/",
       "own": false,
-      "cz": false,
+      "cz": true,
       "prices": [
-        "$49",
-        "$39",
-        "$95"
+        "490 Kč",
+        "5 880 Kč"
       ],
-      "shot": "pricing-shots/2026-12-28/beehiiv.jpg"
+      "shot": "pricing-shots/2026-12-29/emailmachine.jpg"
     },
     {
-      "key": "kit",
-      "url": "https://kit.com/pricing",
+      "key": "smartmailer",
+      "url": "https://www.smartmailer.cz/cenik",
       "own": false,
-      "cz": false,
+      "cz": true,
       "prices": [],
-      "shot": "pricing-shots/2026-12-28/kit.jpg"
+      "shot": "pricing-shots/2026-12-29/smartmailer.jpg"
     },
     {
-      "key": "resend",
-      "url": "https://resend.com/pricing",
+      "key": "intelimail",
+      "url": "https://www.intelimail.sk/cennik",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-29/intelimail.jpg"
+    },
+    {
+      "key": "quanda",
+      "url": "https://www.quanda.cz/cenik",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-29/quanda.jpg"
+    },
+    {
+      "key": "mailkit",
+      "url": "https://www.mailkit.com/cz/cenik",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-29/mailkit.jpg"
+    },
+    {
+      "key": "clipsan",
+      "url": "https://www.clipsan.com/cenik",
+      "own": false,
+      "cz": true,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-29/clipsan.jpg"
+    },
+    {
+      "key": "mailchimp",
+      "url": "https://mailchimp.com/pricing/marketing/",
       "own": false,
       "cz": false,
       "prices": [
         "$20",
-        "$0.90",
-        "$90",
-        "$0.0015",
-        "$30",
-        "$150"
+        "$ 350",
+        "$299"
       ],
-      "shot": "pricing-shots/2026-12-28/resend.jpg"
+      "shot": "pricing-shots/2026-12-29/mailchimp.jpg"
     },
     {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/prices/",
+      "key": "klaviyo",
+      "url": "https://www.klaviyo.com/pricing",
       "own": false,
       "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/cleverreach.jpg"
-    },
-    {
-      "key": "rapidmail",
-      "url": "https://www.rapidmail.de/preise",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/rapidmail.jpg"
-    },
-    {
-      "key": "expertsender",
-      "url": "https://www.expertsender.com/pricing/",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/expertsender.jpg"
-    },
-    {
-      "key": "sessy",
-      "url": "https://sessy.do/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/sessy.jpg"
-    },
-    {
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/smartemailing.jpg"
-    },
-    {
-      "key": "boldem",
-      "url": "https://www.boldem.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-28/boldem.jpg"
-    },
-    {
-      "key": "leadhub",
-      "url": "https://www.leadhub.co/cenik",
-      "own": false,
-      "cz": true,
       "prices": [
-        "216 Kč",
-        "0,80 Kč",
-        "1,10 Kč"
+        "$10",
+        "$20",
+        "$25",
+        "$10.88",
+        "$0.011",
+        "$15.00",
+        "$50",
+        "$20 2",
+        "$100 10",
+        "$1,000 100",
+        "$40",
+        "$100",
+        "$500",
+        "$1,800"
       ],
-      "shot": "pricing-shots/2026-12-28/leadhub.jpg"
+      "shot": "pricing-shots/2026-12-29/klaviyo.jpg"
+    },
+    {
+      "key": "brevo",
+      "url": "https://www.brevo.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$8 .08",
+        "$10.80",
+        "$27.92",
+        "$18",
+        "$16 .17",
+        "$499",
+        "$449 .08",
+        "$58.50",
+        "$2,499",
+        "$0.00",
+        "$8.08",
+        "$9.00"
+      ],
+      "shot": "pricing-shots/2026-12-29/brevo.jpg"
+    },
+    {
+      "key": "mailerlite",
+      "url": "https://www.mailerlite.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$10.80",
+        "$22.50",
+        "$25",
+        "$270.00",
+        "$12",
+        "$129.60"
+      ],
+      "shot": "pricing-shots/2026-12-29/mailerlite.jpg"
     },
     {
       "key": "nas-web",
@@ -173,51 +189,108 @@
         "3,00 Kč",
         "5,40 Kč"
       ],
-      "shot": "pricing-shots/2026-12-28/nas-web.jpg"
+      "shot": "pricing-shots/2026-12-29/nas-web.jpg"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "key": "mailchimp",
+      "url": "https://mailchimp.com/pricing/marketing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$20",
+        "$ 350",
+        "$299"
+      ],
+      "shot": "pricing-shots/2026-12-29/mailchimp.jpg",
+      "added": [
+        "$ 350"
+      ],
+      "removed": [
+        "$ 297 50",
+        "$297.50",
+        "$350",
+        "$13"
+      ],
+      "since": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "prices": [
+            "$20",
+            "$ 297 50",
+            "$297.50",
+            "$350",
+            "$13",
+            "$299"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "prices": [
+            "$20",
+            "$ 297 50",
+            "$297.50",
+            "$350",
+            "$13",
+            "$299"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "prices": [
+            "$20",
+            "$ 297 50",
+            "$297.50",
+            "$350",
+            "$13",
+            "$299"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "prices": [
+            "$20",
+            "$ 297 50",
+            "$297.50",
+            "$350",
+            "$13",
+            "$299"
+          ]
+        }
+      ]
+    }
+  ],
   "nenacteno": [
     {
-      "key": "kit",
-      "url": "https://kit.com/pricing",
-      "shot": "pricing-shots/2026-12-28/kit.jpg",
-      "drzeloPredtim": 3
-    },
-    {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/prices/",
-      "shot": "pricing-shots/2026-12-28/cleverreach.jpg",
+      "key": "smartmailer",
+      "url": "https://www.smartmailer.cz/cenik",
+      "shot": "pricing-shots/2026-12-29/smartmailer.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "rapidmail",
-      "url": "https://www.rapidmail.de/preise",
-      "shot": "pricing-shots/2026-12-28/rapidmail.jpg",
+      "key": "intelimail",
+      "url": "https://www.intelimail.sk/cennik",
+      "shot": "pricing-shots/2026-12-29/intelimail.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "expertsender",
-      "url": "https://www.expertsender.com/pricing/",
-      "shot": "pricing-shots/2026-12-28/expertsender.jpg",
+      "key": "quanda",
+      "url": "https://www.quanda.cz/cenik",
+      "shot": "pricing-shots/2026-12-29/quanda.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "sessy",
-      "url": "https://sessy.do/pricing",
-      "shot": "pricing-shots/2026-12-28/sessy.jpg",
+      "key": "mailkit",
+      "url": "https://www.mailkit.com/cz/cenik",
+      "shot": "pricing-shots/2026-12-29/mailkit.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/cenik/",
-      "shot": "pricing-shots/2026-12-28/smartemailing.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "boldem",
-      "url": "https://www.boldem.cz/cenik/",
-      "shot": "pricing-shots/2026-12-28/boldem.jpg",
+      "key": "clipsan",
+      "url": "https://www.clipsan.com/cenik",
+      "shot": "pricing-shots/2026-12-29/clipsan.jpg",
       "drzeloPredtim": 0
     }
   ],
