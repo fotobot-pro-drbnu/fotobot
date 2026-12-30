@@ -1,151 +1,175 @@
 {
-  "generatedAt": "2026-12-29T04:43:43.374Z",
+  "generatedAt": "2026-12-30T04:42:08.374Z",
   "checked": [
     {
-      "key": "targito",
-      "url": "https://www.targito.com/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "1 600 Kč",
-        "1 500 Kč",
-        "6 900 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-29/targito.jpg"
-    },
-    {
-      "key": "emailkampane",
-      "url": "https://www.emailkampane.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "2 376 Kč",
-        "790 Kč",
-        "956 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-29/emailkampane.jpg"
-    },
-    {
-      "key": "emailmachine",
-      "url": "https://www.emailmachine.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "490 Kč",
-        "5 880 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-29/emailmachine.jpg"
-    },
-    {
-      "key": "smartmailer",
-      "url": "https://www.smartmailer.cz/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-29/smartmailer.jpg"
-    },
-    {
-      "key": "intelimail",
-      "url": "https://www.intelimail.sk/cennik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-29/intelimail.jpg"
-    },
-    {
-      "key": "quanda",
-      "url": "https://www.quanda.cz/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-29/quanda.jpg"
-    },
-    {
-      "key": "mailkit",
-      "url": "https://www.mailkit.com/cz/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-29/mailkit.jpg"
-    },
-    {
-      "key": "clipsan",
-      "url": "https://www.clipsan.com/cenik",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-29/clipsan.jpg"
-    },
-    {
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/pricing/marketing/",
+      "key": "omnisend",
+      "url": "https://www.omnisend.com/pricing/",
       "own": false,
       "cz": false,
       "prices": [
-        "$20",
-        "$ 350",
-        "$299"
-      ],
-      "shot": "pricing-shots/2026-12-29/mailchimp.jpg"
-    },
-    {
-      "key": "klaviyo",
-      "url": "https://www.klaviyo.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$10",
-        "$20",
-        "$25",
-        "$10.88",
-        "$0.011",
-        "$15.00",
+        "$0.007",
+        "$11.20",
+        "$48.00",
+        "$33.60",
+        "$41.30",
+        "$177.00",
+        "$123.90",
         "$50",
-        "$20 2",
-        "$100 10",
-        "$1,000 100",
-        "$40",
-        "$100",
-        "$500",
-        "$1,800"
+        "$0.0085",
+        "$400",
+        "$79"
       ],
-      "shot": "pricing-shots/2026-12-29/klaviyo.jpg"
+      "shot": "pricing-shots/2026-12-30/omnisend.jpg"
     },
     {
-      "key": "brevo",
-      "url": "https://www.brevo.com/pricing/",
+      "key": "activecampaign",
+      "url": "https://www.activecampaign.com/pricing",
       "own": false,
       "cz": false,
       "prices": [
-        "$8 .08",
-        "$10.80",
-        "$27.92",
-        "$18",
-        "$16 .17",
-        "$499",
-        "$449 .08",
-        "$58.50",
-        "$2,499",
-        "$0.00",
-        "$8.08",
-        "$9.00"
+        "$145",
+        "$79",
+        "$49",
+        "$15"
       ],
-      "shot": "pricing-shots/2026-12-29/brevo.jpg"
+      "shot": "pricing-shots/2026-12-30/activecampaign.jpg"
     },
     {
-      "key": "mailerlite",
-      "url": "https://www.mailerlite.com/pricing",
+      "key": "getresponse",
+      "url": "https://www.getresponse.com/pricing",
       "own": false,
       "cz": false,
       "prices": [
-        "$10.80",
-        "$22.50",
-        "$25",
-        "$270.00",
-        "$12",
-        "$129.60"
+        "$19",
+        "$15.58",
+        "$41",
+        "$59",
+        "$48.38",
+        "$127",
+        "$69",
+        "$56.58",
+        "$149",
+        "$13"
       ],
-      "shot": "pricing-shots/2026-12-29/mailerlite.jpg"
+      "shot": "pricing-shots/2026-12-30/getresponse.jpg"
+    },
+    {
+      "key": "constantcontact",
+      "url": "https://www.constantcontact.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-30/constantcontact.jpg"
+    },
+    {
+      "key": "aweber",
+      "url": "https://www.aweber.com/pricing.htm",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$599",
+        "$79",
+        "$20.00",
+        "$12.50"
+      ],
+      "shot": "pricing-shots/2026-12-30/aweber.jpg"
+    },
+    {
+      "key": "moosend",
+      "url": "https://moosend.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2026-12-30/moosend.jpg"
+    },
+    {
+      "key": "sender",
+      "url": "https://www.sender.net/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$6.30",
+        "$108",
+        "$75.60",
+        "$15",
+        "$10.50",
+        "$180",
+        "$126",
+        "$10",
+        "$0.015",
+        "$29",
+        "$5.80"
+      ],
+      "shot": "pricing-shots/2026-12-30/sender.jpg"
+    },
+    {
+      "key": "emailoctopus",
+      "url": "https://emailoctopus.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$12"
+      ],
+      "shot": "pricing-shots/2026-12-30/emailoctopus.jpg"
+    },
+    {
+      "key": "mailjet",
+      "url": "https://www.mailjet.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$8.10",
+        "$17.10",
+        "$26.10"
+      ],
+      "shot": "pricing-shots/2026-12-30/mailjet.jpg"
+    },
+    {
+      "key": "flodesk",
+      "url": "https://flodesk.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$ 46 38",
+        "$ 99 79",
+        "$183",
+        "$38",
+        "$221",
+        "$79",
+        "$327",
+        "$28",
+        "$36",
+        "$26",
+        "$87",
+        "$32",
+        "$30",
+        "$55",
+        "$15",
+        "$18"
+      ],
+      "shot": "pricing-shots/2026-12-30/flodesk.jpg"
+    },
+    {
+      "key": "loops",
+      "url": "https://loops.so/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$49"
+      ],
+      "shot": "pricing-shots/2026-12-30/loops.jpg"
+    },
+    {
+      "key": "beehiiv",
+      "url": "https://www.beehiiv.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$49",
+        "$39",
+        "$95"
+      ],
+      "shot": "pricing-shots/2026-12-30/beehiiv.jpg"
     },
     {
       "key": "nas-web",
@@ -189,109 +213,22 @@
         "3,00 Kč",
         "5,40 Kč"
       ],
-      "shot": "pricing-shots/2026-12-29/nas-web.jpg"
+      "shot": "pricing-shots/2026-12-30/nas-web.jpg"
     }
   ],
-  "changes": [
-    {
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/pricing/marketing/",
-      "own": false,
-      "cz": false,
-      "prices": [
-        "$20",
-        "$ 350",
-        "$299"
-      ],
-      "shot": "pricing-shots/2026-12-29/mailchimp.jpg",
-      "added": [
-        "$ 350"
-      ],
-      "removed": [
-        "$ 297 50",
-        "$297.50",
-        "$350",
-        "$13"
-      ],
-      "since": "2026-12-24",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "prices": [
-            "$20",
-            "$ 297 50",
-            "$297.50",
-            "$350",
-            "$13",
-            "$299"
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "prices": [
-            "$20",
-            "$ 297 50",
-            "$297.50",
-            "$350",
-            "$13",
-            "$299"
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "prices": [
-            "$20",
-            "$ 297 50",
-            "$297.50",
-            "$350",
-            "$13",
-            "$299"
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "prices": [
-            "$20",
-            "$ 297 50",
-            "$297.50",
-            "$350",
-            "$13",
-            "$299"
-          ]
-        }
-      ]
-    }
-  ],
+  "changes": [],
   "nenacteno": [
     {
-      "key": "smartmailer",
-      "url": "https://www.smartmailer.cz/cenik",
-      "shot": "pricing-shots/2026-12-29/smartmailer.jpg",
+      "key": "constantcontact",
+      "url": "https://www.constantcontact.com/pricing",
+      "shot": "pricing-shots/2026-12-30/constantcontact.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "intelimail",
-      "url": "https://www.intelimail.sk/cennik",
-      "shot": "pricing-shots/2026-12-29/intelimail.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "quanda",
-      "url": "https://www.quanda.cz/cenik",
-      "shot": "pricing-shots/2026-12-29/quanda.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "mailkit",
-      "url": "https://www.mailkit.com/cz/cenik",
-      "shot": "pricing-shots/2026-12-29/mailkit.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "clipsan",
-      "url": "https://www.clipsan.com/cenik",
-      "shot": "pricing-shots/2026-12-29/clipsan.jpg",
-      "drzeloPredtim": 0
+      "key": "moosend",
+      "url": "https://moosend.com/pricing/",
+      "shot": "pricing-shots/2026-12-30/moosend.jpg",
+      "drzeloPredtim": 1
     }
   ],
   "errors": []

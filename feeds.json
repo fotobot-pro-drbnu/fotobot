@@ -1,12 +1,60 @@
 {
-  "generatedAt": "2026-12-29T04:42:29.838Z",
+  "generatedAt": "2026-12-30T04:41:40.410Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 12,
+      "count": 16,
       "items": [
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Jumanji: Velký útěk měl nejúspěšnější start série v českých kinech",
+          "url": "https://www.mediaguru.cz/jumanji-velky-utek-mel-nejuspesnejsi-start-serie-v-ceskych-kinech",
+          "date": "Tue, 29 Dec 2026 21:45:00 +0100",
+          "ts": 1798577100000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Seriálový Harry Potter překonal rekord HBO, první díl viděly desítky milionu diváků",
+          "url": "https://www.mediaguru.cz/serialovy-harry-potter-prekonal-rekord-hbo-prvni-dil-videly-desitky-milionu-divaku",
+          "date": "Tue, 29 Dec 2026 15:55:00 +0100",
+          "ts": 1798556100000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Vyšla kniha Příběh české reklamy v 1. polovině 20. století od Dušana Pavlů",
+          "url": "https://www.mediaguru.cz/vysla-kniha-pribeh-ceske-reklamy-v-1-polovine-20-stoleti-od-dusana-pavlu",
+          "date": "Tue, 29 Dec 2026 11:30:00 +0100",
+          "ts": 1798540200000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Pokračování Tajemství staré bambitky vítězem pondělního dne",
+          "url": "https://www.mediaguru.cz/pokracovani-tajemstvi-stare-bambitky-vitezem-pondelniho-dne",
+          "date": "Tue, 29 Dec 2026 10:00:00 +0100",
+          "ts": 1798534800000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Oktagon 100 startuje na Prima+, úvod turnaje odvysílá zdarma Prima sport",
+          "url": "https://www.mediaguru.cz/oktagon-100-startuje-na-prima-uvod-turnaje-odvysila-zdarma-prima-sport",
+          "date": "Tue, 29 Dec 2026 08:40:00 +0100",
+          "ts": 1798530000000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Hlavní personální změny roku 2026 v médiích, marketingu, PR i agenturách",
+          "url": "https://www.mediaguru.cz/hlavni-personalni-zmeny-roku-2026-v-mediich-marketingu-pr-i-agenturach",
+          "date": "Tue, 29 Dec 2026 08:30:00 +0100",
+          "ts": 1798529400000
+        },
         {
           "source": "mediar",
           "name": "Médiář",
@@ -48,6 +96,14 @@
           "ts": 1798450800000
         },
         {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Majitel stanic skupiny Prima obměnil vlastníka majoritního podílu",
+          "url": "https://www.mediaguru.cz/majitel-stanic-skupiny-prima-obmenil-vlastnika-majoritniho-podilu",
+          "date": "Mon, 28 Dec 2026 10:30:00 +0100",
+          "ts": 1798450200000
+        },
+        {
           "source": "mediar",
           "name": "Médiář",
           "title": "Oneplay od února zdraží až o&#160;80 Kč měsíčně a&#160;přidá nový tarif s&#160;reklamou",
@@ -66,14 +122,6 @@
         {
           "source": "mediaguru",
           "name": "MediaGuru",
-          "title": "Majitel stanic skupiny Prima obměnil vlastníka majoritního podílu",
-          "url": "https://www.mediaguru.cz/majitel-stanic-skupiny-prima-obmenil-vlastnika-majoritniho-podilu",
-          "date": "Mon, 28 Dec 2026 09:35:00 +0100",
-          "ts": 1798446900000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
           "title": "Oneplay od února zdraží předplatné. Zavede také nový tarif s reklamou",
           "url": "https://www.mediaguru.cz/oneplay-od-unora-zdrazi-predplatne-zavede-take-novy-tarif-s-reklamou",
           "date": "Mon, 28 Dec 2026 09:10:00 +0100",
@@ -86,22 +134,6 @@
           "url": "https://www.mediar.cz/oktagon-planuje-na-rok-2027-az-dvacet-turnaju-vsechny-pujdou-na-prima-plus/",
           "date": "Mon, 28 Dec 2026 04:55:38 +0000",
           "ts": 1798433738000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Vánoční reklamní spoty, které se letos líbily",
-          "url": "https://www.mediaguru.cz/vanocni-spoty-ktere-se-letos-libily",
-          "date": "Sun, 27 Dec 2026 15:30:00 +0100",
-          "ts": 1798381800000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Na Štěpána zvítězila filmová komedie Jak dostat tatínka do polepšovny",
-          "url": "https://www.mediaguru.cz/na-stepana-zvitezila-filmova-komedie-jak-dostat-tatinka-do-polepsovny",
-          "date": "Sun, 27 Dec 2026 10:05:00 +0100",
-          "ts": 1798362300000
         }
       ]
     },
@@ -114,20 +146,126 @@
     "obor": {
       "label": "Oborový tisk",
       "oknoHodin": 48,
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "source": "marketingdive",
+          "name": "Marketing Dive",
+          "title": "Sweetgreen steps up customization with celeb-backed marketing",
+          "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+          "date": "Tue, 29 Dec 2026 09:00:00 -0500",
+          "ts": 1798552800000
+        }
+      ]
     },
     "konkurence": {
       "label": "Blogy a newsroomy konkurence",
       "oknoHodin": 48,
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "source": "omnisend",
+          "name": "Omnisend",
+          "title": "Klaviyo vs. Mailchimp: We tested both on Shopify 2027",
+          "url": "https://www.omnisend.com/blog/klaviyo-vs-mailchimp/",
+          "date": "Tue, 29 Dec 2026 07:03:35 +0000",
+          "ts": 1798527815000
+        }
+      ]
     },
     "cz-design": {
       "label": "Český design a byznys",
       "oknoHodin": 48,
-      "count": 22,
+      "count": 24,
       "items": [
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Útočník se o Vánocích vloupal do Googlu. Data lidí podle firmy nezískal, odnesl si ale kód AI Gemini",
+          "url": "https://cc.cz/utocnik-se-o-vanocich-vloupal-do-googlu-data-lidi-podle-firmy-neziskal-odnesl-si-ale-kod-ai-gemini/",
+          "date": "Tue, 29 Dec 2026 18:20:17 +0000",
+          "ts": 1798568417000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Gastroprůvodce po Ostravě. Kde si dát pelmeně podle ruské tchyně, šest omáčkových chodů i belgické vafle?",
+          "url": "https://cc.cz/gastropruvodce-po-ostrave-kde-si-dat-pelmene-podle-ruske-tchyne-sest-omackovych-chodu-i-belgicke-vafle/",
+          "date": "Tue, 29 Dec 2026 15:18:44 +0000",
+          "ts": 1798557524000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Dejte mi klíčky a zítra už nechoďte. Takhle Ambiente na Žižkově o hospodu U Sadu opravdu neprosilo",
+          "url": "https://cc.cz/dejte-mi-klicky-a-zitra-uz-nechodte-takhle-ambiente-na-zizkove-o-hospodu-u-sadu-opravdu-neprosilo/",
+          "date": "Tue, 29 Dec 2026 14:07:03 +0000",
+          "ts": 1798553223000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "EET se vrací na trhy i k osobním odběrům. Pro malé obchodníky to může být impulz pro start vlastního e-shopu",
+          "url": "https://cc.cz/eet-se-vraci-na-trhy-i-k-osobnim-odberum-pro-male-obchodniky-to-muze-byt-impulz-pro-start-vlastniho-e-shopu/",
+          "date": "Tue, 29 Dec 2026 13:05:49 +0000",
+          "ts": 1798549549000
+        },
+        {
+          "source": "fontsinuse",
+          "name": "Fonts In Use — staff picks",
+          "title": "The Mountain Goats at The Fillmore poster series",
+          "url": "https://fontsinuse.com/uses/82104/the-mountain-goats-at-the-fillmore-poster-ser",
+          "date": "Tue, 29 Dec 2026 13:04:46 +0000",
+          "ts": 1798549486000
+        },
+        {
+          "source": "fontsinuse",
+          "name": "Fonts In Use — staff picks",
+          "title": "Edward Scissorhands movie poster and title sequence",
+          "url": "https://fontsinuse.com/uses/82133/edward-scissorhands-movie-poster-and-title-se",
+          "date": "Tue, 29 Dec 2026 11:49:30 +0000",
+          "ts": 1798544970000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Je to spousta peněz, říkal šéf HBO o novém Harrym Potterovi. Sázka za miliardy teď přepsala rekordy",
+          "url": "https://cc.cz/je-to-spousta-penez-rikal-sef-hbo-o-novem-harrym-potterovi-sazka-za-miliardy-ted-prepsala-rekordy/",
+          "date": "Tue, 29 Dec 2026 10:26:03 +0000",
+          "ts": 1798539963000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Zavedeného obchodníka s cennými papíry proměnili v investiční platformu. Dnes spravují 6,5 miliardy korun",
+          "url": "https://cc.cz/zavedeneho-obchodnika-s-cennymi-papiry-promenili-v-investicni-platformu-dnes-spravuji-65-miliardy-korun/",
+          "date": "Tue, 29 Dec 2026 09:09:39 +0000",
+          "ts": 1798535379000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Banky vypínají aplikace, Zásilkovna hlásí únik dat. Co se v Česku děje a mají se lidé útoků hackerů bát?",
+          "url": "https://cc.cz/banky-vypinaji-aplikace-zasilkovna-hlasi-unik-dat-co-se-v-cesku-deje-a-maji-se-lide-utoku-hackeru-bat/",
+          "date": "Tue, 29 Dec 2026 06:28:24 +0000",
+          "ts": 1798525704000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Lékaři jsou extrémně dobře placené sekretářky. Tomáš Šebek investuje do AI, která doktory zbaví byrokracie",
+          "url": "https://cc.cz/lekari-jsou-extremne-dobre-placene-sekretarky-proto-tomas-sebek-investuje-do-ai-ktera-ma-doktory-zbavit-byrokracie/",
+          "date": "Tue, 29 Dec 2026 05:50:33 +0000",
+          "ts": 1798523433000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Možná je za zenitem, ale vidíme potenciál. Jak se parta Čechů pustila do mise nakopnout stagnující portál Rajče",
+          "url": "https://cc.cz/mozna-je-za-zenitem-ale-vidime-potencial-jak-se-parta-cechu-pustila-do-mise-nakopnout-stagnujici-portal-rajce/",
+          "date": "Tue, 29 Dec 2026 05:47:20 +0000",
+          "ts": 1798523240000
+        },
         {
           "source": "czechcrunch",
           "name": "CzechCrunch",
@@ -135,78 +273,6 @@
           "url": "https://cc.cz/hru-o-zanedbane-poliklinice-mu-pomahala-delat-ai-i-tak-v-praze-ziskala-cenu-a-hralo-ji-uz-pres-sto-tisic-lidi/",
           "date": "Mon, 28 Dec 2026 15:23:27 +0000",
           "ts": 1798471407000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Na Žižkově se chystá nový Lokál. Ambiente potvrdilo, že bude na místě známé pivnice U Sadu",
-          "url": "https://cc.cz/na-zizkove-se-chysta-novy-lokal-ambiente-potvrdilo-ze-bude-na-miste-zname-pivnice-u-sadu/",
-          "date": "Mon, 28 Dec 2026 13:49:27 +0000",
-          "ts": 1798465767000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Restaurace byly u EET první už před deseti lety. Teď se evidence vrací, tentokrát bez účtenek a s kartami",
-          "url": "https://cc.cz/restaurace-byly-u-eet-prvni-uz-pred-deseti-lety-ted-se-evidence-vraci-tentokrat-bez-uctenek-a-s-kartami/",
-          "date": "Mon, 28 Dec 2026 13:00:28 +0000",
-          "ts": 1798462828000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Za deset let vyrostli z 50 milionů na 1,8 miliardy. Českou firmu teď za stamiliony kupují Izraelci",
-          "url": "https://cc.cz/za-deset-let-vyrostli-z-50-milionu-na-18-miliardy-ceskou-firmu-ted-za-stamiliony-kupuji-izraelci/",
-          "date": "Mon, 28 Dec 2026 11:30:45 +0000",
-          "ts": 1798457445000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Dobyli v nich severní pól, dnes udělají parádu i vám. Jak z obyčejných sněhulí vznikl miliardový byznys",
-          "url": "https://cc.cz/dobyli-v-nich-severni-pol-dnes-udelaji-paradu-i-vam-jak-z-obycejnych-snehuli-vznikl-miliardovy-byznys/",
-          "date": "Mon, 28 Dec 2026 10:02:23 +0000",
-          "ts": 1798452143000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "280 dní práce v jednom půllitru. Plzeňský Prazdroj vysílal tři čtvrtě roku přímý přenos z polí i z varny",
-          "url": "https://cc.cz/280-dni-prace-v-jednom-pullitru-plzensky-prazdroj-vysilal-tri-ctvrte-roku-primy-prenos-z-poli-i-z-varny/",
-          "date": "Mon, 28 Dec 2026 08:36:55 +0000",
-          "ts": 1798447015000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Obří sázka Primy na sport. Oktagon má přivést desítky tisíc lidí, pak přijde souboj s Oneplay o hokej",
-          "url": "https://cc.cz/obri-sazka-primy-na-sport-oktagon-ma-privest-desitky-tisic-lidi-pak-prijde-souboj-s-oneplay-o-hokej/",
-          "date": "Mon, 28 Dec 2026 05:14:46 +0000",
-          "ts": 1798434886000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Studovala teologii a dělala pro TOP 09, před čtyřicítkou přešla do IT. Teď řídí tržiště se 115 tisíci agentů",
-          "url": "https://cc.cz/studovala-teologii-a-delala-pro-top-09-pred-ctyricitkou-presla-do-it-ted-ridi-trziste-se-115-tisici-agentu/",
-          "date": "Mon, 28 Dec 2026 05:12:34 +0000",
-          "ts": 1798434754000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Ajťák v romské osadě, sílící válka mladých miliardářů sílí a Křetínský, který pošle miliardy do Francie",
-          "url": "https://cc.cz/ajtak-v-romske-osade-silici-valka-mladych-miliardaru-sili-a-kretinsky-ktery-posle-miliardy-do-francie/",
-          "date": "Sun, 27 Dec 2026 17:43:56 +0000",
-          "ts": 1798393436000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Spoluzakládal Signal Festival, dnes míří k zakázkám za čtvrt miliardy a proměňuje česká i světová muzea",
-          "url": "https://cc.cz/spoluzakladal-signal-festival-dnes-miri-k-zakazkam-za-ctvrt-miliardy-a-promenuje-ceska-i-svetova-muzea/",
-          "date": "Sun, 27 Dec 2026 15:05:55 +0000",
-          "ts": 1798383955000
         },
         {
           "source": "font-cz",
@@ -231,29 +297,13 @@
           "url": "http://www.font.cz/design/novy-design-eurobankovek.html",
           "date": "",
           "ts": null
-        },
-        {
-          "source": "font-cz",
-          "name": "Font.cz",
-          "title": "Font 210 se již tiskne!",
-          "url": "http://www.font.cz/ostatni/font-210-se-jiz-tiskne.html",
-          "date": "",
-          "ts": null
-        },
-        {
-          "source": "font-cz",
-          "name": "Font.cz",
-          "title": "Dárky z Fontshopu",
-          "url": "http://www.font.cz/ostatni/darky-z-fontshopu.html",
-          "date": "",
-          "ts": null
         }
       ]
     },
     "changelogy": {
       "label": "Veřejné changelogy (ověřený RSS)",
       "oknoHodin": 336,
-      "count": 19,
+      "count": 17,
       "items": [
         {
           "source": "chl-ecomail",
@@ -390,22 +440,6 @@
           "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
           "date": "Wed, 16 Dec 2026 09:00:00 GMT",
           "ts": 1797411600000
-        },
-        {
-          "source": "chl-brevo",
-          "name": "Brevo dev changelog",
-          "title": "December 16, 2026",
-          "url": "https://developers.brevo.com/changelog/2026/12/16",
-          "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-          "ts": 1797379200000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Import kontaktů: zdroj kontaktu v seznamu se nepřepisuje",
-          "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
-          "date": "Tue, 15 Dec 2026 09:00:00 GMT",
-          "ts": 1797325200000
         }
       ]
     }
@@ -454,7 +488,8 @@
     {
       "key": "kit",
       "name": "Kit",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-01"
     },
     {
       "key": "dotdigital",
