@@ -1,61 +1,48 @@
 {
-  "generatedAt": "2026-12-30T04:43:08.723Z",
+  "generatedAt": "2026-12-31T04:48:41.199Z",
   "konkurence": [],
   "inspirace": [
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/drafted-remix-feature-update",
-      "title": "We gave your house designs a Remix button from Drafted - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-30/inspirace--rge-announcement-1.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/eagle-creek-welcome-15-off-code",
+      "title": "Welcome! Here's Your 15% Off from Eagle Creek - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-31/inspirace--rge-welcome-1.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/future-commerce-visions-summit-reschedule",
-      "title": "VISIONS Summit has a new date from Future Commerce - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-30/inspirace--rge-announcement-2.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/tnnursery-15-off-first-order",
+      "title": "Last call to save 15% on your first order from TN Nursery - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-31/inspirace--rge-welcome-2.jpg"
     },
     {
-      "katalog": "rge-announcement",
-      "url": "https://reallygoodemails.com/emails/10-new-ak-x-crystal-cruises-calling",
-      "title": "10 New A&K x Crystal Cruises are calling in 2027 from Abercrombie & Kent - Desktop Email View | Really Good Emails",
-      "shot": "emails/2026-12-30/inspirace--rge-announcement-3.jpg"
+      "katalog": "rge-welcome",
+      "url": "https://reallygoodemails.com/emails/see-everything-sollis-unlocks",
+      "title": "See everything Sollis unlocks from Sollis Health - Desktop Email View | Really Good Emails",
+      "shot": "emails/2026-12-31/inspirace--rge-welcome-3.jpg"
     }
   ],
   "katalogy": [
     {
-      "key": "rge-announcement",
-      "name": "Really Good Emails — oznámení",
-      "url": "https://reallygoodemails.com/categories/announcement",
+      "key": "rge-welcome",
+      "name": "Really Good Emails — welcome",
+      "url": "https://reallygoodemails.com/categories/welcome",
       "odkazu": 100
     },
     {
-      "key": "rge-onboarding",
-      "name": "Really Good Emails — onboarding",
-      "url": "https://reallygoodemails.com/categories/onboarding",
+      "key": "rge-promo",
+      "name": "Really Good Emails — promo",
+      "url": "https://reallygoodemails.com/categories/promotion",
       "odkazu": 100
     },
     {
-      "key": "rge-newsletter",
-      "name": "Really Good Emails — newslettery",
-      "url": "https://reallygoodemails.com/categories/newsletter",
+      "key": "rge-cart",
+      "name": "Really Good Emails — opuštěný košík",
+      "url": "https://reallygoodemails.com/categories/abandoned-cart",
       "odkazu": 100
     }
   ],
-  "archivy": [
-    {
-      "znacka": "Mailchimp",
-      "key": "mailchimp",
-      "url": "https://mailchimp.com/blog/newsletter",
-      "title": "Marketing Resources | Mailchimp",
-      "shot": "emails/2026-12-30/mailchimp--archiv.jpg"
-    },
-    {
-      "znacka": "ActiveCampaign",
-      "key": "activecampaign",
-      "url": "https://www.activecampaign.com/newsletter",
-      "title": "Blog | ActiveCampaign",
-      "shot": "emails/2026-12-30/activecampaign--archiv.jpg"
-    }
-  ],
-  "poznamky": []
+  "archivy": [],
+  "poznamky": [
+    "Dnes se nenašel žádný e-mail konkurence. Když se to opakuje, nejde o chybu — ty značky svoje kampaně veřejně nevystavují."
+  ]
 }
