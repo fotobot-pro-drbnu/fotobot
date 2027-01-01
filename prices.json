@@ -1,123 +1,191 @@
 {
-  "generatedAt": "2026-12-31T04:46:58.485Z",
+  "generatedAt": "2027-01-01T04:42:21.779Z",
   "checked": [
     {
-      "key": "kit",
-      "url": "https://kit.com/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/kit.jpg"
-    },
-    {
-      "key": "resend",
-      "url": "https://resend.com/pricing",
+      "key": "omnisend",
+      "url": "https://www.omnisend.com/pricing/",
       "own": false,
       "cz": false,
       "prices": [
-        "$20",
-        "$0.90",
-        "$90",
-        "$0.0015",
+        "$0.007",
+        "$11.20",
+        "$48.00",
+        "$33.60",
+        "$41.30",
+        "$177.00",
+        "$123.90",
+        "$50",
+        "$0.0085",
+        "$400",
+        "$79"
+      ],
+      "shot": "pricing-shots/2027-01-01/omnisend.jpg"
+    },
+    {
+      "key": "activecampaign",
+      "url": "https://www.activecampaign.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$145",
+        "$79",
+        "$49",
+        "$15"
+      ],
+      "shot": "pricing-shots/2027-01-01/activecampaign.jpg"
+    },
+    {
+      "key": "getresponse",
+      "url": "https://www.getresponse.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$19",
+        "$15.58",
+        "$41",
+        "$59",
+        "$48.38",
+        "$127",
+        "$69",
+        "$56.58",
+        "$149",
+        "$13"
+      ],
+      "shot": "pricing-shots/2027-01-01/getresponse.jpg"
+    },
+    {
+      "key": "constantcontact",
+      "url": "https://www.constantcontact.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2027-01-01/constantcontact.jpg"
+    },
+    {
+      "key": "aweber",
+      "url": "https://www.aweber.com/pricing.htm",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$599",
+        "$79",
+        "$20.00",
+        "$12.50"
+      ],
+      "shot": "pricing-shots/2027-01-01/aweber.jpg"
+    },
+    {
+      "key": "moosend",
+      "url": "https://moosend.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [],
+      "shot": "pricing-shots/2027-01-01/moosend.jpg"
+    },
+    {
+      "key": "sender",
+      "url": "https://www.sender.net/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$6.30",
+        "$108",
+        "$75.60",
+        "$10.50",
+        "$180",
+        "$126",
+        "$10",
+        "$0.015",
+        "$29",
+        "$5.80"
+      ],
+      "shot": "pricing-shots/2027-01-01/sender.jpg"
+    },
+    {
+      "key": "emailoctopus",
+      "url": "https://emailoctopus.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$12"
+      ],
+      "shot": "pricing-shots/2027-01-01/emailoctopus.jpg"
+    },
+    {
+      "key": "mailjet",
+      "url": "https://www.mailjet.com/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$8.10",
+        "$17.10",
+        "$26.10"
+      ],
+      "shot": "pricing-shots/2027-01-01/mailjet.jpg"
+    },
+    {
+      "key": "flodesk",
+      "url": "https://flodesk.com/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$ 46 38",
+        "$ 99 79",
+        "$183",
+        "$38",
+        "$221",
+        "$79",
+        "$327",
+        "$28",
+        "$36",
+        "$26",
+        "$87",
+        "$32",
         "$30",
-        "$150"
+        "$55",
+        "$15",
+        "$18"
       ],
-      "shot": "pricing-shots/2026-12-31/resend.jpg"
+      "shot": "pricing-shots/2027-01-01/flodesk.jpg"
     },
     {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/prices/",
+      "key": "loops",
+      "url": "https://loops.so/pricing",
       "own": false,
       "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/cleverreach.jpg"
+      "prices": [
+        "$49",
+        "$99",
+        "$149",
+        "$199",
+        "$249",
+        "$399",
+        "$599",
+        "$799",
+        "$1,199",
+        "$1,599",
+        "$1,999",
+        "$2,399",
+        "$2,799",
+        "$3,199",
+        "$3,599",
+        "$3,999",
+        "$4,399",
+        "$4,799"
+      ],
+      "shot": "pricing-shots/2027-01-01/loops.jpg"
     },
     {
-      "key": "rapidmail",
-      "url": "https://www.rapidmail.de/preise",
+      "key": "beehiiv",
+      "url": "https://www.beehiiv.com/pricing",
       "own": false,
       "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/rapidmail.jpg"
-    },
-    {
-      "key": "expertsender",
-      "url": "https://www.expertsender.com/pricing/",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/expertsender.jpg"
-    },
-    {
-      "key": "sessy",
-      "url": "https://sessy.do/pricing",
-      "own": false,
-      "cz": false,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/sessy.jpg"
-    },
-    {
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/smartemailing.jpg"
-    },
-    {
-      "key": "boldem",
-      "url": "https://www.boldem.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [],
-      "shot": "pricing-shots/2026-12-31/boldem.jpg"
-    },
-    {
-      "key": "leadhub",
-      "url": "https://www.leadhub.co/cenik",
-      "own": false,
-      "cz": true,
       "prices": [
-        "216 Kč",
-        "0,80 Kč",
-        "1,10 Kč"
+        "$49",
+        "$39",
+        "$95"
       ],
-      "shot": "pricing-shots/2026-12-31/leadhub.jpg"
-    },
-    {
-      "key": "targito",
-      "url": "https://www.targito.com/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "1 600 Kč",
-        "1 500 Kč",
-        "6 900 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-31/targito.jpg"
-    },
-    {
-      "key": "emailkampane",
-      "url": "https://www.emailkampane.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "2 376 Kč",
-        "790 Kč",
-        "956 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-31/emailkampane.jpg"
-    },
-    {
-      "key": "emailmachine",
-      "url": "https://www.emailmachine.cz/cenik/",
-      "own": false,
-      "cz": true,
-      "prices": [
-        "490 Kč",
-        "5 880 Kč"
-      ],
-      "shot": "pricing-shots/2026-12-31/emailmachine.jpg"
+      "shot": "pricing-shots/2027-01-01/beehiiv.jpg"
     },
     {
       "key": "nas-web",
@@ -161,52 +229,185 @@
         "3,00 Kč",
         "5,40 Kč"
       ],
-      "shot": "pricing-shots/2026-12-31/nas-web.jpg"
+      "shot": "pricing-shots/2027-01-01/nas-web.jpg"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "key": "sender",
+      "url": "https://www.sender.net/pricing/",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$6.30",
+        "$108",
+        "$75.60",
+        "$10.50",
+        "$180",
+        "$126",
+        "$10",
+        "$0.015",
+        "$29",
+        "$5.80"
+      ],
+      "shot": "pricing-shots/2027-01-01/sender.jpg",
+      "added": [],
+      "removed": [
+        "$15"
+      ],
+      "since": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "prices": [
+            "$7.20",
+            "$108",
+            "$86.40",
+            "$12",
+            "$180",
+            "$144",
+            "$0.015",
+            "$29",
+            "$5.80"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "prices": [
+            "$6.30",
+            "$108",
+            "$75.60",
+            "$15",
+            "$10.50",
+            "$180",
+            "$126",
+            "$10",
+            "$0.015",
+            "$29",
+            "$5.80"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "prices": [
+            "$6.30",
+            "$108",
+            "$75.60",
+            "$15",
+            "$10.50",
+            "$180",
+            "$126",
+            "$10",
+            "$0.015",
+            "$29",
+            "$5.80"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "prices": [
+            "$6.30",
+            "$108",
+            "$75.60",
+            "$15",
+            "$10.50",
+            "$180",
+            "$126",
+            "$10",
+            "$0.015",
+            "$29",
+            "$5.80"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "loops",
+      "url": "https://loops.so/pricing",
+      "own": false,
+      "cz": false,
+      "prices": [
+        "$49",
+        "$99",
+        "$149",
+        "$199",
+        "$249",
+        "$399",
+        "$599",
+        "$799",
+        "$1,199",
+        "$1,599",
+        "$1,999",
+        "$2,399",
+        "$2,799",
+        "$3,199",
+        "$3,599",
+        "$3,999",
+        "$4,399",
+        "$4,799"
+      ],
+      "shot": "pricing-shots/2027-01-01/loops.jpg",
+      "added": [
+        "$99",
+        "$149",
+        "$199",
+        "$249",
+        "$399",
+        "$599",
+        "$799",
+        "$1,199",
+        "$1,599",
+        "$1,999",
+        "$2,399",
+        "$2,799",
+        "$3,199",
+        "$3,599",
+        "$3,999",
+        "$4,399",
+        "$4,799"
+      ],
+      "removed": [],
+      "since": "2026-12-30",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "prices": [
+            "$49"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "prices": [
+            "$49"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "prices": [
+            "$49"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "prices": [
+            "$49"
+          ]
+        }
+      ]
+    }
+  ],
   "nenacteno": [
     {
-      "key": "kit",
-      "url": "https://kit.com/pricing",
-      "shot": "pricing-shots/2026-12-31/kit.jpg",
-      "drzeloPredtim": 3
-    },
-    {
-      "key": "cleverreach",
-      "url": "https://www.cleverreach.com/en/prices/",
-      "shot": "pricing-shots/2026-12-31/cleverreach.jpg",
+      "key": "constantcontact",
+      "url": "https://www.constantcontact.com/pricing",
+      "shot": "pricing-shots/2027-01-01/constantcontact.jpg",
       "drzeloPredtim": 0
     },
     {
-      "key": "rapidmail",
-      "url": "https://www.rapidmail.de/preise",
-      "shot": "pricing-shots/2026-12-31/rapidmail.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "expertsender",
-      "url": "https://www.expertsender.com/pricing/",
-      "shot": "pricing-shots/2026-12-31/expertsender.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "sessy",
-      "url": "https://sessy.do/pricing",
-      "shot": "pricing-shots/2026-12-31/sessy.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "smartemailing",
-      "url": "https://www.smartemailing.cz/cenik/",
-      "shot": "pricing-shots/2026-12-31/smartemailing.jpg",
-      "drzeloPredtim": 0
-    },
-    {
-      "key": "boldem",
-      "url": "https://www.boldem.cz/cenik/",
-      "shot": "pricing-shots/2026-12-31/boldem.jpg",
-      "drzeloPredtim": 0
+      "key": "moosend",
+      "url": "https://moosend.com/pricing/",
+      "shot": "pricing-shots/2027-01-01/moosend.jpg",
+      "drzeloPredtim": 1
     }
   ],
   "errors": []

@@ -1,12 +1,36 @@
 {
-  "generatedAt": "2026-12-31T04:41:26.631Z",
+  "generatedAt": "2027-01-01T04:41:53.370Z",
   "maxAgeHours": 48,
   "groups": {
     "cz-marketing": {
       "label": "Český marketingový tisk",
       "oknoHodin": 48,
-      "count": 11,
+      "count": 8,
       "items": [
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Středeční den patřil pohádce Čert ví proč",
+          "url": "https://www.mediaguru.cz/stredecni-den-patril-pohadce-cert-vi-proc",
+          "date": "Thu, 31 Dec 2026 10:05:00 +0100",
+          "ts": 1798707900000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Rok 2026 v médiích: Spor o financování ČT a ČRo, konec Soukupovy skupiny i nové projekty",
+          "url": "https://www.mediaguru.cz/rok-2026-v-mediich-spor-o-financovani-ct-a-cro-konec-soukupovy-skupiny-i-nove-projekty",
+          "date": "Thu, 31 Dec 2026 08:45:00 +0100",
+          "ts": 1798703100000
+        },
+        {
+          "source": "mediaguru",
+          "name": "MediaGuru",
+          "title": "Švihej startuje další ročník, do kampaně zapojí týmy i firemní partnery",
+          "url": "https://www.mediaguru.cz/svihej-startuje-dalsi-rocnik-do-kampane-zapoji-tymy-i-firemni-partnery",
+          "date": "Thu, 31 Dec 2026 08:40:00 +0100",
+          "ts": 1798702800000
+        },
         {
           "source": "mediaguru",
           "name": "MediaGuru",
@@ -46,54 +70,6 @@
           "url": "https://www.mediar.cz/roman-jerabek-se-stahl-z-firem-medialni-skupiny-pohoda-plne-je-kontroluji-parizkovi/",
           "date": "Wed, 30 Dec 2026 04:55:56 +0000",
           "ts": 1798606556000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Jumanji: Velký útěk měl nejúspěšnější start série v českých kinech",
-          "url": "https://www.mediaguru.cz/jumanji-velky-utek-mel-nejuspesnejsi-start-serie-v-ceskych-kinech",
-          "date": "Tue, 29 Dec 2026 21:45:00 +0100",
-          "ts": 1798577100000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Seriálový Harry Potter překonal rekord HBO, první díl viděly desítky milionu diváků",
-          "url": "https://www.mediaguru.cz/serialovy-harry-potter-prekonal-rekord-hbo-prvni-dil-videly-desitky-milionu-divaku",
-          "date": "Tue, 29 Dec 2026 15:55:00 +0100",
-          "ts": 1798556100000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Vyšla kniha Příběh české reklamy v 1. polovině 20. století od Dušana Pavlů",
-          "url": "https://www.mediaguru.cz/vysla-kniha-pribeh-ceske-reklamy-v-1-polovine-20-stoleti-od-dusana-pavlu",
-          "date": "Tue, 29 Dec 2026 11:30:00 +0100",
-          "ts": 1798540200000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Pokračování Tajemství staré bambitky vítězem pondělního dne",
-          "url": "https://www.mediaguru.cz/pokracovani-tajemstvi-stare-bambitky-vitezem-pondelniho-dne",
-          "date": "Tue, 29 Dec 2026 10:00:00 +0100",
-          "ts": 1798534800000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Oktagon 100 startuje na Prima+, úvod turnaje odvysílá zdarma Prima sport",
-          "url": "https://www.mediaguru.cz/oktagon-100-startuje-na-prima-uvod-turnaje-odvysila-zdarma-prima-sport",
-          "date": "Tue, 29 Dec 2026 08:40:00 +0100",
-          "ts": 1798530000000
-        },
-        {
-          "source": "mediaguru",
-          "name": "MediaGuru",
-          "title": "Hlavní personální změny roku 2026 v médiích, marketingu, PR i agenturách",
-          "url": "https://www.mediaguru.cz/hlavni-personalni-zmeny-roku-2026-v-mediich-marketingu-pr-i-agenturach",
-          "date": "Tue, 29 Dec 2026 08:30:00 +0100",
-          "ts": 1798529400000
         }
       ]
     },
@@ -111,17 +87,17 @@
         {
           "source": "marketingdive",
           "name": "Marketing Dive",
-          "title": "Sweetgreen steps up customization with celeb-backed marketing",
-          "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
-          "date": "Tue, 29 Dec 2026 09:00:00 -0500",
-          "ts": 1798552800000
+          "title": "Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor",
+          "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/",
+          "date": "Thu, 31 Dec 2026 08:30:00 -0500",
+          "ts": 1798723800000
         }
       ]
     },
     "konkurence": {
       "label": "Blogy a newsroomy konkurence",
       "oknoHodin": 48,
-      "count": 5,
+      "count": 1,
       "items": [
         {
           "source": "omnisend",
@@ -130,46 +106,70 @@
           "url": "https://www.omnisend.com/blog/email-cadence/",
           "date": "Wed, 30 Dec 2026 07:48:25 +0000",
           "ts": 1798616905000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "60 best Shopify pet stores in 2027",
-          "url": "https://www.omnisend.com/blog/shopify-pet-stores/",
-          "date": "Tue, 29 Dec 2026 16:16:03 +0000",
-          "ts": 1798560963000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "How can AI be used to improve email marketing?",
-          "url": "https://www.omnisend.com/blog/how-can-ai-be-used-to-improve-email-marketing/",
-          "date": "Tue, 29 Dec 2026 14:07:49 +0000",
-          "ts": 1798553269000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Cart abandonment statistics: Benchmarks, reasons and lost revenue",
-          "url": "https://www.omnisend.com/blog/cart-abandonment-statistics/",
-          "date": "Tue, 29 Dec 2026 13:58:06 +0000",
-          "ts": 1798552686000
-        },
-        {
-          "source": "omnisend",
-          "name": "Omnisend",
-          "title": "Klaviyo vs. Mailchimp: We tested both on Shopify 2027",
-          "url": "https://www.omnisend.com/blog/klaviyo-vs-mailchimp/",
-          "date": "Tue, 29 Dec 2026 07:03:35 +0000",
-          "ts": 1798527815000
         }
       ]
     },
     "cz-design": {
       "label": "Český design a byznys",
       "oknoHodin": 48,
-      "count": 28,
+      "count": 25,
       "items": [
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Pilulka proti plešatění chce zopakovat úspěch Ozempicu. Akcie firmy dvou dermatologů vyletěly o 750 procent",
+          "url": "https://cc.cz/pilulka-proti-plesateni-chce-zopakovat-uspech-ozempicu-akcie-firmy-dvou-dermatologu-vyletely-o-750-procent/",
+          "date": "Thu, 31 Dec 2026 15:49:41 +0000",
+          "ts": 1798732181000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Když mizí jistota, nastupují vědmy. Lidé ze Silicon Valley se obracejí na tarot i astrologii",
+          "url": "https://cc.cz/kdyz-mizi-jistota-nastupuji-vedmy-lide-ze-silicon-valley-se-obraceji-na-tarot-i-astrologii/",
+          "date": "Thu, 31 Dec 2026 14:03:05 +0000",
+          "ts": 1798725785000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Na kurýry dal přes miliardu a dál roste. Rozvážkový Wolt ale v Česku vydělal méně než Foodora",
+          "url": "https://cc.cz/na-kuryry-dal-pres-miliardu-a-dal-roste-rozvazkovy-wolt-ale-v-cesku-vydelal-mene-nez-foodora/",
+          "date": "Thu, 31 Dec 2026 12:12:38 +0000",
+          "ts": 1798719158000
+        },
+        {
+          "source": "printmag",
+          "name": "PRINT Magazine",
+          "title": "The Daily Heller: The Design of Necromancy",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-design-of-necromancy/",
+          "date": "Thu, 31 Dec 2026 12:00:00 +0000",
+          "ts": 1798718400000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Kellnerovy poprvé ukázaly, kde jejich firmy platí nejvíc daní. Ty české loni zaplatily přes 5 miliard korun",
+          "url": "https://cc.cz/ppf-se-vratila-z-nizozemska-jeji-tamni-firmy-loni-platily-na-dani-pres-200-milionu-ceske-pres-5-miliard/",
+          "date": "Thu, 31 Dec 2026 10:21:23 +0000",
+          "ts": 1798712483000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "AI agenti budou sami vydělávat a řídit firmy. A tím zaplatí boj za svá práva. Takový má být rok 2027",
+          "url": "https://cc.cz/ai-agenti-budou-sami-vydelavat-a-ridit-firmy-a-tim-zaplati-boj-za-sva-prava-takovy-ma-byt-rok-2027/",
+          "date": "Thu, 31 Dec 2026 07:56:46 +0000",
+          "ts": 1798703806000
+        },
+        {
+          "source": "czechcrunch",
+          "name": "CzechCrunch",
+          "title": "Jedenáct let opravovali zchátralý zámek. Manželé v něm otevřeli hotel, kde noc stojí i 170 tisíc korun",
+          "url": "https://cc.cz/jedenact-let-opravovali-zchatraly-zamek-manzele-v-nem-otevreli-hotel-kde-noc-stoji-i-170-tisic-korun/",
+          "date": "Thu, 31 Dec 2026 06:08:02 +0000",
+          "ts": 1798697282000
+        },
         {
           "source": "printmag",
           "name": "PRINT Magazine",
@@ -219,83 +219,27 @@
           "ts": 1798626674000
         },
         {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Heureka sází na český eHUB. Jak se dnes mění affiliate marketing s nástupem umělé inteligence?",
-          "url": "https://cc.cz/heureka-sazi-na-cesky-ehub-jak-se-dnes-meni-affiliate-marketing-s-nastupem-umele-inteligence/",
-          "date": "Wed, 30 Dec 2026 09:02:16 +0000",
-          "ts": 1798621336000
+          "source": "font-cz",
+          "name": "Font.cz",
+          "title": "Pokojné Vánoce a šťastný nový rok 2027!",
+          "url": "http://www.font.cz/ostatni/pokojne-vanoce-a-stastny-novy-rok-2027.html",
+          "date": "",
+          "ts": null
         },
         {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Nejbohatší Češka a její tři dcery dostaly z rodinného holdingu přes 4,6 miliardy. Dělí si i podíly v PPF",
-          "url": "https://cc.cz/nejbohatsi-ceska-a-jeji-tri-dcery-dostaly-z-rodinneho-holdingu-pres-46-miliardy-deli-si-i-podily-v-ppf/",
-          "date": "Wed, 30 Dec 2026 05:31:05 +0000",
-          "ts": 1798608665000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Akcie Xeroxu kvůli strachu z AI vyskočily až o 150 %. Češi ale většinu svých prodali se ztrátou předtím",
-          "url": "https://cc.cz/akcie-xeroxu-kvuli-strachu-z-ai-vyskocily-az-o-150-cesi-ale-vetsinu-svych-prodali-se-ztratou-predtim/",
-          "date": "Wed, 30 Dec 2026 05:29:44 +0000",
-          "ts": 1798608584000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Micron, Netflix i Pirelli. Michal Semotan ukázal, z čeho v PPF staví svůj nový akciový fond",
-          "url": "https://cc.cz/micron-netflix-i-pirelli-michal-semotan-ukazal-z-ceho-v-ppf-stavi-svuj-novy-akciovy-fond/",
-          "date": "Wed, 30 Dec 2026 05:29:22 +0000",
-          "ts": 1798608562000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Útočník se o Vánocích vloupal do Googlu. Data lidí podle firmy nezískal, odnesl si ale kód AI Gemini",
-          "url": "https://cc.cz/utocnik-se-o-vanocich-vloupal-do-googlu-data-lidi-podle-firmy-neziskal-odnesl-si-ale-kod-ai-gemini/",
-          "date": "Tue, 29 Dec 2026 18:20:17 +0000",
-          "ts": 1798568417000
-        },
-        {
-          "source": "printmag",
-          "name": "PRINT Magazine",
-          "title": "What Matters to Saloni Pasad",
-          "url": "https://www.printmag.com/what-matters/what-matters-to-saloni-pasad/",
-          "date": "Tue, 29 Dec 2026 15:48:39 +0000",
-          "ts": 1798559319000
-        },
-        {
-          "source": "czechcrunch",
-          "name": "CzechCrunch",
-          "title": "Gastroprůvodce po Ostravě. Kde si dát pelmeně podle ruské tchyně, šest omáčkových chodů i belgické vafle?",
-          "url": "https://cc.cz/gastropruvodce-po-ostrave-kde-si-dat-pelmene-podle-ruske-tchyne-sest-omackovych-chodu-i-belgicke-vafle/",
-          "date": "Tue, 29 Dec 2026 15:18:44 +0000",
-          "ts": 1798557524000
-        },
-        {
-          "source": "fontsinuse",
-          "name": "Fonts In Use — staff picks",
-          "title": "The Mountain Goats at The Fillmore poster series",
-          "url": "https://fontsinuse.com/uses/82104/the-mountain-goats-at-the-fillmore-poster-ser",
-          "date": "Tue, 29 Dec 2026 13:04:46 +0000",
-          "ts": 1798549486000
-        },
-        {
-          "source": "printmag",
-          "name": "PRINT Magazine",
-          "title": "The Daily Heller: If Words Are Power, Type is Muscle",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-if-words-are-power-type-is-muscle/",
-          "date": "Tue, 29 Dec 2026 12:00:00 +0000",
-          "ts": 1798545600000
+          "source": "font-cz",
+          "name": "Font.cz",
+          "title": "Liberecký kraj se pochlubil novou vizuální identitou",
+          "url": "http://www.font.cz/design/liberecky-kraj-se-pochlubil-novou-vizualni-identitou.html",
+          "date": "",
+          "ts": null
         }
       ]
     },
     "changelogy": {
       "label": "Veřejné changelogy (ověřený RSS)",
       "oknoHodin": 336,
-      "count": 16,
+      "count": 13,
       "items": [
         {
           "source": "chl-kit",
@@ -400,30 +344,6 @@
           "url": "https://kit.updates.page/changelog/PwrCmX-turn-checkout-events-into-emails-with-the-checkout-sync-app",
           "date": "Sun, 20 Dec 2026 17:19:55 +0000",
           "ts": 1797787195000
-        },
-        {
-          "source": "chl-brevo",
-          "name": "Brevo dev changelog",
-          "title": "December 18, 2026",
-          "url": "https://developers.brevo.com/changelog/2026/12/18",
-          "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-          "ts": 1797552000000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Novinka] Ecomail v HubSpot Marketplace",
-          "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
-          "date": "Thu, 17 Dec 2026 09:00:00 GMT",
-          "ts": 1797498000000
-        },
-        {
-          "source": "chl-ecomail",
-          "name": "Ecomail changelog (náš)",
-          "title": "[Oprava] Sklik: jeden nefunkční okruh nevypne celou integraci",
-          "url": "https://ecomail.cz/changelog/hubspot-marketplace-kredity-ema-opravy-integraci/",
-          "date": "Thu, 17 Dec 2026 09:00:00 GMT",
-          "ts": 1797498000000
         }
       ]
     }
@@ -436,32 +356,38 @@
     {
       "key": "mam",
       "name": "Marketing & Media",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "designweek",
       "name": "Design Week",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "creativereview",
       "name": "Creative Review",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "martech",
       "name": "MarTech",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "mailerlite",
       "name": "MailerLite",
-      "status": 429
+      "status": 429,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "constantcontact",
       "name": "Constant Contact",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "kit",
@@ -472,22 +398,26 @@
     {
       "key": "dotdigital",
       "name": "Dotdigital",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "netcore",
       "name": "Netcore",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "czechdesign-graficky",
       "name": "CzechDesign — grafický design",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     },
     {
       "key": "czechdesign-sklizen",
       "name": "CzechDesign — grafická sklizeň",
-      "status": 403
+      "status": 403,
+      "poznamka": "blokace zapamatovaná, další pokus po 2027-01-03"
     }
   ],
   "failed": [

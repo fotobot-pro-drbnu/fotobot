@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-31T04:49:13.629Z",
-  "pacienti": 1,
+  "generatedAt": "2027-01-01T04:43:54.539Z",
+  "pacienti": 2,
   "zachraneno": [
+    {
+      "key": "edrone",
+      "url": "https://edrone.me/",
+      "duvod": "spadlo",
+      "shot": "rescue/2027-01-01/edrone.jpg",
+      "health": {
+        "imgTotal": 66,
+        "imgBroken": 0,
+        "h1": "Give customers a reason to buy more and come back.",
+        "ruleCount": 30
+      }
+    },
     {
       "key": "targito",
       "url": "https://www.targito.com/",
       "duvod": "rozbitá fotka",
-      "shot": "rescue/2026-12-31/targito.jpg",
+      "shot": "rescue/2027-01-01/targito.jpg",
       "health": {
-        "imgTotal": 71,
-        "imgBroken": 42,
+        "imgTotal": 70,
+        "imgBroken": 41,
         "h1": "",
-        "ruleCount": 91
+        "ruleCount": 93
       }
     }
   ],
